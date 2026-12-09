@@ -1,0 +1,3692 @@
+[
+{
+"kit": "B01",
+"quote": "q01",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B01",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B01",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B01",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B01",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B01",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B01",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B01",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B01",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B01",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B02",
+"quote": "q01",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B02",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B02",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B02",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B02",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B02",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B02",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B02",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B02",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B02",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B03",
+"quote": "q01",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B03",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B03",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B03",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B03",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B03",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B03",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B03",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B03",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B03",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B04",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B04",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q06",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "B04",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q10",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "B04",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B04",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B04",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B04",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B04",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B04",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B04",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B04",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B04",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B04",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B05",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B05",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B05",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B05",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B05",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B05",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B05",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B05",
+"quote": "q08",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "B05",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B05",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B05",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B05",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B05",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B05",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B05",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B05",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B05",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B05",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B05",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B05",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B05",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B06",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B06",
+"quote": "q02",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "B06",
+"quote": "q03",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "B06",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B06",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B06",
+"quote": "q06",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "B06",
+"quote": "q07",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "B06",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B06",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B06",
+"quote": "q10",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "B06",
+"quote": "q11",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "B06",
+"quote": "q12",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "B06",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B06",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B06",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B06",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B06",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B06",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B06",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B06",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B06",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B07",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B07",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B07",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B07",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B07",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B07",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B07",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B07",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B07",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B07",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B07",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B07",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B07",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B08",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B08",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q06",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "B08",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q10",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "B08",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "B08",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B08",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B08",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B08",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "B08",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B08",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B08",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B08",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "B08",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C01",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C01",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C01",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C01",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C01",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q13",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q14",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q15",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q16",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C01",
+"quote": "q18",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C01",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C01",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C01",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C02",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C02",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C02",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C02",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C02",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q13",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q14",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q15",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q16",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C02",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C02",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C02",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C02",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C02",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C03",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C03",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C03",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C03",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C03",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q13",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q14",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q15",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q16",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C03",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C03",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C03",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C03",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C03",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C04",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C04",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C04",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C04",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C04",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q13",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q14",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q15",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q16",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C04",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C04",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C04",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C04",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C04",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C05",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C05",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C05",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C05",
+"quote": "q04",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q05",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q06",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q07",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q08",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q09",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q10",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q11",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q12",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C05",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C05",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C05",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C05",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C05",
+"quote": "q17",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C05",
+"quote": "q18",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C05",
+"quote": "q19",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C05",
+"quote": "q20",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C05",
+"quote": "q21",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C06",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C06",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C06",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C06",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C06",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C06",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C06",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C06",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C06",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C06",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C06",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C06",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C06",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C07",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C07",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C07",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C07",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C07",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q13",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q14",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q15",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q16",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C07",
+"quote": "q18",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C07",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C07",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C07",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C08",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C08",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C08",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C08",
+"quote": "q04",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q05",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q06",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q07",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q08",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q09",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q10",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q11",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q12",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C08",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C08",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C08",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C08",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C08",
+"quote": "q17",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C08",
+"quote": "q18",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C08",
+"quote": "q19",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C08",
+"quote": "q20",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C08",
+"quote": "q21",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C09",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C09",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C09",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C09",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q13",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q14",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q15",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q16",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C09",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C09",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C09",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C09",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C09",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C10",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C10",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C10",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C10",
+"quote": "q04",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q05",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q06",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q07",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q08",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q09",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q10",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q11",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q12",
+"eligible": false,
+"why": "support required"
+},
+{
+"kit": "C10",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C10",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C10",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C10",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C10",
+"quote": "q17",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C10",
+"quote": "q18",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C10",
+"quote": "q19",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C10",
+"quote": "q20",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C10",
+"quote": "q21",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C11",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C11",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C11",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C11",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C11",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C11",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C11",
+"quote": "q07",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "C11",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C11",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C11",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "C11",
+"quote": "q11",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "C11",
+"quote": "q12",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "C11",
+"quote": "q13",
+"eligible": false,
+"why": "theme"
+},
+{
+"kit": "C11",
+"quote": "q14",
+"eligible": false,
+"why": "author"
+},
+{
+"kit": "C11",
+"quote": "q15",
+"eligible": false,
+"why": "author"
+},
+{
+"kit": "C11",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "C11",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C11",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C11",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C11",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "C11",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D01",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D01",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D01",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D01",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D01",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D01",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D01",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D01",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D01",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D01",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D01",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D01",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D01",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D02",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D02",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D02",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D02",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D02",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D02",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D02",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D02",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D02",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D02",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D02",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D02",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D02",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D03",
+"quote": "q01",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D03",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D03",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D03",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D03",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D03",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D03",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D03",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D03",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D03",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D04",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D04",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D04",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D04",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D04",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D04",
+"quote": "q06",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "D04",
+"quote": "q07",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "D04",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D04",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D04",
+"quote": "q10",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "D04",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D04",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D04",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D04",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D04",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D04",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D04",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D04",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D04",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D04",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D04",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D05",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D05",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D05",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D05",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D05",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D05",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D05",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D05",
+"quote": "q08",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "D05",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D05",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D05",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D05",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "D05",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D05",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D05",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D05",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "D05",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D05",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D05",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D05",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "D05",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "L01",
+"quote": "l01",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "L01",
+"quote": "l02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "L01",
+"quote": "l03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "L02",
+"quote": "l01",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "L02",
+"quote": "l02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "L02",
+"quote": "l03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q01",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M01",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M01",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M01",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M01",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M01",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M01",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M01",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M01",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M01",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M02",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M02",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M02",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M02",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M02",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M02",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M02",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M02",
+"quote": "q08",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "M02",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M02",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M02",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M02",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M02",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M02",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M02",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M02",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M02",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M02",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M02",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M02",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M02",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M03",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M03",
+"quote": "q02",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q03",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q06",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "M03",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q10",
+"eligible": false,
+"why": "emphasis"
+},
+{
+"kit": "M03",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M03",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M03",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M03",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M03",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M03",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M03",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M03",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M03",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M03",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M04",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M04",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M04",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M04",
+"quote": "q04",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M04",
+"quote": "q13",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M04",
+"quote": "q14",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M04",
+"quote": "q15",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M04",
+"quote": "q16",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M04",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M04",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M04",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M04",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M04",
+"quote": "q21",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M05",
+"quote": "q01",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M05",
+"quote": "q02",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M05",
+"quote": "q03",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M05",
+"quote": "q04",
+"eligible": false,
+"why": "hero words"
+},
+{
+"kit": "M05",
+"quote": "q05",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q06",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q07",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q08",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q09",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q10",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q11",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q12",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q13",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q14",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q15",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q16",
+"eligible": true,
+"why": ""
+},
+{
+"kit": "M05",
+"quote": "q17",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M05",
+"quote": "q18",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M05",
+"quote": "q19",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M05",
+"quote": "q20",
+"eligible": false,
+"why": "support"
+},
+{
+"kit": "M05",
+"quote": "q21",
+"eligible": false,
+"why": "hero words"
+}
+]

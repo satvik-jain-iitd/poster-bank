@@ -1,0 +1,41 @@
+{
+ "id": "M03",
+ "name": "Hot grunge keyword on a bar",
+ "family": "M",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "hot_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "hot",
+ "fonts": {
+  "hero": "bebas"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}

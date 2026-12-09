@@ -1,0 +1,47 @@
+{
+ "id": "C08",
+ "name": "Tally wall, hero and support",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "hero_support",
+ "background": "tally_wall",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "dark",
+ "fonts": {
+  "hero": "dmserif",
+  "support": "inter"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "repetition",
+  "habit",
+  "consistency",
+  "progress",
+  "patience",
+  "discipline"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": [
+   4,
+   22
+  ],
+  "author": false,
+  "emphasis": "phrase_or_support",
+  "support_required": true
+ }
+}

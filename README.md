@@ -1,0 +1,86 @@
+# Poster bank (@tinkermindset)
+
+Tested design kits for Instagram quote posters and LinkedIn carousel covers. Claude adds new kits once a week;
+n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
+reach the feed.
+
+Version 1.0.0: 31 kits (29 Instagram, 2 LinkedIn), 9 backgrounds, 13 free fonts, 8 layouts; the last build
+checked 837 renders.
+
+## How it works
+
+| Step | Who | Cost |
+|---|---|---|
+| Invent ideas, make parts (backgrounds, fonts, layouts, palettes), combine them into kits | Claude, weekly | Claude tokens, weekly |
+| `qa/validate_kits.py`: refuses kits that break a rule (13 rules, `bank/atoms/rules.json`) | code | free |
+| `qa/gate.py`: renders every kit with every test quote it promises to handle, on each of its 3 seeds, and checks WCAG contrast, safe zone, Instagram grid crop, overlaps, word preservation, glyphs, minimum sizes | code | free |
+| `qa/review.py`: Claude looks at each kit's contact sheet and approves it; the approval is locked to the kit's fingerprint | Claude | once per kit |
+| `qa/build.py`: writes `dist/`; leaves out any kit that failed, was not approved, or changed after review | code | free |
+| n8n: tag the copy (1 small model call), check it (`copy_check.js`), pick a kit (`selector.js`), render, check again, post | n8n + Poster Studio | 1 call per poster |
+
+There are four safety nets. First, kits are built only from parts that suit each other. Second, the gate tests
+every kit. Third, a person-style visual review approves it. Fourth, the same checks run again on the real poster
+at runtime. A poster that fails the runtime check is never posted: n8n tries the next candidate, then a safe kit,
+then skips the quote and sends an alert.
+
+## Files for n8n (`dist/`)
+
+| File | What | Use |
+|---|---|---|
+| `bank.json` | Everything: kits with limits and tags, palettes, background recipes, layouts, fonts with download URLs, vocabulary, rotation rules, safe kits | the one file n8n fetches |
+| `manifest.json` | version, gate result, kit count, renders checked, review file, sha256 of `bank.json` | check before use |
+| `kits.csv` | one row per kit | Data Table import, Sheets, a quick look |
+| `previews/<kit>.jpg` | contact sheet per kit (4 test quotes) | human review, the critic's reference |
+| `selector.js` | picks kits: limits, themes, rotation memory | paste into a Code node |
+| `copy_check.js` | proves the tagger kept every word, cleans emphasis/themes/mood | paste into a Code node |
+
+Fetch with an HTTP Request node:
+`GET https://raw.githubusercontent.com/<owner>/<repo>/main/dist/bank.json`
+For a private repo, add a header credential `Authorization: Bearer <fine-grained token with read access to this repo>`.
+Pin a version with a tag instead of `main`: `.../v1.0.0/dist/bank.json`.
+
+## Daily n8n flow
+
+1. Pick quote (as today).
+2. Tag the copy: one LLM call returning `{hero, support, author, breaks, emphasis_candidates, themes, mood}`,
+   with themes and moods picked from `bank.vocab`.
+3. Check copy: Code node with `copy_check.js`.
+4. Recent posts: last 14 rows of PosterLog with `kit_id, background, family, fonts, energy, tone, days_ago`.
+5. Pick kit: Code node with `selector.js`. It returns up to 3 candidates plus a safe kit.
+6. Render: Poster Studio `POST /bank/poster` (see `integration/studio_endpoint.py`) with the first candidate. If
+   `ok:false`, try the next one.
+7. Post or dry run as today. Log `kit_id`, seed and scores to PosterLog.
+
+## Adding kits (weekly, Claude)
+
+1. Write `bank/kits/<ID>.json`, adding new atoms if needed.
+2. `python3 -m qa.validate_kits`
+3. `python3 -m qa.gate <ID>`
+4. Look at `qa/out/sheets/<ID>.jpg` and add the verdict to `qa/review.py`, then run `python3 -m qa.review`.
+5. `python3 -m qa.build`, then run the tests, then commit and push. CI reruns everything.
+
+## Variety: how many kits are enough
+
+Monte Carlo on the real selector (`qa/simulate.js`), one post a day, using the quote-length mix of 42 scraped
+quotes: 1 to 3 words 19%, 4 to 8 words 36%, 9 to 12 words 12%, 13 to 16 words 17%, longer 16%.
+
+| Instagram kits | First forced repeat of a look (median) | Worst 10% of months |
+|---|---|---|
+| 29 (today) | 22 days | 16 days |
+| 44 | 35 days | 28 days |
+| 58 | 42 days | 33 days |
+| 71 (balanced) | 58 days | 49 days |
+| 80 (balanced) | 68 days | 57 days |
+
+Targets: about 50 kits for 31 days without a repeat even in a bad month, and about 90 for 60 days. Add kits
+where the quote mix needs them; long quotes and hero + support quotes are the thinnest today. Backgrounds today
+repeat after 6 days (median): aim for 15 backgrounds for 31 days and about 24 for 60. Every new kit must differ
+from all others in at least 2 of 5 visible cues (rule R13), so it is really new.
+
+## Commands
+
+    pip install pillow numpy fonttools && python3 tools/fetch_fonts.py
+    python3 -m qa.validate_kits && python3 -m qa.test_engine
+    python3 -m qa.build            # gate + dist
+    node selector/test_selector.js
+    node qa/simulate.js            # variety

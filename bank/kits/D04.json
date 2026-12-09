@@ -1,0 +1,41 @@
+{
+ "id": "D04",
+ "name": "Cream keyword, heavy",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "paper_cream",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light",
+ "fonts": {
+  "hero": "archivoblack"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   10
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "_doc": "Layout = how words are placed. Geometry lives in engine/filler.py; these are the knobs and what each layout needs from the copy.",
+ "stack_caps": {
+  "energy": "loud",
+  "font_classes": [
+   "condensed_caps",
+   "heavy"
+  ],
+  "emphasis": [
+   "bar",
+   "colour"
+  ],
+  "needs": "hero only (author optional)",
+  "line_chars": 14,
+  "lines": [
+   1,
+   4
+  ],
+  "max_size": 0.3,
+  "min_size": 0.06
+ },
+ "keyword_spotlight": {
+  "energy": "loud",
+  "font_classes": [
+   "condensed_caps",
+   "heavy"
+  ],
+  "emphasis": [
+   "colour",
+   "bar"
+  ],
+  "needs": "one emphasis word of 3 to 13 letters inside the hero",
+  "max_size": 0.3,
+  "min_size": 0.1
+ },
+ "marker": {
+  "energy": "loud",
+  "font_classes": [
+   "condensed_caps"
+  ],
+  "emphasis": [
+   "script"
+  ],
+  "needs": "emphasis = the last 1 to 3 words of the hero, at most 18 characters",
+  "line_chars": 14,
+  "lines": [
+   1,
+   3
+  ],
+  "max_size": 0.24,
+  "min_size": 0.075
+ },
+ "modern_label": {
+  "energy": "loud",
+  "font_classes": [
+   "heavy"
+  ],
+  "emphasis": [
+   "colour"
+  ],
+  "needs": "hero; a series label from vocab",
+  "line_chars": 13,
+  "lines": [
+   2,
+   5
+  ],
+  "max_size": 0.155,
+  "min_size": 0.075
+ },
+ "editorial_left": {
+  "energy": "calm",
+  "font_classes": [
+   "serif"
+  ],
+  "emphasis": [
+   "italic",
+   "colour"
+  ],
+  "needs": "hero; support and author optional",
+  "line_chars": 16,
+  "lines": [
+   2,
+   6
+  ],
+  "max_size": 0.15,
+  "min_size": 0.068
+ },
+ "editorial_center": {
+  "energy": "calm",
+  "font_classes": [
+   "serif"
+  ],
+  "emphasis": [
+   "italic",
+   "colour"
+  ],
+  "needs": "hero; author optional",
+  "line_chars": 18,
+  "lines": [
+   2,
+   6
+  ],
+  "max_size": 0.13,
+  "min_size": 0.062
+ },
+ "hero_support": {
+  "energy": "calm",
+  "font_classes": [
+   "serif"
+  ],
+  "emphasis": [
+   "colour"
+  ],
+  "needs": "hero of 3 to 10 words and a support of 4 to 22 words",
+  "line_chars": 15,
+  "lines": [
+   2,
+   4
+  ],
+  "max_size": 0.13,
+  "min_size": 0.065
+ },
+ "li_cover": {
+  "energy": "both",
+  "font_classes": [
+   "serif",
+   "heavy"
+  ],
+  "emphasis": [
+   "colour",
+   "italic"
+  ],
+  "needs": "LinkedIn: hook, subline, name, slide count",
+  "line_chars": 15,
+  "lines": [
+   2,
+   4
+  ],
+  "max_size": 0.145,
+  "min_size": 0.075
+ }
+}

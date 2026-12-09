@@ -1,0 +1,130 @@
+{
+ "_doc": "Free fonts only. file = name in fonts/; src = path under https://raw.githubusercontent.com/google/fonts/main/. class decides which layouts may use the font (see rules.json).",
+ "anton": {
+  "name": "Anton",
+  "file": "Anton-Regular.ttf",
+  "src": "ofl/anton/Anton-Regular.ttf",
+  "license": "OFL",
+  "class": "condensed_caps",
+  "case": "upper",
+  "personality": "urgent, poster, loud"
+ },
+ "bebas": {
+  "name": "Bebas Neue",
+  "file": "BebasNeue-Regular.ttf",
+  "src": "ofl/bebasneue/BebasNeue-Regular.ttf",
+  "license": "OFL",
+  "class": "condensed_caps",
+  "case": "upper",
+  "personality": "clean, tall, sporty"
+ },
+ "oswald": {
+  "name": "Oswald",
+  "file": "Oswald[wght].ttf",
+  "src": "ofl/oswald/Oswald%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "condensed_caps",
+  "case": "upper",
+  "weight": 700,
+  "personality": "condensed workhorse, firm"
+ },
+ "archivoblack": {
+  "name": "Archivo Black",
+  "file": "ArchivoBlack-Regular.ttf",
+  "src": "ofl/archivoblack/ArchivoBlack-Regular.ttf",
+  "license": "OFL",
+  "class": "heavy",
+  "case": "any",
+  "personality": "heavy, modern, friendly"
+ },
+ "dmserif": {
+  "name": "DM Serif Display",
+  "file": "DMSerifDisplay-Regular.ttf",
+  "italic": "DMSerifDisplay-Italic.ttf",
+  "src": "ofl/dmserifdisplay/DMSerifDisplay-Regular.ttf",
+  "src_italic": "ofl/dmserifdisplay/DMSerifDisplay-Italic.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "personality": "wise, warm, editorial"
+ },
+ "instrument": {
+  "name": "Instrument Serif",
+  "file": "InstrumentSerif-Regular.ttf",
+  "italic": "InstrumentSerif-Italic.ttf",
+  "src": "ofl/instrumentserif/InstrumentSerif-Regular.ttf",
+  "src_italic": "ofl/instrumentserif/InstrumentSerif-Italic.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "personality": "elegant, narrow, calm"
+ },
+ "playfair": {
+  "name": "Playfair Display",
+  "file": "PlayfairDisplay[wght].ttf",
+  "italic": "PlayfairDisplay-Italic[wght].ttf",
+  "src": "ofl/playfairdisplay/PlayfairDisplay%5Bwght%5D.ttf",
+  "src_italic": "ofl/playfairdisplay/PlayfairDisplay-Italic%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "weight": 500,
+  "personality": "classic, high contrast"
+ },
+ "fraunces": {
+  "name": "Fraunces",
+  "file": "Fraunces[SOFT,WONK,opsz,wght].ttf",
+  "src": "ofl/fraunces/Fraunces%5BSOFT,WONK,opsz,wght%5D.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "weight": 600,
+  "personality": "warm, quirky, soft"
+ },
+ "inter": {
+  "name": "Inter",
+  "file": "Inter[opsz,wght].ttf",
+  "src": "ofl/inter/Inter%5Bopsz,wght%5D.ttf",
+  "license": "OFL",
+  "class": "sans",
+  "case": "any",
+  "personality": "neutral text"
+ },
+ "dmsans": {
+  "name": "DM Sans",
+  "file": "DMSans[opsz,wght].ttf",
+  "src": "ofl/dmsans/DMSans%5Bopsz,wght%5D.ttf",
+  "license": "OFL",
+  "class": "sans",
+  "case": "any",
+  "personality": "soft geometric"
+ },
+ "marker": {
+  "name": "Permanent Marker",
+  "file": "PermanentMarker-Regular.ttf",
+  "src": "apache/permanentmarker/PermanentMarker-Regular.ttf",
+  "license": "Apache-2.0",
+  "class": "script",
+  "case": "any",
+  "personality": "human, handmade marker"
+ },
+ "kaushan": {
+  "name": "Kaushan Script",
+  "file": "KaushanScript-Regular.ttf",
+  "src": "ofl/kaushanscript/KaushanScript-Regular.ttf",
+  "license": "OFL",
+  "class": "script",
+  "case": "any",
+  "personality": "brush script, energetic"
+ },
+ "bricolage": {
+  "name": "Bricolage Grotesque",
+  "file": "BricolageGrotesque[opsz,wdth,wght].ttf",
+  "src": "ofl/bricolagegrotesque/BricolageGrotesque%5Bopsz,wdth,wght%5D.ttf",
+  "license": "OFL",
+  "class": "heavy",
+  "case": "any",
+  "weight": 800,
+  "personality": "heavy, characterful, warm"
+ }
+}

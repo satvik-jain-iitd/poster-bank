@@ -1,0 +1,39 @@
+{
+ "_doc": "Brand @tinkermindset. Roles: base = background, ink = main text, accent = emphasis, bar_text = text on an emphasis bar, script = script word colour, sig_bar = signature bar colour. bar = fill of an emphasis bar. accent on light is #A3361A: the QA gate measured #B83C1A at 2.95:1 on window-light shadows. accent_small = accent for text under 5% of the width (labels, support emphasis), tuned for 4.5:1.",
+ "dark": {
+  "tone": "dark",
+  "base": "#151515",
+  "ink": "#F5F1E8",
+  "accent": "#E4572E",
+  "bar_text": "#111111",
+  "script": "#E4572E",
+  "sig_bar": "#E4572E",
+  "quiet": "#B9B2A6",
+  "bar": "#E4572E",
+  "accent_small": "#F26B43"
+ },
+ "light": {
+  "tone": "light",
+  "base": "#F1E9DC",
+  "ink": "#111111",
+  "accent": "#A3361A",
+  "bar_text": "#F5F1E8",
+  "script": "#A3361A",
+  "sig_bar": "#E4572E",
+  "quiet": "#4A4640",
+  "bar": "#A3361A",
+  "accent_small": "#8F2F14"
+ },
+ "hot": {
+  "tone": "hot",
+  "base": "#E4572E",
+  "ink": "#0B0B0B",
+  "accent": "#FFF8F0",
+  "bar_text": "#F5F1E8",
+  "script": "#FFF8F0",
+  "sig_bar": "#111111",
+  "quiet": "#111111",
+  "bar": "#111111",
+  "accent_small": "#0B0B0B"
+ }
+}

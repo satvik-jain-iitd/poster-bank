@@ -1,0 +1,21 @@
+name: bank gate
+on: [push, pull_request]
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "20"}
+      - run: pip install pillow numpy fonttools
+      - run: python3 tools/fetch_fonts.py
+      - name: rules (R1 to R13)
+        run: python3 -m qa.validate_kits
+      - name: engine safety nets
+        run: python3 -m qa.test_engine
+      - name: dist matches source + gate + review
+        run: python3 -m qa.build --check
+      - name: n8n selector matches the gate's rules
+        run: node selector/test_selector.js

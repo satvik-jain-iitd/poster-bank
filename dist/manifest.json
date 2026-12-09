@@ -1,0 +1,16 @@
+{
+ "version": "1.0.0",
+ "built_at": "2026-12-09T23:40:20Z",
+ "gate": "PASS",
+ "kits": 31,
+ "kits_by_platform": {
+  "instagram": 29,
+  "linkedin": 2
+ },
+ "renders_checked": 837,
+ "excluded": {},
+ "engine_version": "1.0.0",
+ "engine_sha": "14d9fa1dc20136e9",
+ "review": "2026-12-10_r2.json",
+ "bank_sha256": "f04cb7bd2c6507bbafba026054296c53e39cace7679c987af393e6f8d2383c3c"
+}

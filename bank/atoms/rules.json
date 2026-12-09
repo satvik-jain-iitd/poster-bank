@@ -1,0 +1,57 @@
+{
+ "_doc": "Compatibility rules. A kit that breaks any rule is refused by qa/validate_kits.py before it is ever rendered.",
+ "rules": [
+  {
+   "id": "R1",
+   "text": "palette tone equals background tone"
+  },
+  {
+   "id": "R2",
+   "text": "hero font class is allowed by the layout"
+  },
+  {
+   "id": "R3",
+   "text": "emphasis device is allowed by the layout"
+  },
+  {
+   "id": "R4",
+   "text": "italic emphasis needs a hero font with an italic file"
+  },
+  {
+   "id": "R5",
+   "text": "script emphasis needs a script font; only the marker layout uses one"
+  },
+  {
+   "id": "R6",
+   "text": "background energy is the layout energy or 'both'"
+  },
+  {
+   "id": "R7",
+   "text": "at most 2 font families plus the signature font"
+  },
+  {
+   "id": "R8",
+   "text": "a quote glyph only on calm layouts, never with a bar"
+  },
+  {
+   "id": "R9",
+   "text": "a background with themes is used only by kits that carry the same themes (no tally wall on a courage quote)"
+  },
+  {
+   "id": "R10",
+   "text": "the kit's text box lies inside one calm zone of the background"
+  },
+  {
+   "id": "R11",
+   "text": "a paint line only on loud layouts on dark or hot backgrounds"
+  },
+  {
+   "id": "R12",
+   "text": "support font is a sans; hero and support are different families"
+  },
+  {
+   "id": "R13",
+   "text": "every kit differs from every other kit of its platform in at least 2 of 5 visible cues: background, hero font, layout (with alignment), palette, emphasis"
+  }
+ ]
+}

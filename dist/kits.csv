@@ -1,0 +1,32 @@
+id,name,platform,family,energy,tone,layout,background,palette,hero_font,other_fonts,emphasis,themes,hero_words_min,hero_words_max,support_words,author,emphasis_need,seeds,test_quotes,min_contrast,preview
+B01,"Grunge stack, paint bar",instagram,B,loud,dark,stack_caps,grunge_dark,dark,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,5.13,previews/B01.jpg
+B02,"Grunge stack, colour word",instagram,B,loud,dark,stack_caps,grunge_dark,dark,bebas,,colour,universal,1,8,,yes,phrase,11|23|37,12,5.13,previews/B02.jpg
+B03,"Plaster stack, bar",instagram,B,loud,dark,stack_caps,plaster_dark,dark,oswald,,bar,universal,1,8,,no,phrase,11|23|37,12,5.13,previews/B03.jpg
+B04,"Keyword spotlight, grunge",instagram,B,loud,dark,keyword_spotlight,grunge_dark,dark,anton,,colour,universal,2,10,,no,word,11|23|37,9,5.24,previews/B04.jpg
+B05,"Marker note, grunge",instagram,B,loud,dark,marker,grunge_dark,dark,anton,marker,script,universal,3,8,,no,suffix,11|23|37,8,5.17,previews/B05.jpg
+B06,"Start line rule, Oswald",instagram,B,loud,dark,stack_caps,grunge_dark,dark,oswald,,bar,start|action|discipline,2,8,,no,phrase,11|23|37,4,5.13,previews/B06.jpg
+B07,"Plaster label, heavy",instagram,D,loud,dark,modern_label,plaster_dark,dark,archivoblack,,colour,universal,3,10,,yes,phrase,11|23|37,9,4.73,previews/B07.jpg
+B08,Cream keyword on a bar,instagram,D,loud,light,keyword_spotlight,paper_cream,light,oswald,,bar,universal,2,10,,no,word,11|23|37,9,6.01,previews/B08.jpg
+C01,"Window light, italic",instagram,C,calm,light,editorial_left,window_light,light,instrument,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,3.19,previews/C01.jpg
+C02,"Cream serif, quote mark",instagram,C,calm,light,editorial_left,paper_cream,light,dmserif,,italic,universal,4,16,,yes,phrase,11|23|37,12,4.56,previews/C02.jpg
+C03,"Cream classic, centred",instagram,C,calm,light,editorial_center,paper_cream,light,playfair,,colour,universal,4,16,,yes,phrase,11|23|37,12,4.6,previews/C03.jpg
+C04,"Window light, centred",instagram,C,calm,light,editorial_center,window_light,light,dmserif,,italic,universal,4,16,,yes,phrase,11|23|37,12,3.53,previews/C04.jpg
+C05,Cream hero and support,instagram,C,calm,light,hero_support,paper_cream,light,fraunces,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,4.8,previews/C05.jpg
+C06,"Orb below, serif",instagram,C,calm,light,editorial_left,orb_bottom,light,instrument,,colour,universal,4,10,,yes,phrase,11|23|37,8,4.09,previews/C06.jpg
+C07,"Plaster serif, italic",instagram,C,calm,dark,editorial_left,plaster_dark,dark,dmserif,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,4.48,previews/C07.jpg
+C08,"Tally wall, hero and support",instagram,C,calm,dark,hero_support,tally_wall,dark,dmserif,inter,colour,repetition|habit|consistency|progress|patience|discipline,3,10,4-22,no,phrase_or_support,11|23|37,5,5.09,previews/C08.jpg
+C09,"Plaster classic, centred",instagram,C,calm,dark,editorial_center,plaster_dark,dark,playfair,,colour,universal,4,16,,yes,phrase,11|23|37,12,4.58,previews/C09.jpg
+C10,Plaster hero and support,instagram,C,calm,dark,hero_support,plaster_dark,dark,instrument,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,4.48,previews/C10.jpg
+C11,"Tally wall, serif",instagram,C,calm,dark,editorial_left,tally_wall,dark,instrument,,italic,repetition|habit|consistency|progress|patience|discipline,4,14,,no,phrase,11|23|37,5,5.0,previews/C11.jpg
+D01,"Orb above, heavy label",instagram,D,loud,light,modern_label,orb_top,light,archivoblack,,colour,universal,3,10,,yes,phrase,11|23|37,9,5.15,previews/D01.jpg
+D02,"Orb below, Bricolage label",instagram,D,loud,light,modern_label,orb_bottom,light,bricolage,,colour,universal,3,10,,no,phrase,11|23|37,9,4.26,previews/D02.jpg
+D03,"Cream stack, bar",instagram,D,loud,light,stack_caps,paper_cream,light,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,6.01,previews/D03.jpg
+D04,"Cream keyword, heavy",instagram,D,loud,light,keyword_spotlight,paper_cream,light,archivoblack,,colour,universal,2,10,,no,word,11|23|37,8,4.79,previews/D04.jpg
+D05,Cream brush note,instagram,D,loud,light,marker,paper_cream,light,bebas,kaushan,script,universal,3,8,,no,suffix,11|23|37,8,4.75,previews/D05.jpg
+L01,"LinkedIn cover, plaster serif",linkedin,L,both,dark,li_cover,plaster_dark,dark,dmserif,,italic,universal,4,12,,no,phrase,11|23|37,3,4.58,previews/L01.jpg
+L02,"LinkedIn cover, cream heavy",linkedin,L,both,light,li_cover,paper_cream,light,archivoblack,,colour,universal,4,12,,no,phrase,11|23|37,3,4.69,previews/L02.jpg
+M01,"Hot stack, black bar",instagram,M,loud,hot,stack_caps,hot_paper,hot,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,4.69,previews/M01.jpg
+M02,Hot marker note,instagram,M,loud,hot,marker,hot_paper,hot,anton,marker,script,universal,3,8,,no,suffix,11|23|37,8,3.44,previews/M02.jpg
+M03,Hot grunge keyword on a bar,instagram,M,loud,hot,keyword_spotlight,hot_grunge,hot,bebas,,bar,universal,2,10,,no,word,11|23|37,9,4.72,previews/M03.jpg
+M04,"Hot label, heavy",instagram,M,loud,hot,modern_label,hot_paper,hot,archivoblack,,colour,universal,3,10,,no,phrase,11|23|37,9,3.39,previews/M04.jpg
+M05,"Hot serif, centred",instagram,M,loud,hot,editorial_center,hot_paper,hot,dmserif,,colour,universal,4,16,,yes,phrase,11|23|37,12,3.39,previews/M05.jpg

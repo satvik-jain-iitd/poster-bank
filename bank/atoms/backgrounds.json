@@ -1,0 +1,247 @@
+{
+ "_doc": "Procedural recipes: drawn by engine/bg.py from params + seed, so the same seed always gives the same picture. tone must match the palette tone. energy: loud | calm | both. calm_zones: where text may sit, as [y0, y1] shares of height.",
+ "grunge_dark": {
+  "kind": "grunge",
+  "tone": "dark",
+  "energy": "loud",
+  "params": {
+   "colour": "#151515",
+   "lift": 0.1,
+   "scratches": 90,
+   "dust": 1500,
+   "scratch_colour": "#F5F1E8"
+  },
+  "grade": {
+   "vignette": 0.38,
+   "grain": 0.035
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "plaster_dark": {
+  "kind": "grunge",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "colour": "#1A1A1A",
+   "lift": 0.14,
+   "scratches": 25,
+   "dust": 450,
+   "scratch_colour": "#F5F1E8"
+  },
+  "grade": {
+   "vignette": 0.3,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "tally_wall": {
+  "kind": "grunge",
+  "tone": "dark",
+  "energy": "calm",
+  "params": {
+   "colour": "#131313",
+   "lift": 0.08,
+   "scratches": 50,
+   "dust": 600,
+   "scratch_colour": "#F5F1E8",
+   "tally": {
+    "colour": "#F5F1E8",
+    "alpha": 22,
+    "alpha_end": 70,
+    "density": 0.92,
+    "top": 0.64,
+    "bottom": 0.895,
+    "mark_h": 0.052,
+    "stroke": 3,
+    "left": 0.08,
+    "right": 0.93,
+    "accent": {
+     "colour": "#E4572E",
+     "weight": 1.7
+    }
+   }
+  },
+  "grade": {
+   "vignette": 0.34,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "top": [
+    0.1,
+    0.6
+   ]
+  },
+  "themes": [
+   "repetition",
+   "habit",
+   "consistency",
+   "progress",
+   "patience",
+   "discipline"
+  ]
+ },
+ "paper_cream": {
+  "kind": "paper",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "colour": "#F1E9DC"
+  },
+  "grade": {
+   "vignette": 0.1,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "window_light": {
+  "kind": "light_wall",
+  "tone": "light",
+  "energy": "calm",
+  "params": {
+   "colour": "#EEE4D6",
+   "light_colour": "#FFE2B5",
+   "angle": -27,
+   "slats": 7,
+   "softness": 14,
+   "dx": 0.2,
+   "dy": -0.1,
+   "shade_min": 0.87
+  },
+  "grade": {
+   "vignette": 0.14,
+   "grain": 0.022
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "orb_top": {
+  "kind": "orb",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "colour": "#F3ECE0",
+   "blur": 150,
+   "orbs": [
+    {
+     "x": 0.88,
+     "y": 0.1,
+     "r": 0.36,
+     "colour": "#E4572E",
+     "alpha": 215
+    },
+    {
+     "x": 0.99,
+     "y": 0.0,
+     "r": 0.18,
+     "colour": "#F2A65A",
+     "alpha": 180
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "bottom": [
+    0.42,
+    0.85
+   ]
+  }
+ },
+ "orb_bottom": {
+  "kind": "orb",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "colour": "#F3ECE0",
+   "blur": 150,
+   "orbs": [
+    {
+     "x": 0.1,
+     "y": 0.92,
+     "r": 0.36,
+     "colour": "#E4572E",
+     "alpha": 215
+    },
+    {
+     "x": 0.0,
+     "y": 1.0,
+     "r": 0.18,
+     "colour": "#F2A65A",
+     "alpha": 180
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.52
+   ]
+  }
+ },
+ "hot_paper": {
+  "kind": "paper",
+  "tone": "hot",
+  "energy": "both",
+  "params": {
+   "colour": "#E4572E"
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.02
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "hot_grunge": {
+  "kind": "grunge",
+  "tone": "hot",
+  "energy": "loud",
+  "params": {
+   "colour": "#DD5129",
+   "lift": 0.12,
+   "scratches": 60,
+   "dust": 900,
+   "scratch_colour": "#F5B48A",
+   "dark": 0.02
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.02
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "_doc": "Test copy for the QA gate: shaped exactly like the n8n copy tagger's output. Covers 1 to 19 words, long words, apostrophes, two-sentence quotes, authors, hero + support splits, and LinkedIn covers.",
+ "instagram": [
+  {
+   "id": "q01",
+   "hero": "Focus.",
+   "emphasis_candidates": [
+    "Focus."
+   ],
+   "themes": [
+    "focus"
+   ]
+  },
+  {
+   "id": "q02",
+   "hero": "Stay hungry.",
+   "emphasis_candidates": [
+    "hungry."
+   ],
+   "themes": [
+    "hustle"
+   ]
+  },
+  {
+   "id": "q03",
+   "hero": "Be patient.",
+   "emphasis_candidates": [
+    "patient."
+   ],
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "id": "q04",
+   "hero": "Discipline beats motivation.",
+   "emphasis_candidates": [
+    "Discipline",
+    "motivation."
+   ],
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "id": "q05",
+   "hero": "Success starts with self-discipline.",
+   "emphasis_candidates": [
+    "self-discipline.",
+    "Success"
+   ],
+   "themes": [
+    "discipline",
+    "success",
+    "start"
+   ]
+  },
+  {
+   "id": "q06",
+   "hero": "Small steps every day.",
+   "emphasis_candidates": [
+    "every day.",
+    "Small steps"
+   ],
+   "themes": [
+    "progress",
+    "habit"
+   ]
+  },
+  {
+   "id": "q07",
+   "hero": "Uncomfortable is where growth begins.",
+   "emphasis_candidates": [
+    "growth begins.",
+    "Uncomfortable"
+   ],
+   "themes": [
+    "growth"
+   ]
+  },
+  {
+   "id": "q08",
+   "hero": "Do it even when nobody is watching.",
+   "breaks": [
+    "Do it even",
+    "when nobody",
+    "is watching."
+   ],
+   "emphasis_candidates": [
+    "nobody is watching.",
+    "nobody"
+   ],
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "id": "q09",
+   "hero": "Discipline is a form of self-respect.",
+   "breaks": [
+    "Discipline is",
+    "a form of",
+    "self-respect."
+   ],
+   "emphasis_candidates": [
+    "self-respect.",
+    "Discipline"
+   ],
+   "themes": [
+    "discipline",
+    "self_respect"
+   ]
+  },
+  {
+   "id": "q10",
+   "hero": "You don’t have to be extreme, just consistent.",
+   "emphasis_candidates": [
+    "just consistent.",
+    "consistent."
+   ],
+   "themes": [
+    "consistency"
+   ]
+  },
+  {
+   "id": "q11",
+   "hero": "Hustle in silence. Let success be the noise.",
+   "breaks": [
+    "Hustle in silence.",
+    "Let success",
+    "be the noise."
+   ],
+   "emphasis_candidates": [
+    "the noise.",
+    "silence."
+   ],
+   "themes": [
+    "hustle",
+    "silence"
+   ]
+  },
+  {
+   "id": "q12",
+   "hero": "It never gets easier. You just get stronger.",
+   "emphasis_candidates": [
+    "stronger.",
+    "easier."
+   ],
+   "themes": [
+    "resilience"
+   ]
+  },
+  {
+   "id": "q13",
+   "hero": "The pain you feel today is the strength you feel tomorrow.",
+   "emphasis_candidates": [
+    "strength",
+    "tomorrow."
+   ],
+   "themes": [
+    "resilience"
+   ]
+  },
+  {
+   "id": "q14",
+   "hero": "Start where you are. Use what you have. Do what you can.",
+   "author": "Arthur Ashe",
+   "emphasis_candidates": [
+    "Do what you can.",
+    "Start"
+   ],
+   "themes": [
+    "start",
+    "action"
+   ]
+  },
+  {
+   "id": "q15",
+   "hero": "Courage is not the absence of fear, but the triumph over it.",
+   "author": "Nelson Mandela",
+   "emphasis_candidates": [
+    "triumph",
+    "Courage"
+   ],
+   "themes": [
+    "courage"
+   ]
+  },
+  {
+   "id": "q16",
+   "hero": "What you do every day matters more than what you do once in a while.",
+   "author": "Gretchen Rubin",
+   "emphasis_candidates": [
+    "every day",
+    "matters"
+   ],
+   "themes": [
+    "habit",
+    "consistency"
+   ]
+  },
+  {
+   "id": "q17",
+   "hero": "Choosing what matters over what is easy.",
+   "support": "The quiet repetition of small actions that eventually creates extraordinary results.",
+   "emphasis_candidates": [
+    "quiet repetition",
+    "what is easy."
+   ],
+   "themes": [
+    "repetition",
+    "habit"
+   ]
+  },
+  {
+   "id": "q18",
+   "hero": "Discipline is a form of self-respect.",
+   "support": "Stay focused. Even when it’s hard.",
+   "emphasis_candidates": [
+    "self-respect.",
+    "Discipline"
+   ],
+   "themes": [
+    "discipline",
+    "self_respect"
+   ]
+  },
+  {
+   "id": "q19",
+   "hero": "Done is better than perfect.",
+   "support": "Ship the small version today and improve it tomorrow.",
+   "emphasis_candidates": [
+    "Done",
+    "small version"
+   ],
+   "themes": [
+    "action",
+    "progress"
+   ]
+  },
+  {
+   "id": "q20",
+   "hero": "Motivation gets you going.",
+   "support": "Habit is what keeps you going when the motivation is gone.",
+   "emphasis_candidates": [
+    "Habit",
+    "keeps you going"
+   ],
+   "themes": [
+    "habit",
+    "consistency"
+   ]
+  },
+  {
+   "id": "q21",
+   "hero": "Little by little.",
+   "support": "A little becomes a lot when you never stop showing up.",
+   "emphasis_candidates": [
+    "never stop",
+    "Little"
+   ],
+   "themes": [
+    "progress",
+    "consistency",
+    "repetition"
+   ]
+  }
+ ],
+ "linkedin": [
+  {
+   "id": "l01",
+   "hook": "365 tiny actions beat one big plan.",
+   "subline": "What a year of small reps taught me",
+   "name": "Creator Name",
+   "slides": 6,
+   "emphasis_candidates": [
+    "one big plan."
+   ]
+  },
+  {
+   "id": "l02",
+   "hook": "The boring habit behind every result I am proud of.",
+   "subline": "Six slides, two minutes",
+   "name": "Creator Name",
+   "slides": 6,
+   "emphasis_candidates": [
+    "boring habit"
+   ]
+  },
+  {
+   "id": "l03",
+   "hook": "Stop planning. Start shipping.",
+   "subline": "Three rules I follow every week",
+   "name": "Creator Name",
+   "slides": 5,
+   "emphasis_candidates": [
+    "Start shipping."
+   ]
+  }
+ ]
+}

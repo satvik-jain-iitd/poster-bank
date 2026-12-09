@@ -1,0 +1,7 @@
+{
+ "_doc": "Closed lists. The copy tagger in n8n must pick only from these, so the selector can match kits by meaning.",
+ "themes": ["universal", "discipline", "repetition", "habit", "consistency", "progress", "patience", "start", "action", "courage", "focus", "growth", "self_respect", "silence", "hustle", "calm", "resilience", "success"],
+ "moods": ["defiant", "calm", "warm", "proud", "urgent", "reflective", "hopeful", "playful"],
+ "labels": ["NOTE TO SELF", "REMINDER", "TODAY", "RULE", "DAILY"],
+ "energies": ["loud", "calm"]
+}

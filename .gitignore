@@ -1,0 +1,6 @@
+fonts/*.ttf
+fonts/*-LICENSE.txt
+qa/out/
+__pycache__/
+*.pyc
+.DS_Store

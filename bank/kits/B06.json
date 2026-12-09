@@ -1,0 +1,42 @@
+{
+ "id": "B06",
+ "name": "Start line rule, Oswald",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "grunge_dark",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark",
+ "fonts": {
+  "hero": "oswald"
+ },
+ "emphasis": "bar",
+ "decor": [
+  "paint_line"
+ ],
+ "label": true,
+ "author": false,
+ "support": false,
+ "themes": [
+  "start",
+  "action",
+  "discipline"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   2,
+   8
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "phrase"
+ }
+}
