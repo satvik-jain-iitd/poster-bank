@@ -34,10 +34,11 @@ then skips the quote and sends an alert.
 | `selector.js` | picks kits: limits, themes, rotation memory | paste into a Code node |
 | `copy_check.js` | proves the tagger kept every word, cleans emphasis/themes/mood | paste into a Code node |
 
-Fetch with an HTTP Request node:
-`GET https://raw.githubusercontent.com/<owner>/<repo>/main/dist/bank.json`
-For a private repo, add a header credential `Authorization: Bearer <fine-grained token with read access to this repo>`.
-Pin a version with a tag instead of `main`: `.../v1.0.0/dist/bank.json`.
+Fetch with an HTTP Request node (public repo, no credential needed):
+`GET https://raw.githubusercontent.com/satvik-jain-iitd/poster-bank/main/dist/bank.json`
+Check `manifest.json` first (same folder): `gate` must be `PASS` and `version` must match `bank.json`.
+To pin a version, create a release tag on GitHub (for example `v1.0.0` on this commit) and fetch
+`.../poster-bank/v1.0.0/dist/bank.json` instead of `main`.
 
 ## Daily n8n flow
 
