@@ -30,6 +30,34 @@ def _draw_run(d, x, y, run):
     return bb, x - tr
 
 
+def _advance(run):
+    f = fonts.load(run["font"], run["size"], run.get("italic", False), run.get("weight"))
+    tr = run.get("tracking", 0) * run["size"]
+    if tr == 0:
+        return f.getlength(run["text"])
+    return sum(f.getlength(ch) + tr for ch in run["text"]) - tr
+
+
+def _draw_marks(d, op, space):
+    """a highlighter block behind each group of side-by-side runs that carry a "mark" colour (the emphasis on a
+    palette whose accent colour cannot reach 4.5 to 1 on its background). Drawn before the words."""
+    x, groups = op["x"], []
+    for k, run in enumerate(op["runs"]):
+        w = _advance(run)
+        m = run.get("mark")
+        if m:
+            c = fonts.cap_height(fonts.load(run["font"], run["size"], run.get("italic", False), run.get("weight")))
+            if groups and groups[-1]["colour"] == m and groups[-1]["end_k"] == k - 1:
+                groups[-1].update(x1=x + w, end_k=k, cap=max(groups[-1]["cap"], c))
+            else:
+                groups.append({"colour": m, "x0": x, "x1": x + w, "end_k": k, "cap": c})
+        x += w + (space if k < len(op["runs"]) - 1 else 0)
+    for g in groups:
+        c = g["cap"]
+        d.rectangle([g["x0"] - 0.07 * c, op["y"] - c - 0.09 * c, g["x1"] + 0.07 * c, op["y"] + 0.25 * c],
+                    fill=hexrgb(g["colour"]))
+
+
 def _paint_line(img, op, seed):
     w, h = img.size
     x, y, lw, lh = op["box"]
@@ -79,14 +107,15 @@ def render(background: Image.Image, plan: dict, seed: int):
             d = ImageDraw.Draw(img, "RGBA")
             if op.get("bar"):
                 d.rectangle(op["bar"]["rect"], fill=hexrgb(op["bar"]["colour"]))
+            space = fonts.load(op["runs"][0]["font"], op["runs"][0]["size"], False, op["runs"][0].get("weight")).getlength(" ")
+            _draw_marks(d, op, space)
             x = op["x"]
             runs_out = []
-            space = fonts.load(op["runs"][0]["font"], op["runs"][0]["size"], False, op["runs"][0].get("weight")).getlength(" ")
             for k, run in enumerate(op["runs"]):
                 bb, x = _draw_run(d, x, op["y"], run)
                 runs_out.append({"bbox": bb, "colour": run["colour"], "size": run["size"], "font": run["font"],
-                                 "italic": run.get("italic", False), "text": run["text"],
-                                 "bar": op["bar"]["colour"] if op.get("bar") else None})
+                                 "italic": run.get("italic", False), "weight": run.get("weight"), "text": run["text"],
+                                 "bar": run.get("mark") or (op["bar"]["colour"] if op.get("bar") else None)})
                 if k < len(op["runs"]) - 1:
                     x += space
             box = (min(r["bbox"][0] for r in runs_out), min(r["bbox"][1] for r in runs_out),

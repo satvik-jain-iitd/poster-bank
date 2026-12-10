@@ -73,4 +73,6 @@ def make_poster(bank: dict, kit_id: str, copy: dict, seed: int | None = None):
     img = bg.apply_grade(img, grade, seed)
     errors, warnings, metrics = checks.run_all(kit, copy, p, items, behind, platform)
     report.update(errors=errors, warnings=warnings, metrics=metrics, ok=not errors)
+    if platform == "instagram":
+        report["design"] = checks.design_facts(kit, items, bank, metrics.get("letter_px"))
     return img, report

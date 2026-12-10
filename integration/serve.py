@@ -66,7 +66,9 @@ def studio_shape(b, kit_id, img, rep, warnings):
         "palette": [pal["base"], pal["ink"], pal["accent"]],
         "contrast_ratio": m.get("min_contrast"),
         "background": {"id": kit_id, "source": "bank", "credit_text": ""},
-        "legibility": {"checks": "PASS", "min_contrast": m.get("min_contrast"), "min_size_px": m.get("min_size_px")},
+        "legibility": {"checks": "PASS", "min_contrast": m.get("min_contrast"), "min_size_px": m.get("min_size_px"),
+                       "letter_px": m.get("letter_px")},
+        "design": rep.get("design"),    # the drawer's facts for INSTA-6 (its input "design", audit plan A13)
         "warnings": warnings,
     }
 

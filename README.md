@@ -13,7 +13,7 @@ checked 837 renders.
 |---|---|---|
 | Invent ideas, make parts (backgrounds, fonts, layouts, palettes), combine them into kits | Claude, weekly | Claude tokens, weekly |
 | `qa/validate_kits.py`: refuses kits that break a rule (13 rules, `bank/atoms/rules.json`) | code | free |
-| `qa/gate.py`: renders every kit with every test quote it promises to handle, on each of its 3 seeds, and checks WCAG contrast, safe zone, Instagram grid crop, overlaps, word preservation, glyphs, minimum sizes | code | free |
+| `qa/gate.py`: renders every kit with every test quote it promises to handle, on each of its 3 seeds, and checks WCAG contrast, safe zone, Instagram grid crop, overlaps, word preservation, glyphs, minimum sizes. Instagram kits follow INSTA-6's picture rules: every word at 4.5:1 or more against the worst bit of background behind it, and quote letters (median line, cap height) of 49 px or more, which is 18 px on a 390 px phone | code | free |
 | `qa/review.py`: Claude looks at each kit's contact sheet and approves it; the approval is locked to the kit's fingerprint | Claude | once per kit |
 | `qa/build.py`: writes `dist/`; leaves out any kit that failed, was not approved, or changed after review | code | free |
 | n8n: tag the copy (1 small model call), check it (`copy_check.js`), pick a kit (`selector.js`), render, check again, post | n8n + Poster Studio | 1 call per poster |
@@ -22,6 +22,13 @@ There are four safety nets. First, kits are built only from parts that suit each
 every kit. Third, a person-style visual review approves it. Fourth, the same checks run again on the real poster
 at runtime. A poster that fails the runtime check is never posted: n8n tries the next candidate, then a safe kit,
 then skips the quote and sends an alert.
+
+## Design facts for the auditor
+
+Every Instagram render reports `design` (INSTA-6 input, audit plan A13): background kind (`paper` or `abstract`, from the
+background's `audit_kind`), fonts, quote size, letter height, text block, line count, text colour, weakest contrast and one
+entry per text item. The service returns it with the poster, and INSTA-3 passes it to the audit gate, because the auditor's
+pixel reader cannot see lines of words on a textured background.
 
 ## Files for n8n (`dist/`)
 

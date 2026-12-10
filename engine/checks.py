@@ -7,6 +7,8 @@ import re
 import numpy as np
 
 from . import fonts
+from .filler import MIN_LETTER_PX
+from . import ENGINE_VERSION
 from .bg import hexrgb
 from .breaker import clean
 
@@ -73,10 +75,14 @@ def run_all(kit, copy, plan, items, behind, platform="instagram"):
                 if len(reg) == 0:
                     continue
                 ls = _lum_arr(reg[:: max(1, len(reg) // 3000)])
-                bl = float(np.quantile(ls, 0.95 if tl > 0.5 else 0.05))
+                # the worst case: the brightest bit behind a word that is lighter than its background, the darkest bit
+                # behind a word that is darker (an orange word on a dark wall is the lighter one, though under 0.5)
+                bl = float(np.quantile(ls, 0.95 if tl > float(np.median(ls)) else 0.05))
             cr = ratio(tl, bl)
+            r["contrast"] = round(cr, 2)
             large = r.get("large") or r["size"] >= 0.05 * W
-            need = 3.0 if large else 4.5
+            # Instagram posts pass INSTA-6's audit, whose rule is 4.5 to 1 for every text (VIS-M4, VIS-C11), large or not.
+            need = 4.5 if platform == "instagram" else (3.0 if large else 4.5)
             min_ratio = min(min_ratio, cr)
             if cr < need:
                 errors.append(f"contrast {cr:.1f} < {need} for '{r['text']}' ({it['role']})")
@@ -107,5 +113,71 @@ def run_all(kit, copy, plan, items, behind, platform="instagram"):
     # 8 handle present on Instagram
     if platform == "instagram" and not any(it["role"] == "handle" for it in texts):
         errors.append("signature handle missing")
+    # 9 quote letters big enough on a phone (INSTA-6 VIS-M4 and VIS-C12): the median cap height of the quote lines,
+    # hero and support, scaled to a 390 px phone, must be at least 18 px, so at least 49 px on the 1080 px poster.
+    letter = quote_letter_px(texts)
+    if platform == "instagram" and letter is not None and letter < MIN_LETTER_PX:
+        errors.append(f"quote letters {letter}px high (median line) < {MIN_LETTER_PX}px: under 18 px on a phone")
     return errors, warnings, {"min_contrast": round(min_ratio, 2), "text_items": len(texts),
-                              "min_size_px": round(plan["min_size"], 1)}
+                              "min_size_px": round(plan["min_size"], 1), "letter_px": letter}
+
+
+QUOTE_ROLES = ("hero", "support", "hero_script")
+
+
+def _line_cap(it):
+    """cap height in px of one drawn line: its largest run, measured on the font it was drawn with."""
+    r = max(it["runs"], key=lambda x: x["size"])
+    return fonts.cap_height(fonts.load(r["font"], r["size"], r.get("italic", False), r.get("weight")))
+
+
+def quote_letter_px(texts):
+    """the usual letter height of the quote: the median cap height of its lines (the lower middle one when the
+    count is even). INSTA-6 measures the median line too; this is the drawer's own measure of it."""
+    caps = sorted(_line_cap(it) for it in texts if it["role"] in QUOTE_ROLES and it["runs"])
+    if not caps:
+        return None
+    return int(round(caps[(len(caps) - 1) // 2]))
+
+
+AUDIT_ROLE = {"hero": "quote", "support": "quote", "hero_script": "focal", "author": "author", "handle": "handle"}
+
+
+def design_facts(kit, items, bank, letter):
+    """the drawer's facts for INSTA-6 (its input "design", audit plan A13): where the words are, how many lines,
+    the letter size, the fonts, the colours and the weakest contrast. Every number is measured on this render."""
+    texts = [it for it in items if it["runs"] and it["role"] in QUOTE_ROLES + ("author",)]
+    if not texts:
+        return None
+    x0 = min(it["bbox"][0] for it in texts); y0 = min(it["bbox"][1] for it in texts)
+    x1 = max(it["bbox"][2] for it in texts); y1 = max(it["bbox"][3] for it in texts)
+    every = [it for it in items if it["runs"]]
+    runs = [r for it in every for r in it["runs"] if "contrast" in r]
+    hero_runs = [r for it in texts if it["role"] == "hero" for r in it["runs"]] or [r for it in texts for r in it["runs"]]
+    names = {fid: bank["fonts"][fid]["name"] for fid in {r["font"] for r in runs}}
+    plain = [r for r in hero_runs if r["colour"] == max({x["colour"] for x in hero_runs}, key=[x["colour"] for x in hero_runs].count)]
+    out_items = []
+    for it in every:
+        role = AUDIT_ROLE.get(it["role"])
+        if not role:
+            continue
+        r = max(it["runs"], key=lambda x: x["size"])
+        bx = it["bbox"]
+        out_items.append({"role": role, "box": [int(bx[0]), int(bx[1]), int(bx[2] - bx[0]), int(bx[3] - bx[1])],
+                          "font_family": names[r["font"]], "size_px": round(float(r["size"]), 1), "colour": r["colour"].upper(),
+                          "worst": min(x.get("contrast", 99) for x in it["runs"])})
+    return {
+        "v": 1,
+        "background": bank["backgrounds"][kit["background"]].get("audit_kind", "abstract"),
+        "style_id": kit["id"],
+        "font_family": names[hero_runs[0]["font"]],
+        "fonts": sorted(set(names.values())),
+        "quote_size_px": round(float(max(r["size"] for r in hero_runs)), 1),
+        "letter_px": letter,
+        "block": [int(x0), int(y0), int(x1 - x0), int(y1 - y0)],
+        "lines": sum(1 for it in texts if it["role"] in QUOTE_ROLES),
+        "text_colour": plain[0]["colour"].upper(),
+        "contrast_p5": round(min(r["contrast"] for r in runs), 2) if runs else 0,
+        "ruler": f"poster-bank {ENGINE_VERSION}: WCAG contrast per word vs the blurred background",
+        "items": out_items[:12],
+    }

@@ -1,28 +1,28 @@
 {
- "_doc": "Brand @tinkermindset. Roles: base = background, ink = main text, accent = emphasis, bar_text = text on an emphasis bar, script = script word colour, sig_bar = signature bar colour. bar = fill of an emphasis bar. accent on light is #A3361A: the QA gate measured #B83C1A at 2.95:1 on window-light shadows. accent_small = accent for text under 5% of the width (labels, support emphasis), tuned for 4.5:1.",
+ "_doc": "Brand @tinkermindset. Roles: base = background, ink = main text, accent = emphasis, bar_text = text on an emphasis bar, script = script word colour, sig_bar = signature bar colour. bar = fill of an emphasis bar. Every text colour is tuned for INSTA-6's rule of 4.5:1 for every text, measured by the QA gate against the worst bit of background behind each word: light accent #7A2410 (window-light shadows reach luminance 0.48), dark accent #FF8A4C (grunge scratches lift the wall to 0.03). Cream on orange is only 3.5:1, so the hot palette sets emphasis_mark: emphasised words go in bar_text on a bar-coloured block, and script words take the ink colour.",
  "dark": {
   "tone": "dark",
   "base": "#151515",
   "ink": "#F5F1E8",
-  "accent": "#E4572E",
+  "accent": "#FF8A4C",
   "bar_text": "#111111",
-  "script": "#E4572E",
+  "script": "#FF8A4C",
   "sig_bar": "#E4572E",
   "quiet": "#B9B2A6",
   "bar": "#E4572E",
-  "accent_small": "#F26B43"
+  "accent_small": "#FF9A62"
  },
  "light": {
   "tone": "light",
   "base": "#F1E9DC",
   "ink": "#111111",
-  "accent": "#A3361A",
+  "accent": "#7A2410",
   "bar_text": "#F5F1E8",
-  "script": "#A3361A",
+  "script": "#7A2410",
   "sig_bar": "#E4572E",
   "quiet": "#4A4640",
   "bar": "#A3361A",
-  "accent_small": "#8F2F14"
+  "accent_small": "#6E200E"
  },
  "hot": {
   "tone": "hot",
@@ -30,10 +30,11 @@
   "ink": "#0B0B0B",
   "accent": "#FFF8F0",
   "bar_text": "#F5F1E8",
-  "script": "#FFF8F0",
+  "script": "#0B0B0B",
   "sig_bar": "#111111",
   "quiet": "#111111",
   "bar": "#111111",
-  "accent_small": "#0B0B0B"
+  "accent_small": "#0B0B0B",
+  "emphasis_mark": true
  }
 }

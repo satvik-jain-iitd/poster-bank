@@ -1,6 +1,6 @@
 {
- "version": "1.1.0",
- "built_at": "2026-12-10T03:41:26Z",
+ "version": "1.2.0",
+ "built_at": "2026-12-10T05:58:04Z",
  "gate": "PASS",
  "kits": 40,
  "kits_by_platform": {
@@ -9,8 +9,8 @@
  },
  "renders_checked": 960,
  "excluded": {},
- "engine_version": "1.0.0",
- "engine_sha": "14d9fa1dc20136e9",
- "review": "2026-12-10_r3.json",
- "bank_sha256": "cb7f3bc12ca585fe98940f932b9224aed4dd4a9cf2ebc15e127c13bb36eec30f"
+ "engine_version": "1.1.0",
+ "engine_sha": "cb21534e8bf383ee",
+ "review": "2026-12-10_r4.json",
+ "bank_sha256": "d0d0d835a6a905a4b1abf11d290712873183e2db0fa159ac0dd6dcc454ba6493"
 }

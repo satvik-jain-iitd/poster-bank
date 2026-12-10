@@ -19,8 +19,36 @@ SIG_Y = 0.955 * H     # handle baseline
 SMALL_FONT = "inter"
 
 
+MIN_LETTER_PX = 49    # Instagram: the usual quote letter (cap height) must be 18 px or more on a 390 px phone (INSTA-6 VIS-M4)
+
+
 class NoFit(Exception):
     pass
+
+
+def is_ig(kit):
+    return kit.get("platform", "instagram") == "instagram"
+
+
+def size_for_cap(font_id, target, italic=False, weight=None):
+    """the smallest whole font size whose cap height is at least target px."""
+    s = max(8, int(target * 100 / max(1, cap(font_id, 100, italic, weight))))
+    while cap(font_id, s, italic, weight) < target:
+        s += 1
+    return float(s)
+
+
+def emph_style(kind, pal):
+    """the look of the emphasised words. A palette marked emphasis_mark (an accent that cannot reach 4.5 to 1 on its
+    own background, like cream on orange) puts the words in bar_text on a block of the bar colour instead."""
+    if kind not in ("italic", "colour"):
+        return None
+    e = {"colour": pal["accent"]}
+    if kind == "italic":
+        e["italic"] = True
+    if pal.get("emphasis_mark"):
+        e.update(colour=pal["bar_text"], mark=pal["bar"])
+    return e
 
 
 # ----------------------------------------------------------------------------- helpers
@@ -222,9 +250,7 @@ def _stack(kit, copy, pal, bg, L, rows, span, font, weight, upper_case, align=No
         if i:
             y += _gap(r, rows[i - 1], c, caps[i - 1])
         ws = [upper(w) for w in r["words"]] if upper_case else list(r["words"])
-        emph = None
-        if kit["emphasis"] == "colour":
-            emph = {"colour": pal["accent"]}
+        emph = emph_style("colour", pal) if kit["emphasis"] == "colour" else None
         runs = make_runs(ws, r["offset"], span, dict(base, size=size), emph)
         if r["bar"]:
             for run in runs:
@@ -269,6 +295,9 @@ def keyword_spotlight(kit, copy, pal, bg, L):
     bar = kit["emphasis"] == "bar"
     ksize = min(fit_size_width(font, upper(key), BOXW * (0.88 if bar else 1.0), weight=weight), L["max_size"] * W)
     ssize, strack = 0.040 * W, 0.26
+    if is_ig(kit):
+        # the small lines hold most of the quote's words, so they set the usual letter size: 49 px caps or more
+        ssize, strack = max(ssize, size_for_cap(SMALL_FONT, MIN_LETTER_PX + 0.5, weight=800)), 0.12
     pre_lines = wrap_small(upper(" ".join(pre)), SMALL_FONT, ssize, BOXW, strack, 800) if pre else []
     post_lines = wrap_small(upper(" ".join(post)), SMALL_FONT, ssize, BOXW, strack, 800) if post else []
     y0, y1 = zone_of(kit, bg)
@@ -291,6 +320,8 @@ def keyword_spotlight(kit, copy, pal, bg, L):
         total, kc = heights(ksize)
     if ksize < L["min_size"] * W:
         raise NoFit("keyword would be smaller than the kit's minimum")
+    if kc < 1.8 * sc:
+        raise NoFit("keyword would not stand out from the small lines")
     top = place_block(total, y0, y1, kit.get("anchor", "center"))
     ops, pieces, y = [], [], top
     for i, t in enumerate(pre_lines):
@@ -365,11 +396,7 @@ def uniform_block(kit, copy, pal, bg, L, words, font, italic_ok, align, gap_rati
                         span, None, own_line=False, even=0.6)
     if not lines:
         raise NoFit("no clean line breaks")
-    emph = None
-    if kit["emphasis"] == "italic":
-        emph = {"italic": True, "colour": pal["accent"]}
-    elif kit["emphasis"] == "colour":
-        emph = {"colour": pal["accent"]}
+    emph = emph_style(kit["emphasis"], pal)
     ref = 100.0
     base = {"font": font, "colour": pal["ink"], "weight": weight}
     widths, idx = [], 0
@@ -396,6 +423,12 @@ def editorial(kit, copy, pal, bg, L, align):
     y0, y1 = zone_of(kit, bg)
     ssize, strack = 0.029 * W, 0.14
     sup_lines = wrap_small(upper(support), SMALL_FONT, ssize, BOXW, strack, 600, 2) if support else []
+    if is_ig(kit) and sup_lines and len(sup_lines) >= len(lines):
+        # the support lines would set the usual letter size (the median line), so they grow to 49 px caps
+        ssize, strack = size_for_cap(SMALL_FONT, MIN_LETTER_PX + 0.5, weight=600), 0.06
+        sup_lines = wrap_small(upper(support), SMALL_FONT, ssize, BOXW, strack, 600, 3)
+        if len(sup_lines) >= len(lines) and len(lines) + len(sup_lines) > 2 * len(lines) + 1:
+            raise NoFit("support too long for phone-size letters")
 
     def measure(s):
         c = cap(font, s, weight=weight)
@@ -420,6 +453,8 @@ def editorial(kit, copy, pal, bg, L, align):
         total, c, g = measure(size)
     if size < L["min_size"] * W:
         raise NoFit("text would be smaller than the kit's minimum")
+    if sup_lines and size < 1.35 * ssize:
+        raise NoFit("the hero would not stand out from the support")
     top = place_block(total, y0, y1, kit.get("anchor", "center"))
     ops, pieces, y = [], [], top
     if glyph:
@@ -537,20 +572,43 @@ def hero_support(kit, copy, pal, bg, L):
                                             kit.get("line_chars", L["line_chars"]), L["lines"], L["max_size"],
                                             L["min_size"], weight, hspan)
     sfont = kit["fonts"]["support"]
-    ssize, maxw = 0.040 * W, 0.76 * W
-    sbase = {"font": sfont, "size": ssize, "colour": pal["ink"], "weight": 500}
+    maxw = 0.76 * W
     semph = {"colour": pal.get("accent_small", pal["accent"]), "weight": 700}
-    # wrap the support by measured width, keeping one run per word
-    slines, cur, idx = [], [], 0
-    for k, w in enumerate(swords):
-        trial = make_runs(cur + [w], k - len(cur), sspan, sbase, semph)
-        if cur and line_width(trial) > maxw:
-            slines.append((cur, k - len(cur)))
-            cur = [w]
+
+    def wrap_support(ssize):
+        sbase = {"font": sfont, "size": ssize, "colour": pal["ink"], "weight": 500}
+        out, cur = [], []
+        for k, w in enumerate(swords):    # wrap by measured width, keeping one run per word
+            trial = make_runs(cur + [w], k - len(cur), sspan, sbase, semph)
+            if cur and line_width(trial) > maxw:
+                out.append((cur, k - len(cur)))
+                cur = [w]
+            else:
+                cur.append(w)
+        if cur:
+            out.append((cur, len(swords) - len(cur)))
+        return sbase, out
+
+    ssize = 0.040 * W
+    sbase, slines = wrap_support(ssize)
+    # Instagram: the usual quote letter is the median line. Small support lines set it when they are at least as many
+    # as the hero lines. First try the hero on one more line than the support (most lines stay big); if the hero
+    # cannot break that way, the support grows to 49 px caps.
+    if is_ig(kit) and len(slines) >= len(lines):
+        want = len(slines) + 1
+        try_hero = None
+        if want <= L["lines"][1] and len(words) >= want:
+            try:
+                try_hero = uniform_block(kit, copy, pal, bg, L, words, font, False, "left", 0.42,
+                                         kit.get("line_chars", L["line_chars"]), (want, L["lines"][1]), L["max_size"],
+                                         L["min_size"], weight, hspan)
+            except NoFit:
+                try_hero = None
+        if try_hero and len(try_hero[0]) > len(slines):
+            lines, size, emph, base = try_hero
         else:
-            cur.append(w)
-    if cur:
-        slines.append((cur, len(swords) - len(cur)))
+            ssize = max(ssize, size_for_cap(sfont, MIN_LETTER_PX + 0.5, weight=500))
+            sbase, slines = wrap_support(ssize)
     if len(slines) > 5:
         raise NoFit("support needs more than 5 lines")
     y0, y1 = zone_of(kit, bg)
@@ -570,6 +628,8 @@ def hero_support(kit, copy, pal, bg, L):
         total, c = measure(size)
     if size < L["min_size"] * W:
         raise NoFit("text would be smaller than the kit's minimum")
+    if size < 1.35 * ssize:
+        raise NoFit("the hero would not stand out from the support")
     top = place_block(total, y0, y1, kit.get("anchor", "top"))
     ops, pieces, y, idx = [], [], top, 0
     for i, ln in enumerate(lines):

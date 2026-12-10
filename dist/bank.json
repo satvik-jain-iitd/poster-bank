@@ -1,6 +1,7 @@
 {
  "backgrounds": {
   "grunge_dark": {
+   "audit_kind": "abstract",
    "calm_zones": {
     "full": [
      0.12,
@@ -23,6 +24,7 @@
    "tone": "dark"
   },
   "hot_grunge": {
+   "audit_kind": "abstract",
    "calm_zones": {
     "full": [
      0.12,
@@ -46,6 +48,7 @@
    "tone": "hot"
   },
   "hot_paper": {
+   "audit_kind": "paper",
    "calm_zones": {
     "full": [
      0.12,
@@ -64,6 +67,7 @@
    "tone": "hot"
   },
   "orb_bottom": {
+   "audit_kind": "abstract",
    "calm_zones": {
     "top": [
      0.12,
@@ -99,6 +103,7 @@
    "tone": "light"
   },
   "orb_top": {
+   "audit_kind": "abstract",
    "calm_zones": {
     "bottom": [
      0.42,
@@ -134,6 +139,7 @@
    "tone": "light"
   },
   "paper_cream": {
+   "audit_kind": "paper",
    "calm_zones": {
     "full": [
      0.12,
@@ -152,6 +158,7 @@
    "tone": "light"
   },
   "plaster_dark": {
+   "audit_kind": "paper",
    "calm_zones": {
     "full": [
      0.12,
@@ -174,6 +181,7 @@
    "tone": "dark"
   },
   "tally_wall": {
+   "audit_kind": "abstract",
    "calm_zones": {
     "top": [
      0.1,
@@ -220,6 +228,7 @@
    "tone": "dark"
   },
   "window_light": {
+   "audit_kind": "abstract",
    "calm_zones": {
     "full": [
      0.12,
@@ -253,8 +262,8 @@
   "handle": "@tinkermindset",
   "name": "tinkermindset"
  },
- "engine_sha": "14d9fa1dc20136e9",
- "engine_version": "1.0.0",
+ "engine_sha": "cb21534e8bf383ee",
+ "engine_version": "1.1.0",
  "fonts": {
   "anton": {
    "case": "upper",
@@ -453,7 +462,7 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "9846556ad3d2c560",
+    "fingerprint": "077f937d2a9d6c9b",
     "min_contrast": 5.13,
     "renders": 36,
     "test_quotes": 12
@@ -500,8 +509,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "8bec232d4d78f09e",
-    "min_contrast": 5.13,
+    "fingerprint": "7e3dc3f44f162f15",
+    "min_contrast": 6.56,
     "renders": 36,
     "test_quotes": 12
    },
@@ -547,7 +556,7 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "3256d513fde2d0b0",
+    "fingerprint": "dc50aadf6af425d6",
     "min_contrast": 5.13,
     "renders": 36,
     "test_quotes": 12
@@ -597,8 +606,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "ea817c2c8a289cf2",
-    "min_contrast": 5.24,
+    "fingerprint": "87f94daeda3ecae5",
+    "min_contrast": 6.65,
     "renders": 27,
     "test_quotes": 9
    },
@@ -644,8 +653,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "8a2bf15d736c2516",
-    "min_contrast": 5.17,
+    "fingerprint": "4859706d1875eb7c",
+    "min_contrast": 6.56,
     "renders": 24,
     "test_quotes": 8
    },
@@ -695,7 +704,7 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "1f9da1a4ff56272c",
+    "fingerprint": "3d605988135e03bf",
     "min_contrast": 5.13,
     "renders": 12,
     "test_quotes": 4
@@ -742,8 +751,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "4abf980d6babcece",
-    "min_contrast": 4.73,
+    "fingerprint": "7090ffb3a2085b4f",
+    "min_contrast": 5.57,
     "renders": 27,
     "test_quotes": 9
    },
@@ -792,7 +801,7 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "0570b11d2f17304e",
+    "fingerprint": "3b3b5e86a9681d3c",
     "min_contrast": 6.01,
     "renders": 27,
     "test_quotes": 9
@@ -841,8 +850,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "0083537661799551",
-    "min_contrast": 3.19,
+    "fingerprint": "1b1598e5dc2993e9",
+    "min_contrast": 4.74,
     "renders": 39,
     "test_quotes": 13
    },
@@ -889,8 +898,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "97a3af08fa4be696",
-    "min_contrast": 4.56,
+    "fingerprint": "614dbc85474889fa",
+    "min_contrast": 6.3,
     "renders": 36,
     "test_quotes": 12
    },
@@ -937,8 +946,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "b72644497e980f75",
-    "min_contrast": 4.6,
+    "fingerprint": "d7fed25d3266ee95",
+    "min_contrast": 6.83,
     "renders": 36,
     "test_quotes": 12
    },
@@ -983,8 +992,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "5ead30a8d6f60f25",
-    "min_contrast": 3.53,
+    "fingerprint": "9270c668088ce281",
+    "min_contrast": 5.05,
     "renders": 36,
     "test_quotes": 12
    },
@@ -1034,8 +1043,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "f0bfd14dc276de98",
-    "min_contrast": 4.8,
+    "fingerprint": "6a24822ba54d9f88",
+    "min_contrast": 7.03,
     "renders": 15,
     "test_quotes": 5
    },
@@ -1080,8 +1089,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "985da40ced019545",
-    "min_contrast": 4.09,
+    "fingerprint": "30f7d251a83444f8",
+    "min_contrast": 6.07,
     "renders": 24,
     "test_quotes": 8
    },
@@ -1129,8 +1138,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "19cf210220f3f466",
-    "min_contrast": 4.48,
+    "fingerprint": "29d140c878046716",
+    "min_contrast": 5.57,
     "renders": 39,
     "test_quotes": 13
    },
@@ -1185,8 +1194,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "b6b914b880dcc788",
-    "min_contrast": 5.09,
+    "fingerprint": "28180202095ef0ce",
+    "min_contrast": 6.98,
     "renders": 15,
     "test_quotes": 5
    },
@@ -1233,8 +1242,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "18ca847709d7f2de",
-    "min_contrast": 4.58,
+    "fingerprint": "482ec5a469c9bce6",
+    "min_contrast": 5.73,
     "renders": 36,
     "test_quotes": 12
    },
@@ -1284,8 +1293,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "3a5f4b802d8f4dd0",
-    "min_contrast": 4.48,
+    "fingerprint": "6dc9482c52260aa8",
+    "min_contrast": 5.65,
     "renders": 15,
     "test_quotes": 5
    },
@@ -1335,8 +1344,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "fd2e11d4d15c3262",
-    "min_contrast": 5.0,
+    "fingerprint": "28a6f34d0d533807",
+    "min_contrast": 6.98,
     "renders": 15,
     "test_quotes": 5
    },
@@ -1382,8 +1391,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "65976e1ee5cfa00e",
-    "min_contrast": 5.15,
+    "fingerprint": "6c829eef8a01a825",
+    "min_contrast": 7.65,
     "renders": 27,
     "test_quotes": 9
    },
@@ -1429,8 +1438,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "7056e75924295bb0",
-    "min_contrast": 4.26,
+    "fingerprint": "188e51b43fa5e8a6",
+    "min_contrast": 6.33,
     "renders": 27,
     "test_quotes": 9
    },
@@ -1476,7 +1485,7 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "8ecf60e9b78546d1",
+    "fingerprint": "3c138d86520018c9",
     "min_contrast": 6.01,
     "renders": 36,
     "test_quotes": 12
@@ -1526,8 +1535,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "ec723b074664dafb",
-    "min_contrast": 4.79,
+    "fingerprint": "20b2dfcfe61e36d2",
+    "min_contrast": 7.11,
     "renders": 24,
     "test_quotes": 8
    },
@@ -1573,8 +1582,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "32906b27a30c1a3a",
-    "min_contrast": 4.75,
+    "fingerprint": "d37a6eac3276dcec",
+    "min_contrast": 7.05,
     "renders": 24,
     "test_quotes": 8
    },
@@ -1620,8 +1629,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "99ac5691cafa554b",
-    "min_contrast": 4.88,
+    "fingerprint": "07c4c2e00c148a69",
+    "min_contrast": 7.24,
     "renders": 12,
     "test_quotes": 4
    },
@@ -1667,8 +1676,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "18bc1274cb3ae84a",
-    "min_contrast": 4.96,
+    "fingerprint": "542cd8220faa95ff",
+    "min_contrast": 6.62,
     "renders": 12,
     "test_quotes": 4
    },
@@ -1714,8 +1723,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "5fbaaaa339923aa8",
-    "min_contrast": 4.16,
+    "fingerprint": "05a1e5821c6c9f1c",
+    "min_contrast": 5.33,
     "renders": 12,
     "test_quotes": 4
    },
@@ -1761,8 +1770,8 @@
    ],
    "tone": "hot",
    "verified": {
-    "fingerprint": "0a49f60ab35e2c76",
-    "min_contrast": 3.33,
+    "fingerprint": "32fef92b85380901",
+    "min_contrast": 4.67,
     "renders": 12,
     "test_quotes": 4
    },
@@ -1812,8 +1821,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "a66da82e62ed7957",
-    "min_contrast": 4.82,
+    "fingerprint": "dfaa672984b5623b",
+    "min_contrast": 6.55,
     "renders": 15,
     "test_quotes": 5
    },
@@ -1863,8 +1872,8 @@
    ],
    "tone": "hot",
    "verified": {
-    "fingerprint": "d97ae1257b4be26b",
-    "min_contrast": 3.39,
+    "fingerprint": "0516ee9a6b5c5efb",
+    "min_contrast": 4.7,
     "renders": 15,
     "test_quotes": 5
    },
@@ -1914,8 +1923,8 @@
    ],
    "tone": "hot",
    "verified": {
-    "fingerprint": "4441f54b0f1b65dc",
-    "min_contrast": 3.39,
+    "fingerprint": "9399373e0277faab",
+    "min_contrast": 4.72,
     "renders": 15,
     "test_quotes": 5
    },
@@ -1965,8 +1974,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "561290ca9815d7d8",
-    "min_contrast": 5.15,
+    "fingerprint": "139ba05a7690c7aa",
+    "min_contrast": 7.73,
     "renders": 15,
     "test_quotes": 5
    },
@@ -2016,8 +2025,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "fe709d1a3ebd40c5",
-    "min_contrast": 5.15,
+    "fingerprint": "33de8aa4c92929fd",
+    "min_contrast": 6.62,
     "renders": 15,
     "test_quotes": 5
    },
@@ -2062,8 +2071,8 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "feaeab130e678262",
-    "min_contrast": 4.58,
+    "fingerprint": "ef6b75936bb36104",
+    "min_contrast": 5.41,
     "renders": 9,
     "test_quotes": 3
    },
@@ -2108,8 +2117,8 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "49c4c01f11df550a",
-    "min_contrast": 4.69,
+    "fingerprint": "296c34f74876d7f4",
+    "min_contrast": 6.96,
     "renders": 9,
     "test_quotes": 3
    },
@@ -2155,7 +2164,7 @@
    ],
    "tone": "hot",
    "verified": {
-    "fingerprint": "fcb70d39f4cefbab",
+    "fingerprint": "12576b2264c6ce81",
     "min_contrast": 4.69,
     "renders": 36,
     "test_quotes": 12
@@ -2202,8 +2211,8 @@
    ],
    "tone": "hot",
    "verified": {
-    "fingerprint": "1159d586c3f96216",
-    "min_contrast": 3.44,
+    "fingerprint": "b5b6334f75e5985c",
+    "min_contrast": 4.72,
     "renders": 24,
     "test_quotes": 8
    },
@@ -2252,7 +2261,7 @@
    ],
    "tone": "hot",
    "verified": {
-    "fingerprint": "3b402adb005ff08f",
+    "fingerprint": "e05881a4b6212495",
     "min_contrast": 4.72,
     "renders": 27,
     "test_quotes": 9
@@ -2299,8 +2308,8 @@
    ],
    "tone": "hot",
    "verified": {
-    "fingerprint": "e72dc91a8e9c433d",
-    "min_contrast": 3.39,
+    "fingerprint": "0bf61eeb624a3caa",
+    "min_contrast": 4.78,
     "renders": 27,
     "test_quotes": 9
    },
@@ -2345,8 +2354,8 @@
    ],
    "tone": "hot",
    "verified": {
-    "fingerprint": "89d2fe382d0d2a72",
-    "min_contrast": 3.39,
+    "fingerprint": "6499ac742d158f5e",
+    "min_contrast": 4.61,
     "renders": 36,
     "test_quotes": 12
    },
@@ -2498,14 +2507,14 @@
  },
  "palettes": {
   "dark": {
-   "accent": "#E4572E",
-   "accent_small": "#F26B43",
+   "accent": "#FF8A4C",
+   "accent_small": "#FF9A62",
    "bar": "#E4572E",
    "bar_text": "#111111",
    "base": "#151515",
    "ink": "#F5F1E8",
    "quiet": "#B9B2A6",
-   "script": "#E4572E",
+   "script": "#FF8A4C",
    "sig_bar": "#E4572E",
    "tone": "dark"
   },
@@ -2515,26 +2524,27 @@
    "bar": "#111111",
    "bar_text": "#F5F1E8",
    "base": "#E4572E",
+   "emphasis_mark": true,
    "ink": "#0B0B0B",
    "quiet": "#111111",
-   "script": "#FFF8F0",
+   "script": "#0B0B0B",
    "sig_bar": "#111111",
    "tone": "hot"
   },
   "light": {
-   "accent": "#A3361A",
-   "accent_small": "#8F2F14",
+   "accent": "#7A2410",
+   "accent_small": "#6E200E",
    "bar": "#A3361A",
    "bar_text": "#F5F1E8",
    "base": "#F1E9DC",
    "ink": "#111111",
    "quiet": "#4A4640",
-   "script": "#A3361A",
+   "script": "#7A2410",
    "sig_bar": "#E4572E",
    "tone": "light"
   }
  },
- "review": "2026-12-10_r3.json",
+ "review": "2026-12-10_r4.json",
  "rotation": {
   "max_family_in_7_days": 3,
   "never_calm_in_a_row": 2,
@@ -2554,7 +2564,7 @@
   ]
  },
  "schema": 1,
- "version": "1.1.0",
+ "version": "1.2.0",
  "vocab": {
   "energies": [
    "loud",

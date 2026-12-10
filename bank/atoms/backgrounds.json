@@ -20,7 +20,8 @@
     0.12,
     0.85
    ]
-  }
+  },
+  "audit_kind": "abstract"
  },
  "plaster_dark": {
   "kind": "grunge",
@@ -42,7 +43,8 @@
     0.12,
     0.85
    ]
-  }
+  },
+  "audit_kind": "paper"
  },
  "tally_wall": {
   "kind": "grunge",
@@ -88,7 +90,8 @@
    "progress",
    "patience",
    "discipline"
-  ]
+  ],
+  "audit_kind": "abstract"
  },
  "paper_cream": {
   "kind": "paper",
@@ -106,7 +109,8 @@
     0.12,
     0.85
    ]
-  }
+  },
+  "audit_kind": "paper"
  },
  "window_light": {
   "kind": "light_wall",
@@ -131,7 +135,8 @@
     0.12,
     0.85
    ]
-  }
+  },
+  "audit_kind": "abstract"
  },
  "orb_top": {
   "kind": "orb",
@@ -166,7 +171,8 @@
     0.42,
     0.85
    ]
-  }
+  },
+  "audit_kind": "abstract"
  },
  "orb_bottom": {
   "kind": "orb",
@@ -201,7 +207,8 @@
     0.12,
     0.52
    ]
-  }
+  },
+  "audit_kind": "abstract"
  },
  "hot_paper": {
   "kind": "paper",
@@ -219,7 +226,8 @@
     0.12,
     0.85
    ]
-  }
+  },
+  "audit_kind": "paper"
  },
  "hot_grunge": {
   "kind": "grunge",
@@ -242,6 +250,7 @@
     0.12,
     0.85
    ]
-  }
+  },
+  "audit_kind": "abstract"
  }
 }

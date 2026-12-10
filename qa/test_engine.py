@@ -59,4 +59,24 @@ ok(lines and len(lines[-1]) >= 1 and not (len(lines[-1]) == 1 and len(lines[-1][
 a, _ = make_poster(bank, "B04", {"hero": "Stay hungry.", "emphasis_candidates": ["hungry."]}, 11)
 b, _ = make_poster(bank, "B04", {"hero": "Stay hungry.", "emphasis_candidates": ["hungry."]}, 11)
 ok(hashlib.md5(a.tobytes()).digest() == hashlib.md5(b.tobytes()).digest(), "render is not deterministic")
+# 10 Instagram: cream emphasis on orange without the mark is refused (INSTA-6 wants 4.5:1 for every text, large too)
+b3 = copy.deepcopy(bank); b3["palettes"]["hot"]["emphasis_mark"] = False
+q = {"hero": "Success starts with self-discipline.", "emphasis_candidates": ["self-discipline."]}
+img, rep = make_poster(b3, "M05", q)
+ok(not rep["ok"] and any(e.startswith("contrast") for e in rep["errors"]), "cream on orange not caught on Instagram")
+# 11 with the mark it passes, and the marked words are measured against the mark
+img, rep = make_poster(bank, "M05", q)
+ok(rep["ok"] and rep["metrics"]["min_contrast"] >= 4.5, "marked emphasis on M05 failed")
+# 12 the design facts carry every key INSTA-6 requires, with honest numbers
+d = rep["design"]
+need = ["v", "background", "font_family", "quote_size_px", "block", "lines", "text_colour", "contrast_p5", "ruler"]
+ok(d and all(d.get(k) not in (None, "") for k in need) and d["background"] in ("paper", "abstract")
+   and d["contrast_p5"] == rep["metrics"]["min_contrast"] and d["letter_px"] >= filler.MIN_LETTER_PX
+   and all(i["role"] in ("quote", "focal", "author", "handle", "credit") for i in d["items"]), "design facts incomplete")
+# 13 small quote lines that are the median line are caught (letters under 18 px on a phone)
+k = copy.deepcopy(bank["kits"]["H01"]); k["platform"] = "linkedin"   # LinkedIn skips the growth, so support stays small
+items = [{"role": "hero", "runs": [{"font": "inter", "size": 140.0}]}] + \
+        [{"role": "support", "runs": [{"font": "inter", "size": 43.2}]} for _ in range(2)]
+ok(checks.quote_letter_px(items) < filler.MIN_LETTER_PX, "small median quote line not measured as small")
+
 print(f"engine tests: {passed} checks passed")
