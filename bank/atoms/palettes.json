@@ -36,5 +36,90 @@
   "bar": "#111111",
   "accent_small": "#0B0B0B",
   "emphasis_mark": true
+ },
+ "dark_gold": {
+  "tone": "dark",
+  "base": "#151515",
+  "ink": "#F5F1E8",
+  "accent": "#F2C14E",
+  "bar_text": "#111111",
+  "script": "#F2C14E",
+  "sig_bar": "#E4572E",
+  "quiet": "#B9B2A6",
+  "bar": "#F2C14E",
+  "accent_small": "#F6CF6A"
+ },
+ "dark_sky": {
+  "tone": "dark",
+  "base": "#151515",
+  "ink": "#F5F1E8",
+  "accent": "#8EC9F2",
+  "bar_text": "#0E1A26",
+  "script": "#8EC9F2",
+  "sig_bar": "#E4572E",
+  "quiet": "#B9B2A6",
+  "bar": "#8EC9F2",
+  "accent_small": "#A6D6F7"
+ },
+ "dark_mint": {
+  "tone": "dark",
+  "base": "#151515",
+  "ink": "#F5F1E8",
+  "accent": "#8FD9B6",
+  "bar_text": "#0E1F17",
+  "script": "#8FD9B6",
+  "sig_bar": "#E4572E",
+  "quiet": "#B9B2A6",
+  "bar": "#8FD9B6",
+  "accent_small": "#A3E3C5"
+ },
+ "light_forest": {
+  "tone": "light",
+  "base": "#F1E9DC",
+  "ink": "#111111",
+  "accent": "#1F4D33",
+  "bar_text": "#F5F1E8",
+  "script": "#1F4D33",
+  "sig_bar": "#E4572E",
+  "quiet": "#4A4640",
+  "bar": "#1F4D33",
+  "accent_small": "#1A4029"
+ },
+ "light_ink": {
+  "tone": "light",
+  "base": "#F1E9DC",
+  "ink": "#111111",
+  "accent": "#1D3A8A",
+  "bar_text": "#F5F1E8",
+  "script": "#1D3A8A",
+  "sig_bar": "#E4572E",
+  "quiet": "#4A4640",
+  "bar": "#1D3A8A",
+  "accent_small": "#18307A"
+ },
+ "light_plum": {
+  "tone": "light",
+  "base": "#F1E9DC",
+  "ink": "#111111",
+  "accent": "#5B2245",
+  "bar_text": "#F5F1E8",
+  "script": "#5B2245",
+  "sig_bar": "#E4572E",
+  "quiet": "#4A4640",
+  "bar": "#5B2245",
+  "accent_small": "#4E1C3B"
+ },
+ "hot_navy": {
+  "tone": "hot",
+  "base": "#E4572E",
+  "ink": "#0B0B0B",
+  "accent": "#F5F1E8",
+  "bar_text": "#F5F1E8",
+  "script": "#0B0B0B",
+  "sig_bar": "#111111",
+  "quiet": "#111111",
+  "bar": "#1B2550",
+  "accent_small": "#0B0B0B",
+  "emphasis_mark": true
  }
 }

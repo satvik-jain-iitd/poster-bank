@@ -1,0 +1,39 @@
+{
+ "id": "C69",
+ "name": "editorial center, window dusk, Gloock, dark gold",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "window_dusk",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "gloock"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

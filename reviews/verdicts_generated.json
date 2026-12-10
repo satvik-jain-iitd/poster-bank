@@ -1,0 +1,607 @@
+{
+ "_doc": "Verdicts for generated kits (qa/generate_kits.py), merged into qa/review.py. One entry per kit: verdict, note.",
+ "batch_1_2026-12-10": {
+  "rejected": {
+   "B20": "Unbounded is too wide for stacked caps: words end up small (pairing now excluded)",
+   "D23": "Unbounded is too wide for stacked caps: words end up small (pairing now excluded)",
+   "M08": "Unbounded is too wide for stacked caps: words end up small (pairing now excluded)",
+   "H12": "League Gothic hero looks thin and small above the support (pairing now excluded)",
+   "H14": "League Gothic hero looks thin and small above the support (pairing now excluded)",
+   "H23": "League Gothic hero looks thin and small above the support (pairing now excluded)"
+  },
+  "approved": [
+   "B11",
+   "B12",
+   "B13",
+   "B17",
+   "B18",
+   "B21",
+   "B22",
+   "B23",
+   "B24",
+   "B25",
+   "B26",
+   "B27",
+   "B28",
+   "C14",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C24",
+   "C25",
+   "C26",
+   "C27",
+   "C28",
+   "C29",
+   "C30",
+   "C31",
+   "C32",
+   "C33",
+   "C34",
+   "C35",
+   "C37",
+   "C38",
+   "C39",
+   "C40",
+   "C41",
+   "C43",
+   "C44",
+   "C46",
+   "C47",
+   "C48",
+   "C49",
+   "C50",
+   "C51",
+   "C52",
+   "C53",
+   "C54",
+   "C55",
+   "C56",
+   "C57",
+   "C58",
+   "C59",
+   "C60",
+   "C61",
+   "C62",
+   "C64",
+   "C65",
+   "C66",
+   "C67",
+   "C69",
+   "C70",
+   "C71",
+   "C72",
+   "C73",
+   "C74",
+   "C76",
+   "C78",
+   "C79",
+   "C80",
+   "C81",
+   "C82",
+   "C83",
+   "D07",
+   "D08",
+   "D10",
+   "D11",
+   "D12",
+   "D13",
+   "D14",
+   "D16",
+   "D18",
+   "D19",
+   "D20",
+   "D21",
+   "D22",
+   "H08",
+   "H09",
+   "H10",
+   "H11",
+   "H13",
+   "H15",
+   "H16",
+   "H17",
+   "H18",
+   "H19",
+   "H20",
+   "H21",
+   "H22",
+   "H24",
+   "M07",
+   "M09",
+   "M10",
+   "M11",
+   "M13",
+   "M14",
+   "M16",
+   "M17",
+   "M18",
+   "M20",
+   "M21",
+   "M22",
+   "M25",
+   "M26",
+   "M27",
+   "M30",
+   "M31"
+  ]
+ },
+ "verdicts": {
+  "B11": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B12": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B13": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B17": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B18": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B21": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B22": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B23": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B24": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B25": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B26": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B27": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "B28": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C14": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C16": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C17": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C18": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C19": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C20": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C21": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C22": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C24": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C25": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C26": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C27": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C28": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C29": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C30": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C31": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C32": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C33": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C34": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C35": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C37": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C38": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C39": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C40": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C41": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C43": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C44": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C46": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C47": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C48": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C49": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C50": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C51": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C52": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C53": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C54": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C55": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C56": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C57": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C58": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C59": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C60": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C61": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C62": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C64": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C65": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C66": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C67": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C69": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C70": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C71": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C72": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C73": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C74": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C76": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C78": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C79": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C80": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C81": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C82": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "C83": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D07": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D08": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D10": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D11": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D12": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D13": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D14": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D16": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D18": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D19": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D20": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D21": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "D22": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H08": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H09": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H10": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H11": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H13": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H15": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H16": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H17": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H18": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H19": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H20": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H21": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H22": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "H24": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M07": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M09": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M10": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M11": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M13": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M14": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M16": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M17": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M18": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M20": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M21": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M22": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M25": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M26": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M27": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M30": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ],
+  "M31": [
+   "approve",
+   "generated batch 1, contact sheet looked at"
+  ]
+ }
+}

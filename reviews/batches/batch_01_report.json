@@ -1,0 +1,607 @@
+{
+ "batch": 1,
+ "proposed": 150,
+ "gate_pass": 124,
+ "approved": 118,
+ "yield": 0.787,
+ "design": {
+  "letter_px_median": 99.5,
+  "text_cover_median": 0.251,
+  "contrast_p5_min": 4.7
+ },
+ "audit": {
+  "renders": 236,
+  "verdict_ok": 236,
+  "picture_faults": 0,
+  "fault_kits": [],
+  "small_letter_tip_share": 0.699,
+  "small_letter_kits": [
+   "B11",
+   "B12",
+   "B13",
+   "B17",
+   "B18",
+   "B21",
+   "B22",
+   "B23",
+   "B24",
+   "B25",
+   "B26",
+   "B27",
+   "B28",
+   "C14",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C20",
+   "C21",
+   "C22",
+   "C24",
+   "C25",
+   "C26",
+   "C27",
+   "C28",
+   "C29",
+   "C30",
+   "C31",
+   "C32",
+   "C33",
+   "C34",
+   "C35",
+   "C37",
+   "C38",
+   "C39",
+   "C40",
+   "C41",
+   "C43",
+   "C44",
+   "C46",
+   "C47",
+   "C48",
+   "C49",
+   "C50",
+   "C51",
+   "C52",
+   "C53",
+   "C54",
+   "C55",
+   "C56",
+   "C57",
+   "C58",
+   "C59",
+   "C60",
+   "C61",
+   "C62",
+   "C64",
+   "C65",
+   "C66",
+   "C67",
+   "C69",
+   "C70",
+   "C71",
+   "C72",
+   "C73",
+   "C74",
+   "C76",
+   "C78",
+   "C79",
+   "C80",
+   "C81",
+   "C82",
+   "C83",
+   "D07",
+   "D08",
+   "D10",
+   "D11",
+   "D12",
+   "D13",
+   "D14",
+   "D16",
+   "D18",
+   "D19",
+   "D20",
+   "D21",
+   "D22",
+   "H17",
+   "H18",
+   "M07",
+   "M09",
+   "M10",
+   "M11",
+   "M13",
+   "M14",
+   "M16",
+   "M17",
+   "M18",
+   "M20",
+   "M21",
+   "M22",
+   "M25",
+   "M26",
+   "M27",
+   "M30",
+   "M31"
+  ],
+  "tips": {
+   "FMT-C07": 236,
+   "W16": 236,
+   "VIS-M2": 236,
+   "VIS-C12": 165,
+   "VIS-C8": 138
+  }
+ },
+ "parts": {
+  "background:blush_paper": {
+   "proposed": 5,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 4
+  },
+  "background:burgundy_grunge": {
+   "proposed": 5,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 6
+  },
+  "background:charcoal_paper": {
+   "proposed": 4,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 4
+  },
+  "background:concrete_light": {
+   "proposed": 5,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 5
+  },
+  "background:coral_grunge": {
+   "proposed": 5,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 4
+  },
+  "background:coral_paper": {
+   "proposed": 5,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 8
+  },
+  "background:forest_grunge": {
+   "proposed": 4,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 4
+  },
+  "background:hot_grunge": {
+   "proposed": 3,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 3
+  },
+  "background:ink_scratch": {
+   "proposed": 4,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 7
+  },
+  "background:mist_paper": {
+   "proposed": 5,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 7
+  },
+  "background:navy_grunge": {
+   "proposed": 2,
+   "approved": 2,
+   "renders": 4,
+   "small_letters": 4
+  },
+  "background:navy_paper": {
+   "proposed": 4,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 5
+  },
+  "background:orb_blue_dark": {
+   "proposed": 5,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 3
+  },
+  "background:orb_bottom": {
+   "proposed": 1,
+   "approved": 1,
+   "renders": 2,
+   "small_letters": 2
+  },
+  "background:orb_ember_dark": {
+   "proposed": 3,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 4
+  },
+  "background:orb_ember_top": {
+   "proposed": 5,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 8
+  },
+  "background:orb_gold_top": {
+   "proposed": 5,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 7
+  },
+  "background:orb_sage_top": {
+   "proposed": 5,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 9
+  },
+  "background:orb_sky_bottom": {
+   "proposed": 5,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 8
+  },
+  "background:orb_sun_hot": {
+   "proposed": 5,
+   "approved": 0,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:orb_top": {
+   "proposed": 2,
+   "approved": 2,
+   "renders": 4,
+   "small_letters": 4
+  },
+  "background:sage_paper": {
+   "proposed": 5,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 4
+  },
+  "background:sand_paper": {
+   "proposed": 5,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 7
+  },
+  "background:slate_plaster": {
+   "proposed": 4,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 3
+  },
+  "background:stone_paper": {
+   "proposed": 3,
+   "approved": 2,
+   "renders": 4,
+   "small_letters": 3
+  },
+  "background:sun_grunge": {
+   "proposed": 5,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 3
+  },
+  "background:sun_paper": {
+   "proposed": 6,
+   "approved": 6,
+   "renders": 12,
+   "small_letters": 9
+  },
+  "background:tally_navy": {
+   "proposed": 4,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 1
+  },
+  "background:tally_wall": {
+   "proposed": 2,
+   "approved": 1,
+   "renders": 2,
+   "small_letters": 0
+  },
+  "background:umber_grunge": {
+   "proposed": 5,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 3
+  },
+  "background:window_dusk": {
+   "proposed": 3,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 5
+  },
+  "background:window_ember": {
+   "proposed": 4,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 4
+  },
+  "background:window_light": {
+   "proposed": 3,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 5
+  },
+  "background:window_mist": {
+   "proposed": 5,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 8
+  },
+  "background:window_night": {
+   "proposed": 4,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 4
+  },
+  "background:window_sand": {
+   "proposed": 5,
+   "approved": 0,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:abril": {
+   "proposed": 8,
+   "approved": 7,
+   "renders": 14,
+   "small_letters": 10
+  },
+  "hero:antonio": {
+   "proposed": 6,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 2
+  },
+  "hero:barlowcond": {
+   "proposed": 6,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 10
+  },
+  "hero:baskerville": {
+   "proposed": 8,
+   "approved": 6,
+   "renders": 12,
+   "small_letters": 9
+  },
+  "hero:bebas": {
+   "proposed": 2,
+   "approved": 2,
+   "renders": 4,
+   "small_letters": 2
+  },
+  "hero:bigshoulders": {
+   "proposed": 6,
+   "approved": 6,
+   "renders": 12,
+   "small_letters": 7
+  },
+  "hero:bodoni": {
+   "proposed": 8,
+   "approved": 8,
+   "renders": 16,
+   "small_letters": 14
+  },
+  "hero:bricolage": {
+   "proposed": 2,
+   "approved": 2,
+   "renders": 4,
+   "small_letters": 4
+  },
+  "hero:cormorant": {
+   "proposed": 8,
+   "approved": 8,
+   "renders": 16,
+   "small_letters": 13
+  },
+  "hero:dmserif": {
+   "proposed": 3,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 4
+  },
+  "hero:ebgaramond": {
+   "proposed": 9,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 6
+  },
+  "hero:fjalla": {
+   "proposed": 6,
+   "approved": 6,
+   "renders": 12,
+   "small_letters": 6
+  },
+  "hero:fraunces": {
+   "proposed": 4,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 6
+  },
+  "hero:gloock": {
+   "proposed": 8,
+   "approved": 8,
+   "renders": 16,
+   "small_letters": 12
+  },
+  "hero:instrument": {
+   "proposed": 5,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 6
+  },
+  "hero:leaguegothic": {
+   "proposed": 6,
+   "approved": 3,
+   "renders": 6,
+   "small_letters": 4
+  },
+  "hero:lora": {
+   "proposed": 9,
+   "approved": 6,
+   "renders": 12,
+   "small_letters": 8
+  },
+  "hero:montserrat": {
+   "proposed": 6,
+   "approved": 6,
+   "renders": 12,
+   "small_letters": 10
+  },
+  "hero:oswald": {
+   "proposed": 3,
+   "approved": 2,
+   "renders": 4,
+   "small_letters": 0
+  },
+  "hero:outfit": {
+   "proposed": 6,
+   "approved": 5,
+   "renders": 10,
+   "small_letters": 6
+  },
+  "hero:playfair": {
+   "proposed": 5,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 6
+  },
+  "hero:rubik": {
+   "proposed": 6,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 4
+  },
+  "hero:syne": {
+   "proposed": 6,
+   "approved": 1,
+   "renders": 2,
+   "small_letters": 2
+  },
+  "hero:unbounded": {
+   "proposed": 6,
+   "approved": 2,
+   "renders": 4,
+   "small_letters": 0
+  },
+  "hero:youngserif": {
+   "proposed": 8,
+   "approved": 7,
+   "renders": 14,
+   "small_letters": 14
+  },
+  "layout:editorial_center": {
+   "proposed": 33,
+   "approved": 28,
+   "renders": 56,
+   "small_letters": 56
+  },
+  "layout:editorial_left": {
+   "proposed": 50,
+   "approved": 42,
+   "renders": 84,
+   "small_letters": 52
+  },
+  "layout:hero_support": {
+   "proposed": 17,
+   "approved": 14,
+   "renders": 28,
+   "small_letters": 3
+  },
+  "layout:keyword_spotlight": {
+   "proposed": 12,
+   "approved": 4,
+   "renders": 8,
+   "small_letters": 8
+  },
+  "layout:stack_caps": {
+   "proposed": 38,
+   "approved": 30,
+   "renders": 60,
+   "small_letters": 46
+  },
+  "palette:dark": {
+   "proposed": 2,
+   "approved": 0,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:dark_gold": {
+   "proposed": 20,
+   "approved": 15,
+   "renders": 30,
+   "small_letters": 20
+  },
+  "palette:dark_mint": {
+   "proposed": 20,
+   "approved": 17,
+   "renders": 34,
+   "small_letters": 22
+  },
+  "palette:dark_sky": {
+   "proposed": 20,
+   "approved": 18,
+   "renders": 36,
+   "small_letters": 23
+  },
+  "palette:hot": {
+   "proposed": 11,
+   "approved": 8,
+   "renders": 16,
+   "small_letters": 14
+  },
+  "palette:hot_navy": {
+   "proposed": 18,
+   "approved": 12,
+   "renders": 24,
+   "small_letters": 13
+  },
+  "palette:light": {
+   "proposed": 1,
+   "approved": 0,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:light_forest": {
+   "proposed": 20,
+   "approved": 16,
+   "renders": 32,
+   "small_letters": 22
+  },
+  "palette:light_ink": {
+   "proposed": 19,
+   "approved": 14,
+   "renders": 28,
+   "small_letters": 21
+  },
+  "palette:light_plum": {
+   "proposed": 19,
+   "approved": 18,
+   "renders": 36,
+   "small_letters": 30
+  }
+ },
+ "weak_parts": [
+  "background:orb_sun_hot",
+  "background:window_sand",
+  "hero:ebgaramond",
+  "hero:leaguegothic",
+  "hero:syne",
+  "hero:unbounded",
+  "layout:keyword_spotlight"
+ ],
+ "good": false,
+ "target": {
+  "yield": 0.85,
+  "picture_faults": 0,
+  "small_letter_tip_share": 0.6
+ }
+}

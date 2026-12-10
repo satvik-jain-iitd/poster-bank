@@ -1,0 +1,38 @@
+{
+ "id": "D12",
+ "name": "stack caps, stone paper, Antonio, light ink",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "stone_paper",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "antonio"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

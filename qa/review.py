@@ -71,7 +71,16 @@ VERDICTS = {
 }
 
 
+def generated_verdicts():
+    """verdicts for kits made by qa/generate_kits.py, kept in reviews/verdicts_generated.json (one line per kit)."""
+    path = os.path.join(ROOT, "reviews", "verdicts_generated.json")
+    if not os.path.exists(path):
+        return {}
+    return {k: tuple(v) for k, v in json.load(open(path))["verdicts"].items()}
+
+
 def main():
+    VERDICTS.update({k: v for k, v in generated_verdicts().items() if k not in VERDICTS})
     bank = load_source_bank()
     esha = engine_sha()
     out = {"reviewer": "Claude", "date": time.strftime("%Y-%m-%d"), "engine_sha": esha[:16],

@@ -1,0 +1,40 @@
+{
+ "id": "C56",
+ "name": "editorial left, orb ember top, Young Serif, dark gold",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "orb_ember_top",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "youngserif"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

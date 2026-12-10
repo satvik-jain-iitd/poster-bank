@@ -1,0 +1,40 @@
+{
+ "id": "C50",
+ "name": "editorial left, window light, Abril Fatface, light plum",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "window_light",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "abril"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

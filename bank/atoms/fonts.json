@@ -126,5 +126,203 @@
   "case": "any",
   "weight": 800,
   "personality": "heavy, characterful, warm"
+ },
+ "leaguegothic": {
+  "name": "League Gothic",
+  "file": "LeagueGothic[wdth].ttf",
+  "src": "ofl/leaguegothic/LeagueGothic%5Bwdth%5D.ttf",
+  "license": "OFL",
+  "class": "condensed_caps",
+  "case": "upper",
+  "personality": "tall, narrow, classic poster"
+ },
+ "barlowcond": {
+  "name": "Barlow Condensed",
+  "file": "BarlowCondensed-ExtraBold.ttf",
+  "src": "ofl/barlowcondensed/BarlowCondensed-ExtraBold.ttf",
+  "license": "OFL",
+  "class": "condensed_caps",
+  "case": "upper",
+  "personality": "sturdy, technical, sporty"
+ },
+ "fjalla": {
+  "name": "Fjalla One",
+  "file": "FjallaOne-Regular.ttf",
+  "src": "ofl/fjallaone/FjallaOne-Regular.ttf",
+  "license": "OFL",
+  "class": "condensed_caps",
+  "case": "upper",
+  "personality": "firm, editorial headline"
+ },
+ "antonio": {
+  "name": "Antonio",
+  "file": "Antonio[wght].ttf",
+  "src": "ofl/antonio/Antonio%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "condensed_caps",
+  "case": "upper",
+  "weight": 700,
+  "personality": "slim, modern, urgent"
+ },
+ "bigshoulders": {
+  "name": "Big Shoulders Display",
+  "file": "BigShouldersDisplay[wght].ttf",
+  "src": "ofl/bigshouldersdisplay/BigShouldersDisplay%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "condensed_caps",
+  "case": "upper",
+  "weight": 800,
+  "personality": "industrial, bold, city"
+ },
+ "montserrat": {
+  "name": "Montserrat",
+  "file": "Montserrat[wght].ttf",
+  "src": "ofl/montserrat/Montserrat%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "heavy",
+  "case": "any",
+  "italic": "Montserrat-Italic[wght].ttf",
+  "src_italic": "ofl/montserrat/Montserrat-Italic%5Bwght%5D.ttf",
+  "weight": 800,
+  "personality": "geometric, confident"
+ },
+ "syne": {
+  "name": "Syne",
+  "file": "Syne[wght].ttf",
+  "src": "ofl/syne/Syne%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "heavy",
+  "case": "any",
+  "weight": 800,
+  "personality": "wide, artistic, bold"
+ },
+ "unbounded": {
+  "name": "Unbounded",
+  "file": "Unbounded[wght].ttf",
+  "src": "ofl/unbounded/Unbounded%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "heavy",
+  "case": "any",
+  "weight": 700,
+  "personality": "round, wide, playful"
+ },
+ "outfit": {
+  "name": "Outfit",
+  "file": "Outfit[wght].ttf",
+  "src": "ofl/outfit/Outfit%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "heavy",
+  "case": "any",
+  "weight": 800,
+  "personality": "clean, friendly, modern"
+ },
+ "rubik": {
+  "name": "Rubik",
+  "file": "Rubik[wght].ttf",
+  "src": "ofl/rubik/Rubik%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "heavy",
+  "case": "any",
+  "italic": "Rubik-Italic[wght].ttf",
+  "src_italic": "ofl/rubik/Rubik-Italic%5Bwght%5D.ttf",
+  "weight": 800,
+  "personality": "soft corners, warm, sturdy"
+ },
+ "lora": {
+  "name": "Lora",
+  "file": "Lora[wght].ttf",
+  "src": "ofl/lora/Lora%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "italic": "Lora-Italic[wght].ttf",
+  "src_italic": "ofl/lora/Lora-Italic%5Bwght%5D.ttf",
+  "weight": 600,
+  "personality": "bookish, calm, warm"
+ },
+ "ebgaramond": {
+  "name": "EB Garamond",
+  "file": "EBGaramond[wght].ttf",
+  "src": "ofl/ebgaramond/EBGaramond%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "italic": "EBGaramond-Italic[wght].ttf",
+  "src_italic": "ofl/ebgaramond/EBGaramond-Italic%5Bwght%5D.ttf",
+  "weight": 500,
+  "personality": "classic, literary, quiet"
+ },
+ "bodoni": {
+  "name": "Bodoni Moda",
+  "file": "BodoniModa[opsz,wght].ttf",
+  "src": "ofl/bodonimoda/BodoniModa%5Bopsz,wght%5D.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "italic": "BodoniModa-Italic[opsz,wght].ttf",
+  "src_italic": "ofl/bodonimoda/BodoniModa-Italic%5Bopsz,wght%5D.ttf",
+  "weight": 600,
+  "personality": "high contrast, fashion, elegant"
+ },
+ "baskerville": {
+  "name": "Libre Baskerville",
+  "file": "LibreBaskerville[wght].ttf",
+  "src": "ofl/librebaskerville/LibreBaskerville%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "italic": "LibreBaskerville-Italic[wght].ttf",
+  "src_italic": "ofl/librebaskerville/LibreBaskerville-Italic%5Bwght%5D.ttf",
+  "weight": 500,
+  "personality": "trusted, steady, old-world"
+ },
+ "cormorant": {
+  "name": "Cormorant Garamond",
+  "file": "CormorantGaramond[wght].ttf",
+  "src": "ofl/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "italic": "CormorantGaramond-Italic[wght].ttf",
+  "src_italic": "ofl/cormorantgaramond/CormorantGaramond-Italic%5Bwght%5D.ttf",
+  "weight": 600,
+  "personality": "delicate, refined, airy"
+ },
+ "youngserif": {
+  "name": "Young Serif",
+  "file": "YoungSerif-Regular.ttf",
+  "src": "ofl/youngserif/YoungSerif-Regular.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "personality": "friendly, chunky, vintage"
+ },
+ "gloock": {
+  "name": "Gloock",
+  "file": "Gloock-Regular.ttf",
+  "src": "ofl/gloock/Gloock-Regular.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "personality": "dramatic, sharp, magazine"
+ },
+ "abril": {
+  "name": "Abril Fatface",
+  "file": "AbrilFatface-Regular.ttf",
+  "src": "ofl/abrilfatface/AbrilFatface-Regular.ttf",
+  "license": "OFL",
+  "class": "serif",
+  "case": "sentence",
+  "personality": "fat, bold, headline serif"
+ },
+ "caveat": {
+  "name": "Caveat",
+  "file": "Caveat[wght].ttf",
+  "src": "ofl/caveat/Caveat%5Bwght%5D.ttf",
+  "license": "OFL",
+  "class": "script",
+  "case": "any",
+  "weight": 700,
+  "personality": "handwritten note, relaxed"
  }
 }

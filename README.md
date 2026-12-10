@@ -4,8 +4,9 @@ Tested design kits for Instagram quote posters and LinkedIn carousel covers. Cla
 n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
 reach the feed.
 
-Version 1.3.0 (engine 1.1.0): 46 kits (44 Instagram, 2 LinkedIn), 13 backgrounds, 13 free fonts, 8 layouts; the last
-build checked 1137 renders.
+Version 1.4.0 (engine 1.1.0): 164 kits (162 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
+8 layouts; the last build checked 5181 renders. No kit is used twice for about 113 posts (worst 5% of
+simulated runs); the target is 600.
 
 ## How it works
 
@@ -68,6 +69,20 @@ To pin a version, create a release tag on GitHub (for example `v1.0.0` on this c
 3. `python3 -m qa.gate <ID>`
 4. Look at `qa/out/sheets/<ID>.jpg` and add the verdict to `qa/review.py`, then run `python3 -m qa.review`.
 5. `python3 -m qa.build`, then run the tests, then commit and push. CI reruns everything.
+
+### Growing the bank in batches (target: about 700 Instagram kits)
+
+The goal set on 10 Dec 2026: no kit used twice in 500 posts, with a 20% margin. The simulation says about 700
+Instagram kits, added where the quote mix needs them (1 to 3 words at least 120 kits, hero + support at least 108).
+
+1. `python3 -m qa.generate_kits --count 150 --write` proposes kits from the existing parts: every kit passes R1 to
+   R12, differs from every other kit in 2 of 5 cues (R13), and fills the quote lengths with the fewest kits first.
+   Pairings the gate, the review or the audit refused are rules in `bank/atoms/generator_rules.json`.
+2. `python3 -m qa.gate <new ids>`; delete the kits that fail.
+3. Look at every contact sheet; write verdicts to `reviews/verdicts_generated.json` (rejected ones are deleted).
+4. `python3 -m qa.review`, `python3 -m qa.build`, tests, commit, push.
+
+Parts on 10 Dec 2026: 38 backgrounds, 32 fonts, 10 palettes, 8 layouts. They allow about 1,600 kits under R13.
 
 ## Variety: how many kits are enough
 

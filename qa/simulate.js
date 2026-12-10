@@ -43,7 +43,7 @@ function run(bank, days, noRepeat) {
   }
   return { firstRepeat: firstRepeat || days + 1, log, skipped };
 }
-function horizon(bank, runs = 300, days = 90) {
+function horizon(bank, runs = 100, days = 800) {
   const v = []; for (let i = 0; i < runs; i++) v.push(run(bank, days, 10000).firstRepeat);
   v.sort((a, b) => a - b);
   return { p10: v[Math.floor(runs * 0.1)], median: v[Math.floor(runs / 2)] };

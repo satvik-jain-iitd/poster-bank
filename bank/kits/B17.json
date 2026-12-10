@@ -1,0 +1,40 @@
+{
+ "id": "B17",
+ "name": "stack caps, ink scratch, Barlow Condensed, dark mint",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "ink_scratch",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "barlowcond"
+ },
+ "emphasis": "bar",
+ "decor": [
+  "paint_line"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

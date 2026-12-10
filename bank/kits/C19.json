@@ -1,0 +1,39 @@
+{
+ "id": "C19",
+ "name": "editorial center, concrete light, Young Serif, light plum",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "concrete_light",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "youngserif"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

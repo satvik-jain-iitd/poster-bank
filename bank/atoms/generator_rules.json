@@ -1,0 +1,77 @@
+{
+ "_doc": "What the kit generator has learnt (qa/generate_kits.py reads this). Each rule refuses a pairing. match: every key must hold; a list means any of its values; 'palette_prefix' matches the start of the palette id. Add a rule after every batch for each pairing the gate, the review or the audit turned away, with the evidence.",
+ "rules": [
+  {
+   "id": "G1",
+   "since": "2026-12-10",
+   "source": "gate batch 1",
+   "match": {
+    "layout": "keyword_spotlight",
+    "hero": [
+     "syne",
+     "unbounded",
+     "rubik",
+     "outfit"
+    ]
+   },
+   "reason": "wide fonts make the keyword too small (B14, B16, D17, D24)"
+  },
+  {
+   "id": "G2",
+   "since": "2026-12-10",
+   "source": "gate + review batch 1",
+   "match": {
+    "layout": "stack_caps",
+    "hero": [
+     "syne",
+     "unbounded"
+    ]
+   },
+   "reason": "wide fonts give quote letters under 49 px or tiny words (B15, B19, B29, D09, D15; review B20, D23, M08)"
+  },
+  {
+   "id": "G3",
+   "since": "2026-12-10",
+   "source": "gate batch 1",
+   "match": {
+    "layout": "keyword_spotlight",
+    "emphasis": "colour",
+    "palette_prefix": "hot"
+   },
+   "reason": "the keyword layout colours its word with the accent: cream on orange is 3.5:1 (M15, M24, M29)"
+  },
+  {
+   "id": "G4",
+   "since": "2026-12-10",
+   "source": "gate batch 1",
+   "match": {
+    "layout": "editorial_left",
+    "hero": "ebgaramond",
+    "emphasis": "italic"
+   },
+   "reason": "EB Garamond italic overhangs the left margin (C23, C45, C68, C75)"
+  },
+  {
+   "id": "G5",
+   "since": "2026-12-10",
+   "source": "review batch 1",
+   "match": {
+    "layout": "hero_support",
+    "hero": "leaguegothic"
+   },
+   "reason": "League Gothic hero looks thin and small above the support (H12, H14, H23)"
+  },
+  {
+   "id": "G6",
+   "since": "2026-12-10",
+   "source": "gate batch 1",
+   "match": {
+    "background": [
+     "orb_sun_hot",
+     "window_sand"
+    ]
+   },
+   "reason": "backgrounds removed: the handle and accents could not reach 4.5:1 (M06, M12, M19, M23, M28; C15, C36, C42, C63, C77)"
+  }
+ ]
+}

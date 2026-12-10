@@ -1,0 +1,404 @@
+{
+ "batch": 0,
+ "date": "2026-12-10",
+ "note": "the hand-made kits, as a baseline (not a generated batch)",
+ "proposed": 44,
+ "kits": [
+  {
+   "id": "B01",
+   "layout": "stack_caps",
+   "background": "grunge_dark",
+   "palette": "dark",
+   "hero": "anton",
+   "emphasis": "bar",
+   "outcome": "approved"
+  },
+  {
+   "id": "B02",
+   "layout": "stack_caps",
+   "background": "grunge_dark",
+   "palette": "dark",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "B03",
+   "layout": "stack_caps",
+   "background": "plaster_dark",
+   "palette": "dark",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "outcome": "approved"
+  },
+  {
+   "id": "B04",
+   "layout": "keyword_spotlight",
+   "background": "grunge_dark",
+   "palette": "dark",
+   "hero": "anton",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "B05",
+   "layout": "marker",
+   "background": "grunge_dark",
+   "palette": "dark",
+   "hero": "anton",
+   "emphasis": "script",
+   "outcome": "approved"
+  },
+  {
+   "id": "B06",
+   "layout": "stack_caps",
+   "background": "grunge_dark",
+   "palette": "dark",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "outcome": "approved"
+  },
+  {
+   "id": "B07",
+   "layout": "modern_label",
+   "background": "plaster_dark",
+   "palette": "dark",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "B08",
+   "layout": "keyword_spotlight",
+   "background": "paper_cream",
+   "palette": "light",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "outcome": "approved"
+  },
+  {
+   "id": "B09",
+   "layout": "stack_caps",
+   "background": "navy_grunge",
+   "palette": "dark",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "outcome": "approved"
+  },
+  {
+   "id": "B10",
+   "layout": "modern_label",
+   "background": "orb_ember_dark",
+   "palette": "dark",
+   "hero": "bricolage",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "C01",
+   "layout": "editorial_left",
+   "background": "window_light",
+   "palette": "light",
+   "hero": "instrument",
+   "emphasis": "italic",
+   "outcome": "approved"
+  },
+  {
+   "id": "C02",
+   "layout": "editorial_left",
+   "background": "paper_cream",
+   "palette": "light",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "outcome": "approved"
+  },
+  {
+   "id": "C03",
+   "layout": "editorial_center",
+   "background": "paper_cream",
+   "palette": "light",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "C04",
+   "layout": "editorial_center",
+   "background": "window_light",
+   "palette": "light",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "outcome": "approved"
+  },
+  {
+   "id": "C05",
+   "layout": "hero_support",
+   "background": "paper_cream",
+   "palette": "light",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "C06",
+   "layout": "editorial_left",
+   "background": "orb_bottom",
+   "palette": "light",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "C07",
+   "layout": "editorial_left",
+   "background": "plaster_dark",
+   "palette": "dark",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "outcome": "approved"
+  },
+  {
+   "id": "C08",
+   "layout": "hero_support",
+   "background": "tally_wall",
+   "palette": "dark",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "C09",
+   "layout": "editorial_center",
+   "background": "plaster_dark",
+   "palette": "dark",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "C10",
+   "layout": "hero_support",
+   "background": "plaster_dark",
+   "palette": "dark",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "C11",
+   "layout": "editorial_left",
+   "background": "tally_wall",
+   "palette": "dark",
+   "hero": "instrument",
+   "emphasis": "italic",
+   "outcome": "approved"
+  },
+  {
+   "id": "C12",
+   "layout": "editorial_center",
+   "background": "navy_grunge",
+   "palette": "dark",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "C13",
+   "layout": "editorial_center",
+   "background": "window_dusk",
+   "palette": "dark",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "outcome": "approved"
+  },
+  {
+   "id": "D01",
+   "layout": "modern_label",
+   "background": "orb_top",
+   "palette": "light",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "D02",
+   "layout": "modern_label",
+   "background": "orb_bottom",
+   "palette": "light",
+   "hero": "bricolage",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "D03",
+   "layout": "stack_caps",
+   "background": "paper_cream",
+   "palette": "light",
+   "hero": "anton",
+   "emphasis": "bar",
+   "outcome": "approved"
+  },
+  {
+   "id": "D04",
+   "layout": "keyword_spotlight",
+   "background": "paper_cream",
+   "palette": "light",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "D05",
+   "layout": "marker",
+   "background": "paper_cream",
+   "palette": "light",
+   "hero": "bebas",
+   "emphasis": "script",
+   "outcome": "approved"
+  },
+  {
+   "id": "D06",
+   "layout": "keyword_spotlight",
+   "background": "stone_paper",
+   "palette": "light",
+   "hero": "anton",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "E01",
+   "layout": "editorial_left",
+   "background": "orb_top",
+   "palette": "light",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "E02",
+   "layout": "editorial_center",
+   "background": "orb_bottom",
+   "palette": "light",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "E03",
+   "layout": "editorial_left",
+   "background": "plaster_dark",
+   "palette": "dark",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "outcome": "approved"
+  },
+  {
+   "id": "E04",
+   "layout": "editorial_left",
+   "background": "hot_paper",
+   "palette": "hot",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "H01",
+   "layout": "hero_support",
+   "background": "grunge_dark",
+   "palette": "dark",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "H02",
+   "layout": "hero_support",
+   "background": "hot_paper",
+   "palette": "hot",
+   "hero": "anton",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "H03",
+   "layout": "hero_support",
+   "background": "hot_grunge",
+   "palette": "hot",
+   "hero": "bricolage",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "H04",
+   "layout": "hero_support",
+   "background": "orb_top",
+   "palette": "light",
+   "hero": "bricolage",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "H05",
+   "layout": "hero_support",
+   "background": "orb_bottom",
+   "palette": "light",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "H07",
+   "layout": "hero_support",
+   "background": "stone_paper",
+   "palette": "light",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "M01",
+   "layout": "stack_caps",
+   "background": "hot_paper",
+   "palette": "hot",
+   "hero": "anton",
+   "emphasis": "bar",
+   "outcome": "approved"
+  },
+  {
+   "id": "M02",
+   "layout": "marker",
+   "background": "hot_paper",
+   "palette": "hot",
+   "hero": "anton",
+   "emphasis": "script",
+   "outcome": "approved"
+  },
+  {
+   "id": "M03",
+   "layout": "keyword_spotlight",
+   "background": "hot_grunge",
+   "palette": "hot",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "outcome": "approved"
+  },
+  {
+   "id": "M04",
+   "layout": "modern_label",
+   "background": "hot_paper",
+   "palette": "hot",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "outcome": "approved"
+  },
+  {
+   "id": "M05",
+   "layout": "editorial_center",
+   "background": "hot_paper",
+   "palette": "hot",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "outcome": "approved"
+  }
+ ]
+}
