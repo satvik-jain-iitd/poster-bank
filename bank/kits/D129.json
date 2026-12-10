@@ -1,0 +1,38 @@
+{
+ "id": "D129",
+ "name": "stack caps, orb sky bottom, Bebas Neue, light plum",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "orb_sky_bottom",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "bebas"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": true,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   2,
+   8
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "phrase"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "D120",
+ "name": "stack caps, orb sky bottom, Barlow Condensed, light plum",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "orb_sky_bottom",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "barlowcond"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

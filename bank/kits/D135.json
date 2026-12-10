@@ -1,0 +1,38 @@
+{
+ "id": "D135",
+ "name": "stack caps, orb sky bottom, Big Shoulders Display, light",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "orb_sky_bottom",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light",
+ "fonts": {
+  "hero": "bigshoulders"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": true,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   2,
+   8
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "phrase"
+ }
+}

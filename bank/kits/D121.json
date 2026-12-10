@@ -1,0 +1,38 @@
+{
+ "id": "D121",
+ "name": "stack caps, orb sage top, Barlow Condensed, light plum",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "orb_sage_top",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "barlowcond"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

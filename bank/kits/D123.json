@@ -1,0 +1,38 @@
+{
+ "id": "D123",
+ "name": "stack caps, orb bottom, Barlow Condensed, light ink",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "orb_bottom",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "barlowcond"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

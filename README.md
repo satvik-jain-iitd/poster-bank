@@ -4,9 +4,9 @@ Tested design kits for Instagram quote posters and LinkedIn carousel covers. Cla
 n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
 reach the feed.
 
-Version 1.8.0 (engine 1.1.0): 735 kits (733 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
-8 layouts; the gate checked 21753 renders. No kit is used twice for about 531 posts (worst 5% of
-simulated runs); the target is 600.
+Version 1.9.0 (engine 1.1.0): 835 kits (833 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
+8 layouts; the gate checked 24660 renders. No kit is used twice for about 659 posts (worst 5% of
+simulated runs; median 689); the target was 600 (500 posts plus 20%).
 
 ## How it works
 
@@ -99,6 +99,12 @@ small block of big letters. Now the generator fits the word limit (16 kits of ba
 H18 retired), the report audits the longest quote, and it splits small letters from small blocks. All batches
 below are scored with that ruler.
 
+What batch 6 taught: Bodoni Moda lost the bars of 't' and 'e' at the optical size the engine picks for big
+text ('matters' read as 'mallers'). The fix is in the font: Bodoni now uses a fixed text-size instance (optical
+size 11, weight 600, made with fontTools), and all 36 Bodoni kits were re-gated. Keyword spotlight kits draw
+INSTA-6's small-letter tip on purpose (the words around the keyword are about 50 px); they are left out of the fit.
+The 19 'weak' verdicts in batch 6 are all W17 (a caption check) on the test caption for one quote, not the poster.
+
 | Batch | Proposed | Gate pass | Approved now | Yield | INSTA-6 picture faults | Small letters | Short quote, small block | Median letter |
 |---|---|---|---|---|---|---|---|---|
 | 0 (hand-made) | 44 | 44 | 44 | - | 0 of 88 | 15.9% | 42.0% | 97.5 px |
@@ -107,6 +113,7 @@ below are scored with that ruler.
 | 3 | 150 | 148 | 139 | 92.7% | 0 of 278 | 0.0% | 38.1% | 106 px |
 | 4 | 150 | 150 | 138 | 92.0% | 0 of 276 | 0.0% | 44.2% | 106.0 px |
 | 5 | 150 | 148 | 148 | 98.7% | 0 of 296 | 0.0% | 51.7% | 103.0 px |
+| 6 | 100 | 100 | 100 | 100.0% | 0 of 200 | 0.0% | 61.0% | 107.0 px |
 
 Parts on 10 Dec 2026: 38 backgrounds, 32 fonts, 10 palettes, 8 layouts. They allow about 1,600 kits under R13.
 

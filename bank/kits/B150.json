@@ -1,0 +1,38 @@
+{
+ "id": "B150",
+ "name": "modern label, orb ember top, Bricolage Grotesque, dark gold",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "modern_label",
+ "background": "orb_ember_top",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "bricolage"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "default_label": "REMINDER",
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "B134",
+ "name": "modern label, burgundy grunge, Rubik, dark mint",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "modern_label",
+ "background": "burgundy_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "rubik"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "default_label": "REMINDER",
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

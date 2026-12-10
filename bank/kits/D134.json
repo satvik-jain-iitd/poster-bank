@@ -1,0 +1,38 @@
+{
+ "id": "D134",
+ "name": "modern label, paper cream, Rubik, light",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "modern_label",
+ "background": "paper_cream",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light",
+ "fonts": {
+  "hero": "rubik"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "default_label": "REMINDER",
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}
