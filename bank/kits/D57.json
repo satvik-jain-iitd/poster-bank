@@ -1,0 +1,38 @@
+{
+ "id": "D57",
+ "name": "stack caps, sand paper, Fjalla One, light forest",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "sand_paper",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "fjalla"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

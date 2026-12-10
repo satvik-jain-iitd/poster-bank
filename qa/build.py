@@ -25,7 +25,7 @@ from qa.eligibility import eligible
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
-BANK_VERSION = "1.5.0"
+BANK_VERSION = "1.6.0"
 ROTATION = {"no_repeat_kit_posts": 14, "no_font_in_last_posts": 3, "max_family_in_7_days": 3, "no_background_in_last_posts": 3,
             "never_calm_in_a_row": 2, "never_loud_in_a_row": 3}
 SAFE_KITS = {"instagram": ["C07", "C01", "B02"], "linkedin": ["L01"]}

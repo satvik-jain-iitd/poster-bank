@@ -1,0 +1,39 @@
+{
+ "id": "C153",
+ "name": "editorial center, slate plaster, DM Serif Display, dark",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "slate_plaster",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark",
+ "fonts": {
+  "hero": "dmserif"
+ },
+ "emphasis": "italic",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

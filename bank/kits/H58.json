@@ -1,0 +1,48 @@
+{
+ "id": "H58",
+ "name": "hero support, tally wall, Antonio, dark gold",
+ "family": "H",
+ "energy": "calm",
+ "platform": "instagram",
+ "layout": "hero_support",
+ "background": "tally_wall",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "antonio",
+  "support": "dmsans"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "repetition",
+  "habit",
+  "consistency",
+  "progress",
+  "patience",
+  "discipline"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": [
+   4,
+   22
+  ],
+  "author": false,
+  "emphasis": "phrase_or_support",
+  "support_required": true
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "C127",
+ "name": "editorial left, slate plaster, Instrument Serif, dark gold",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "slate_plaster",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "instrument"
+ },
+ "emphasis": "italic",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "C139",
+ "name": "editorial left, window ember, Playfair Display, dark gold",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "window_ember",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "playfair"
+ },
+ "emphasis": "italic",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

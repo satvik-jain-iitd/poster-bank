@@ -1,0 +1,1507 @@
+{
+ "batch": 3,
+ "date": "2026-12-10",
+ "proposed": 150,
+ "kits": [
+  {
+   "id": "B58",
+   "layout": "stack_caps",
+   "background": "slate_plaster",
+   "palette": "dark_mint",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "B59",
+   "layout": "stack_caps",
+   "background": "slate_plaster",
+   "palette": "dark_mint",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B60",
+   "layout": "stack_caps",
+   "background": "slate_plaster",
+   "palette": "dark_gold",
+   "hero": "archivoblack",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "B61",
+   "layout": "stack_caps",
+   "background": "slate_plaster",
+   "palette": "dark",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B62",
+   "layout": "stack_caps",
+   "background": "plaster_dark",
+   "palette": "dark_mint",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B63",
+   "layout": "stack_caps",
+   "background": "plaster_dark",
+   "palette": "dark",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B64",
+   "layout": "stack_caps",
+   "background": "slate_plaster",
+   "palette": "dark",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B65",
+   "layout": "stack_caps",
+   "background": "slate_plaster",
+   "palette": "dark_sky",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B66",
+   "layout": "stack_caps",
+   "background": "plaster_dark",
+   "palette": "dark_mint",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B67",
+   "layout": "stack_caps",
+   "background": "plaster_dark",
+   "palette": "dark_gold",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B68",
+   "layout": "stack_caps",
+   "background": "slate_plaster",
+   "palette": "dark_sky",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B69",
+   "layout": "stack_caps",
+   "background": "ink_scratch",
+   "palette": "dark_mint",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B70",
+   "layout": "stack_caps",
+   "background": "slate_plaster",
+   "palette": "dark_gold",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B71",
+   "layout": "stack_caps",
+   "background": "plaster_dark",
+   "palette": "dark_sky",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B72",
+   "layout": "stack_caps",
+   "background": "plaster_dark",
+   "palette": "dark_sky",
+   "hero": "archivoblack",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "B73",
+   "layout": "stack_caps",
+   "background": "ink_scratch",
+   "palette": "dark",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B74",
+   "layout": "stack_caps",
+   "background": "ink_scratch",
+   "palette": "dark",
+   "hero": "archivoblack",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "B75",
+   "layout": "stack_caps",
+   "background": "plaster_dark",
+   "palette": "dark_gold",
+   "hero": "oswald",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B76",
+   "layout": "stack_caps",
+   "background": "grunge_dark",
+   "palette": "dark_mint",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "B77",
+   "layout": "stack_caps",
+   "background": "grunge_dark",
+   "palette": "dark",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "B78",
+   "layout": "stack_caps",
+   "background": "ink_scratch",
+   "palette": "dark_gold",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B79",
+   "layout": "marker",
+   "background": "ink_scratch",
+   "palette": "dark",
+   "hero": "antonio",
+   "emphasis": "script",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B80",
+   "layout": "marker",
+   "background": "slate_plaster",
+   "palette": "dark_gold",
+   "hero": "fjalla",
+   "emphasis": "script",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B81",
+   "layout": "marker",
+   "background": "ink_scratch",
+   "palette": "dark_gold",
+   "hero": "oswald",
+   "emphasis": "script",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B82",
+   "layout": "marker",
+   "background": "plaster_dark",
+   "palette": "dark_gold",
+   "hero": "bebas",
+   "emphasis": "script",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C123",
+   "layout": "editorial_left",
+   "background": "sage_paper",
+   "palette": "light_ink",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C124",
+   "layout": "editorial_left",
+   "background": "slate_plaster",
+   "palette": "dark_mint",
+   "hero": "bodoni",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C125",
+   "layout": "editorial_left",
+   "background": "plaster_dark",
+   "palette": "dark_gold",
+   "hero": "abril",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C126",
+   "layout": "editorial_left",
+   "background": "sage_paper",
+   "palette": "light_forest",
+   "hero": "bodoni",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C127",
+   "layout": "editorial_left",
+   "background": "slate_plaster",
+   "palette": "dark_gold",
+   "hero": "instrument",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C128",
+   "layout": "editorial_left",
+   "background": "sage_paper",
+   "palette": "light_ink",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C129",
+   "layout": "editorial_left",
+   "background": "paper_cream",
+   "palette": "light_plum",
+   "hero": "bodoni",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C130",
+   "layout": "editorial_left",
+   "background": "sand_paper",
+   "palette": "light_ink",
+   "hero": "instrument",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C131",
+   "layout": "editorial_left",
+   "background": "plaster_dark",
+   "palette": "dark_sky",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C132",
+   "layout": "editorial_left",
+   "background": "plaster_dark",
+   "palette": "dark_gold",
+   "hero": "cormorant",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C133",
+   "layout": "editorial_left",
+   "background": "slate_plaster",
+   "palette": "dark",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C134",
+   "layout": "editorial_center",
+   "background": "concrete_light",
+   "palette": "light_ink",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C135",
+   "layout": "editorial_left",
+   "background": "window_mist",
+   "palette": "light_forest",
+   "hero": "abril",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C136",
+   "layout": "editorial_left",
+   "background": "sage_paper",
+   "palette": "light_plum",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C137",
+   "layout": "editorial_left",
+   "background": "concrete_light",
+   "palette": "light",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C138",
+   "layout": "editorial_center",
+   "background": "window_ember",
+   "palette": "dark_mint",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C139",
+   "layout": "editorial_left",
+   "background": "window_ember",
+   "palette": "dark_gold",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C140",
+   "layout": "editorial_center",
+   "background": "sage_paper",
+   "palette": "light_forest",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C141",
+   "layout": "editorial_left",
+   "background": "concrete_light",
+   "palette": "light_ink",
+   "hero": "bodoni",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C142",
+   "layout": "editorial_center",
+   "background": "slate_plaster",
+   "palette": "dark_mint",
+   "hero": "gloock",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C143",
+   "layout": "editorial_left",
+   "background": "sand_paper",
+   "palette": "light_forest",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C144",
+   "layout": "editorial_left",
+   "background": "navy_grunge",
+   "palette": "dark",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C145",
+   "layout": "editorial_left",
+   "background": "plaster_dark",
+   "palette": "dark_sky",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C146",
+   "layout": "editorial_center",
+   "background": "slate_plaster",
+   "palette": "dark_gold",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C147",
+   "layout": "editorial_center",
+   "background": "paper_cream",
+   "palette": "light_plum",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C148",
+   "layout": "editorial_left",
+   "background": "window_light",
+   "palette": "light_forest",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C149",
+   "layout": "editorial_center",
+   "background": "window_ember",
+   "palette": "dark_sky",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C150",
+   "layout": "editorial_left",
+   "background": "navy_grunge",
+   "palette": "dark_gold",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C151",
+   "layout": "editorial_left",
+   "background": "window_dusk",
+   "palette": "dark_sky",
+   "hero": "abril",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C152",
+   "layout": "editorial_center",
+   "background": "sage_paper",
+   "palette": "light",
+   "hero": "gloock",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C153",
+   "layout": "editorial_center",
+   "background": "slate_plaster",
+   "palette": "dark",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C154",
+   "layout": "editorial_left",
+   "background": "orb_top",
+   "palette": "light_plum",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C155",
+   "layout": "editorial_left",
+   "background": "paper_cream",
+   "palette": "light_ink",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C156",
+   "layout": "editorial_left",
+   "background": "plaster_dark",
+   "palette": "dark_mint",
+   "hero": "baskerville",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C157",
+   "layout": "editorial_center",
+   "background": "plaster_dark",
+   "palette": "dark_sky",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C158",
+   "layout": "editorial_center",
+   "background": "sand_paper",
+   "palette": "light",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C159",
+   "layout": "editorial_left",
+   "background": "navy_grunge",
+   "palette": "dark_sky",
+   "hero": "bodoni",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C160",
+   "layout": "editorial_left",
+   "background": "sage_paper",
+   "palette": "light",
+   "hero": "baskerville",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C161",
+   "layout": "editorial_center",
+   "background": "paper_cream",
+   "palette": "light_forest",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C162",
+   "layout": "editorial_left",
+   "background": "window_dusk",
+   "palette": "dark_mint",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C163",
+   "layout": "editorial_left",
+   "background": "concrete_light",
+   "palette": "light",
+   "hero": "playfair",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C164",
+   "layout": "editorial_center",
+   "background": "window_light",
+   "palette": "light_ink",
+   "hero": "gloock",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C165",
+   "layout": "editorial_center",
+   "background": "plaster_dark",
+   "palette": "dark_mint",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C166",
+   "layout": "editorial_left",
+   "background": "orb_blue_dark",
+   "palette": "dark_gold",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C167",
+   "layout": "editorial_left",
+   "background": "window_light",
+   "palette": "light",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C168",
+   "layout": "editorial_center",
+   "background": "sage_paper",
+   "palette": "light_plum",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C169",
+   "layout": "editorial_left",
+   "background": "charcoal_paper",
+   "palette": "dark",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C170",
+   "layout": "editorial_center",
+   "background": "paper_cream",
+   "palette": "light_forest",
+   "hero": "abril",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C171",
+   "layout": "editorial_left",
+   "background": "navy_grunge",
+   "palette": "dark_mint",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C172",
+   "layout": "editorial_left",
+   "background": "slate_plaster",
+   "palette": "dark_sky",
+   "hero": "lora",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C173",
+   "layout": "editorial_center",
+   "background": "plaster_dark",
+   "palette": "dark_sky",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "C174",
+   "layout": "editorial_center",
+   "background": "concrete_light",
+   "palette": "light",
+   "hero": "abril",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D53",
+   "layout": "stack_caps",
+   "background": "sage_paper",
+   "palette": "light_plum",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D54",
+   "layout": "stack_caps",
+   "background": "sage_paper",
+   "palette": "light_plum",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D55",
+   "layout": "stack_caps",
+   "background": "sand_paper",
+   "palette": "light_plum",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D56",
+   "layout": "stack_caps",
+   "background": "sage_paper",
+   "palette": "light_forest",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "D57",
+   "layout": "stack_caps",
+   "background": "sand_paper",
+   "palette": "light_forest",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D58",
+   "layout": "stack_caps",
+   "background": "sage_paper",
+   "palette": "light",
+   "hero": "archivoblack",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "D59",
+   "layout": "stack_caps",
+   "background": "paper_cream",
+   "palette": "light_ink",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D60",
+   "layout": "stack_caps",
+   "background": "paper_cream",
+   "palette": "light_forest",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D61",
+   "layout": "stack_caps",
+   "background": "paper_cream",
+   "palette": "light_ink",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D62",
+   "layout": "stack_caps",
+   "background": "sand_paper",
+   "palette": "light_forest",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D63",
+   "layout": "stack_caps",
+   "background": "sage_paper",
+   "palette": "light_ink",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D64",
+   "layout": "stack_caps",
+   "background": "concrete_light",
+   "palette": "light",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D65",
+   "layout": "stack_caps",
+   "background": "sand_paper",
+   "palette": "light_ink",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D66",
+   "layout": "stack_caps",
+   "background": "concrete_light",
+   "palette": "light_plum",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D67",
+   "layout": "stack_caps",
+   "background": "sage_paper",
+   "palette": "light_ink",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D68",
+   "layout": "stack_caps",
+   "background": "sand_paper",
+   "palette": "light_ink",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "D69",
+   "layout": "marker",
+   "background": "sand_paper",
+   "palette": "light_ink",
+   "hero": "anton",
+   "emphasis": "script",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H57",
+   "layout": "hero_support",
+   "background": "tally_wall",
+   "palette": "dark_mint",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H58",
+   "layout": "hero_support",
+   "background": "tally_wall",
+   "palette": "dark_gold",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H59",
+   "layout": "hero_support",
+   "background": "tally_wall",
+   "palette": "dark_gold",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H60",
+   "layout": "hero_support",
+   "background": "slate_plaster",
+   "palette": "dark_mint",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H61",
+   "layout": "hero_support",
+   "background": "coral_paper",
+   "palette": "hot_navy",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H62",
+   "layout": "hero_support",
+   "background": "tally_wall",
+   "palette": "dark_sky",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H63",
+   "layout": "hero_support",
+   "background": "sand_paper",
+   "palette": "light_forest",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H64",
+   "layout": "hero_support",
+   "background": "plaster_dark",
+   "palette": "dark_mint",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H65",
+   "layout": "hero_support",
+   "background": "coral_paper",
+   "palette": "hot_navy",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H66",
+   "layout": "hero_support",
+   "background": "slate_plaster",
+   "palette": "dark",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H67",
+   "layout": "hero_support",
+   "background": "coral_paper",
+   "palette": "hot",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H68",
+   "layout": "hero_support",
+   "background": "slate_plaster",
+   "palette": "dark_mint",
+   "hero": "oswald",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H69",
+   "layout": "hero_support",
+   "background": "sage_paper",
+   "palette": "light",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H70",
+   "layout": "hero_support",
+   "background": "coral_paper",
+   "palette": "hot",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H71",
+   "layout": "hero_support",
+   "background": "plaster_dark",
+   "palette": "dark",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H72",
+   "layout": "hero_support",
+   "background": "sand_paper",
+   "palette": "light_plum",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H73",
+   "layout": "hero_support",
+   "background": "slate_plaster",
+   "palette": "dark",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H74",
+   "layout": "hero_support",
+   "background": "sand_paper",
+   "palette": "light",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H75",
+   "layout": "hero_support",
+   "background": "sun_paper",
+   "palette": "hot",
+   "hero": "oswald",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H76",
+   "layout": "hero_support",
+   "background": "paper_cream",
+   "palette": "light_plum",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H77",
+   "layout": "hero_support",
+   "background": "sage_paper",
+   "palette": "light",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H78",
+   "layout": "hero_support",
+   "background": "sun_paper",
+   "palette": "hot_navy",
+   "hero": "bricolage",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H79",
+   "layout": "hero_support",
+   "background": "plaster_dark",
+   "palette": "dark_mint",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H80",
+   "layout": "hero_support",
+   "background": "sun_paper",
+   "palette": "hot_navy",
+   "hero": "oswald",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H81",
+   "layout": "hero_support",
+   "background": "paper_cream",
+   "palette": "light_forest",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H82",
+   "layout": "hero_support",
+   "background": "sand_paper",
+   "palette": "light_plum",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H83",
+   "layout": "hero_support",
+   "background": "slate_plaster",
+   "palette": "dark_gold",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H84",
+   "layout": "hero_support",
+   "background": "ink_scratch",
+   "palette": "dark_mint",
+   "hero": "bricolage",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H85",
+   "layout": "hero_support",
+   "background": "sage_paper",
+   "palette": "light_plum",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H86",
+   "layout": "hero_support",
+   "background": "slate_plaster",
+   "palette": "dark_sky",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H87",
+   "layout": "hero_support",
+   "background": "paper_cream",
+   "palette": "light_forest",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H88",
+   "layout": "hero_support",
+   "background": "sage_paper",
+   "palette": "light_plum",
+   "hero": "anton",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H89",
+   "layout": "hero_support",
+   "background": "slate_plaster",
+   "palette": "dark_sky",
+   "hero": "bricolage",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H90",
+   "layout": "hero_support",
+   "background": "plaster_dark",
+   "palette": "dark_sky",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H91",
+   "layout": "hero_support",
+   "background": "sand_paper",
+   "palette": "light_forest",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H92",
+   "layout": "hero_support",
+   "background": "ink_scratch",
+   "palette": "dark",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H93",
+   "layout": "hero_support",
+   "background": "sage_paper",
+   "palette": "light_forest",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H94",
+   "layout": "hero_support",
+   "background": "paper_cream",
+   "palette": "light_ink",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "M52",
+   "layout": "stack_caps",
+   "background": "coral_paper",
+   "palette": "hot_navy",
+   "hero": "archivoblack",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "M53",
+   "layout": "stack_caps",
+   "background": "coral_paper",
+   "palette": "hot",
+   "hero": "archivoblack",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "review_reject"
+  },
+  {
+   "id": "M54",
+   "layout": "editorial_left",
+   "background": "sun_paper",
+   "palette": "hot_navy",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M55",
+   "layout": "stack_caps",
+   "background": "coral_paper",
+   "palette": "hot",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M56",
+   "layout": "editorial_left",
+   "background": "coral_paper",
+   "palette": "hot",
+   "hero": "bodoni",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M57",
+   "layout": "stack_caps",
+   "background": "sun_paper",
+   "palette": "hot",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M58",
+   "layout": "editorial_center",
+   "background": "hot_paper",
+   "palette": "hot_navy",
+   "hero": "gloock",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M59",
+   "layout": "stack_caps",
+   "background": "sun_paper",
+   "palette": "hot_navy",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M60",
+   "layout": "editorial_center",
+   "background": "hot_paper",
+   "palette": "hot_navy",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M61",
+   "layout": "editorial_center",
+   "background": "coral_paper",
+   "palette": "hot",
+   "hero": "dmserif",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M62",
+   "layout": "marker",
+   "background": "sun_paper",
+   "palette": "hot_navy",
+   "hero": "antonio",
+   "emphasis": "script",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M63",
+   "layout": "stack_caps",
+   "background": "hot_grunge",
+   "palette": "hot",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "M64",
+   "layout": "stack_caps",
+   "background": "hot_grunge",
+   "palette": "hot",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "M65",
+   "layout": "stack_caps",
+   "background": "hot_paper",
+   "palette": "hot",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "M66",
+   "layout": "modern_label",
+   "background": "hot_grunge",
+   "palette": "hot_navy",
+   "hero": "outfit",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M67",
+   "layout": "editorial_center",
+   "background": "sun_paper",
+   "palette": "hot_navy",
+   "hero": "instrument",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M68",
+   "layout": "editorial_center",
+   "background": "coral_paper",
+   "palette": "hot_navy",
+   "hero": "cormorant",
+   "emphasis": "italic",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "M69",
+   "layout": "modern_label",
+   "background": "hot_grunge",
+   "palette": "hot",
+   "hero": "montserrat",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  }
+ ]
+}

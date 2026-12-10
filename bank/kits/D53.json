@@ -1,0 +1,38 @@
+{
+ "id": "D53",
+ "name": "stack caps, sage paper, Antonio, light plum",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "sage_paper",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "antonio"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

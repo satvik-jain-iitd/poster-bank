@@ -1,0 +1,40 @@
+{
+ "id": "C172",
+ "name": "editorial left, slate plaster, Lora, dark sky",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "slate_plaster",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_sky",
+ "fonts": {
+  "hero": "lora"
+ },
+ "emphasis": "italic",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

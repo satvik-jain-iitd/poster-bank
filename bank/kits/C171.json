@@ -1,0 +1,40 @@
+{
+ "id": "C171",
+ "name": "editorial left, navy grunge, Playfair Display, dark mint",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "navy_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "playfair"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}
