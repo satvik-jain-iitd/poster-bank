@@ -74,7 +74,9 @@ def bucket_fit(kit, quotes):
 
 def candidates(bank):
     global RULES
+    global ZONE_CAPS
     RULES = json.load(open(RULES_PATH))["rules"]
+    ZONE_CAPS = {k: v for k, v in json.load(open(RULES_PATH)).get("zone_caps", {}).items() if not k.startswith("_")}
     ig = [k for k in bank["kits"].values() if k.get("platform", "instagram") == "instagram"]
     shapes, seen = [], set()
     for k in ig:
@@ -114,6 +116,12 @@ def candidates(bank):
                             k["decor"] = [d for d in k.get("decor", []) if d != "glyph"]
                         if "paint_line" in k.get("decor", []) and bg["tone"] == "light":
                             k["decor"] = [d for d in k["decor"] if d != "paint_line"]
+                        cap = ZONE_CAPS.get(k["layout"]) if k.get("zone", "full") in ("top", "bottom") else None
+                        if cap is not None:
+                            lo, hi = k["limits"]["hero_words"]
+                            if lo > cap:
+                                continue
+                            k["limits"] = dict(k["limits"], hero_words=[lo, min(hi, cap)])
                         if check_kit(k, bank) or refused(k, RULES):
                             continue
                         out.setdefault(cues(k), k)
@@ -226,6 +234,28 @@ def main():
                 json.dump(k, fh, indent=1, ensure_ascii=False)
                 fh.write("\n")
         print("written:", " ".join(k["id"] for k in picked))
+        # Fit each new kit's word limit to the letter size it really gives (qa/trim_limits.py, learnt in batch 5):
+        # a kit whose long quotes fall under INSTA-6's small-letter tip line takes only shorter quotes; a kit that
+        # keeps fewer than 3 test quotes is removed before the gate.
+        from qa.trim_limits import fit, SOFT_FLOOR
+        bank = load_source_bank()
+        qlist = list(quotes.values())
+        trimmed, dropped = [], []
+        for k in picked:
+            r = fit(bank, k["id"], qlist)
+            path = os.path.join(ROOT, "bank", "kits", f"{k['id']}.json")
+            if r["action"] == "drop":
+                os.remove(path)
+                dropped.append(k["id"])
+            elif r["action"] == "trim":
+                kk = json.load(open(path))
+                kk["limits"]["hero_words"] = r["hero_words"]
+                with open(path, "w") as fh:
+                    json.dump(kk, fh, indent=1, ensure_ascii=False)
+                    fh.write("\n")
+                trimmed.append(f"{k['id']} {r['was'][1]}->{r['hero_words'][1]}")
+        print(f"fitted to {SOFT_FLOOR} px letters: {len(trimmed)} trimmed ({', '.join(trimmed)}); "
+              f"{len(dropped)} removed ({' '.join(dropped)})")
 
 
 if __name__ == "__main__":

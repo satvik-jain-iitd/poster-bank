@@ -1,0 +1,39 @@
+{
+ "id": "C240",
+ "name": "editorial center, window light, Lora, light forest",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "window_light",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "lora"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null
+ }
+}

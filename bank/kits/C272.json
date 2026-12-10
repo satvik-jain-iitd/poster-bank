@@ -1,0 +1,39 @@
+{
+ "id": "C272",
+ "name": "editorial center, sage paper, Libre Baskerville, light forest",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "sage_paper",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "baskerville"
+ },
+ "emphasis": "italic",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null
+ }
+}

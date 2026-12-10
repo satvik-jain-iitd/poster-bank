@@ -1,0 +1,40 @@
+{
+ "id": "B108",
+ "name": "stack caps, forest grunge, Big Shoulders Display, dark",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "forest_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark",
+ "fonts": {
+  "hero": "bigshoulders"
+ },
+ "emphasis": "bar",
+ "decor": [
+  "paint_line"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null
+ }
+}

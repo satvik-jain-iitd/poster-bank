@@ -4,8 +4,8 @@ Tested design kits for Instagram quote posters and LinkedIn carousel covers. Cla
 n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
 reach the feed.
 
-Version 1.7.0 (engine 1.1.0): 588 kits (586 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
-8 layouts; the gate checked 17793 renders. No kit is used twice for about 417 posts (worst 5% of
+Version 1.8.0 (engine 1.1.0): 735 kits (733 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
+8 layouts; the gate checked 21753 renders. No kit is used twice for about 531 posts (worst 5% of
 simulated runs); the target is 600.
 
 ## How it works
@@ -77,23 +77,36 @@ Instagram kits, added where the quote mix needs them (1 to 3 words at least 120 
 
 1. `python3 -m qa.generate_kits --count 150 --write` proposes kits from the existing parts: every kit passes R1 to
    R12, differs from every other kit in 2 of 5 cues (R13), and fills the quote lengths with the fewest kits first.
-   Pairings the gate, the review or the audit refused are rules in `bank/atoms/generator_rules.json`.
+   Pairings the gate, the review or the audit refused are rules in `bank/atoms/generator_rules.json`. Then it fits
+   each new kit's word limit to the letter size it really gives (`qa/trim_limits.py`): the longest quote a kit may
+   take is the longest one that keeps letters of 67 px or more (INSTA-6's small-letter tip line: 24 px on a 390 px
+   phone). A kit left with fewer than 3 test quotes is removed.
 2. `python3 -m qa.gate <new ids>`; delete the kits that fail.
 3. Look at every contact sheet; write verdicts to `reviews/verdicts_generated.json` (rejected ones are deleted).
 4. `AUDITOR_DIR=<local copy of INSTA-6> python3 -m qa.batch_report <n>`: yield, INSTA-6 audit of two renders per
-   kit, letter size, part reliability. A batch is good at yield 85%+, no picture fault, small-letter tips at most
-   60%. Turn every refusal into a rule in `generator_rules.json`; the generator also reads the reports and picks
-   fewer kits from parts that failed or gave small letters, and caps each layout at 30% of a batch.
+   kit (the shortest and the longest quote it may take), letter size, part reliability. A batch is good at yield
+   85%+, no picture fault, and letters under INSTA-6's phone tip line in at most 5% of renders. Turn every refusal
+   into a rule in `generator_rules.json`; the generator also reads the reports and picks fewer kits from parts
+   that failed, and caps each layout at 30% of a batch.
 5. `python3 -m qa.review`, `python3 -m qa.build --reuse-gate` (reruns the gate only for kits whose fingerprint
    changed), tests, commit, push.
 
-| Batch | Proposed | Gate pass | Approved | Yield | INSTA-6 picture faults | Small-letter tips | Median letter |
-|---|---|---|---|---|---|---|---|
-| 0 (hand-made) | 44 | 44 | 44 | - | 0 of 88 | 62.5% | 97.5 px |
-| 1 | 150 | 124 | 118 | 78.7% | 0 of 236 | 69.9% | 99.5 px |
-| 2 | 150 | 148 | 147 | 98.0% | 0 of 294 | 45.2% | 121 px |
-| 3 | 150 | 148 | 139 | 92.7% | 0 of 278 | 49.6% | 106 px |
-| 4 | 150 | 150 | 138 | 92.0% | 0 of 276 | 55.1% | 106 px |
+What batch 5 taught (10 Dec 2026): on backgrounds with a half-height calm zone (the orbs), long quotes shrink.
+Editorial center fell to 52 px letters at 15 words where the same kit on a full background keeps 80 px. The gate
+let them through (its floor is 49 px), INSTA-6 would only tip them, and the old batch report never saw them: it
+audited the middle quote, and it counted every VIS-C12 tip as "small letters" although most were short quotes in a
+small block of big letters. Now the generator fits the word limit (16 kits of batch 5 and 13 shipped kits trimmed,
+H18 retired), the report audits the longest quote, and it splits small letters from small blocks. All batches
+below are scored with that ruler.
+
+| Batch | Proposed | Gate pass | Approved now | Yield | INSTA-6 picture faults | Small letters | Short quote, small block | Median letter |
+|---|---|---|---|---|---|---|---|---|
+| 0 (hand-made) | 44 | 44 | 44 | - | 0 of 88 | 15.9% | 42.0% | 97.5 px |
+| 1 | 150 | 124 | 117 | 78.0% | 0 of 234 | 3.4% | 50.9% | 100 px |
+| 2 | 150 | 148 | 147 | 98.0% | 0 of 294 | 0.0% | 41.8% | 121 px |
+| 3 | 150 | 148 | 139 | 92.7% | 0 of 278 | 0.0% | 38.1% | 106 px |
+| 4 | 150 | 150 | 138 | 92.0% | 0 of 276 | 0.0% | 44.2% | 106.0 px |
+| 5 | 150 | 148 | 148 | 98.7% | 0 of 296 | 0.0% | 51.7% | 103.0 px |
 
 Parts on 10 Dec 2026: 38 backgrounds, 32 fonts, 10 palettes, 8 layouts. They allow about 1,600 kits under R13.
 

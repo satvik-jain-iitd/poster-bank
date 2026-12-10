@@ -1,0 +1,40 @@
+{
+ "id": "C251",
+ "name": "editorial left, burgundy grunge, Young Serif, dark",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "burgundy_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark",
+ "fonts": {
+  "hero": "youngserif"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "M88",
+ "name": "modern label, sun grunge, Rubik, hot",
+ "family": "M",
+ "platform": "instagram",
+ "layout": "modern_label",
+ "background": "sun_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "hot",
+ "fonts": {
+  "hero": "rubik"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "default_label": "REMINDER",
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": null
+ }
+}

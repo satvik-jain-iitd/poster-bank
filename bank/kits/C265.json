@@ -1,0 +1,39 @@
+{
+ "id": "C265",
+ "name": "editorial center, window night, Libre Baskerville, dark mint",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "window_night",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "baskerville"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null
+ }
+}

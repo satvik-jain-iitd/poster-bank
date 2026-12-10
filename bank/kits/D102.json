@@ -1,0 +1,38 @@
+{
+ "id": "D102",
+ "name": "stack caps, concrete light, Anton, light plum",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "concrete_light",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "anton"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": true,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "line_chars": 14,
+ "limits": {
+  "author": false,
+  "emphasis": "phrase",
+  "hero_words": [
+   2,
+   8
+  ],
+  "support_words": null
+ }
+}

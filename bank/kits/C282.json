@@ -1,0 +1,39 @@
+{
+ "id": "C282",
+ "name": "editorial center, charcoal paper, Instrument Serif, dark gold",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "charcoal_paper",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "instrument"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null
+ }
+}

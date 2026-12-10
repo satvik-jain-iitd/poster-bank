@@ -1,0 +1,40 @@
+{
+ "id": "C242",
+ "name": "editorial left, forest grunge, Young Serif, dark mint",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "forest_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "youngserif"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ]
+ }
+}

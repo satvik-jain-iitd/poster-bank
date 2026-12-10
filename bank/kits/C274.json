@@ -1,0 +1,39 @@
+{
+ "id": "C274",
+ "name": "editorial center, orb sky bottom, Lora, light plum",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "orb_sky_bottom",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "lora"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   7
+  ],
+  "support_words": null
+ }
+}

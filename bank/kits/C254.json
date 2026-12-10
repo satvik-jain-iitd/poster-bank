@@ -1,0 +1,39 @@
+{
+ "id": "C254",
+ "name": "editorial center, orb gold top, Libre Baskerville, light plum",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "orb_gold_top",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "baskerville"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   11
+  ],
+  "support_words": null
+ }
+}

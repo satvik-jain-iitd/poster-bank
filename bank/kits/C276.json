@@ -1,0 +1,39 @@
+{
+ "id": "C276",
+ "name": "editorial center, orb gold top, Instrument Serif, light",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "orb_gold_top",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "light",
+ "fonts": {
+  "hero": "instrument"
+ },
+ "emphasis": "italic",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   11
+  ],
+  "support_words": null
+ }
+}

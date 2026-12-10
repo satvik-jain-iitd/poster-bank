@@ -1,0 +1,40 @@
+{
+ "id": "C252",
+ "name": "editorial left, orb bottom, Young Serif, light ink",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "orb_bottom",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "youngserif"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ]
+ }
+}

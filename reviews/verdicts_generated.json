@@ -512,8 +512,8 @@
    "generated batch 1, contact sheet looked at"
   ],
   "H18": [
-   "approve",
-   "generated batch 1, contact sheet looked at"
+   "reject",
+   "retired 2026-12-10: the letter-size fit (qa/trim_limits.py) found only 2 test quotes with letters of 67 px or more"
   ],
   "H19": [
    "approve",
@@ -2298,6 +2298,598 @@
   "M83": [
    "approve",
    "generated batch 4, contact sheet looked at"
+  ],
+  "B106": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B107": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B108": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B109": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B110": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B111": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B112": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B113": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B114": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B115": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B116": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B117": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B118": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B119": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B120": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B121": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B122": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B123": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B124": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B125": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B126": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B127": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "B128": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C234": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C235": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C236": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C237": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C238": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C239": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C240": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C241": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C242": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C243": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C244": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C245": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C246": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C247": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C248": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C249": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C250": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C251": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C252": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C253": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C254": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C255": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C256": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C257": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C258": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C259": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C260": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C261": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C262": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C263": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C264": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C265": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C266": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C267": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C268": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C269": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C270": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C271": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C272": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C273": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C274": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C275": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C276": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C277": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C278": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C279": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C280": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C281": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C282": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C283": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C284": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C285": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "C286": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D100": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D101": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D102": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D103": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D104": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D105": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D106": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D107": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D108": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D109": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D110": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D111": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D112": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D90": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D91": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D92": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D93": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D94": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D95": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D96": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D97": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D98": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "D99": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H129": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H130": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H131": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H132": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H133": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H134": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H135": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H136": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H137": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H138": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H139": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H140": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H141": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H142": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H143": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H144": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H145": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H146": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H147": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H148": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H149": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H150": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H151": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H152": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H153": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H154": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H155": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H156": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H157": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H158": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H159": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H160": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H161": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H162": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H163": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H164": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H165": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H166": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "H167": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M84": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M85": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M86": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M87": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M88": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M89": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M90": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M91": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M92": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
+  ],
+  "M93": [
+   "approve",
+   "generated batch 5, contact sheet looked at"
   ]
  },
  "batch_2_2026-12-10": {
@@ -2770,6 +3362,198 @@
    "M81",
    "M82",
    "M83"
+  ]
+ },
+ "batch_5_2026-12-10": {
+  "gate_failed": {
+   "M94": "gate: keyword under the kit minimum (Montserrat in keyword spotlight)",
+   "M95": "gate: keyword under the kit minimum (Montserrat in keyword spotlight)"
+  },
+  "approved": [
+   "B106",
+   "B107",
+   "B108",
+   "B109",
+   "B110",
+   "B111",
+   "B112",
+   "B113",
+   "B114",
+   "B115",
+   "B116",
+   "B117",
+   "B118",
+   "B119",
+   "B120",
+   "B121",
+   "B122",
+   "B123",
+   "B124",
+   "B125",
+   "B126",
+   "B127",
+   "B128",
+   "C234",
+   "C235",
+   "C236",
+   "C237",
+   "C238",
+   "C239",
+   "C240",
+   "C241",
+   "C242",
+   "C243",
+   "C244",
+   "C245",
+   "C246",
+   "C247",
+   "C248",
+   "C249",
+   "C250",
+   "C251",
+   "C252",
+   "C253",
+   "C254",
+   "C255",
+   "C256",
+   "C257",
+   "C258",
+   "C259",
+   "C260",
+   "C261",
+   "C262",
+   "C263",
+   "C264",
+   "C265",
+   "C266",
+   "C267",
+   "C268",
+   "C269",
+   "C270",
+   "C271",
+   "C272",
+   "C273",
+   "C274",
+   "C275",
+   "C276",
+   "C277",
+   "C278",
+   "C279",
+   "C280",
+   "C281",
+   "C282",
+   "C283",
+   "C284",
+   "C285",
+   "C286",
+   "D100",
+   "D101",
+   "D102",
+   "D103",
+   "D104",
+   "D105",
+   "D106",
+   "D107",
+   "D108",
+   "D109",
+   "D110",
+   "D111",
+   "D112",
+   "D90",
+   "D91",
+   "D92",
+   "D93",
+   "D94",
+   "D95",
+   "D96",
+   "D97",
+   "D98",
+   "D99",
+   "H129",
+   "H130",
+   "H131",
+   "H132",
+   "H133",
+   "H134",
+   "H135",
+   "H136",
+   "H137",
+   "H138",
+   "H139",
+   "H140",
+   "H141",
+   "H142",
+   "H143",
+   "H144",
+   "H145",
+   "H146",
+   "H147",
+   "H148",
+   "H149",
+   "H150",
+   "H151",
+   "H152",
+   "H153",
+   "H154",
+   "H155",
+   "H156",
+   "H157",
+   "H158",
+   "H159",
+   "H160",
+   "H161",
+   "H162",
+   "H163",
+   "H164",
+   "H165",
+   "H166",
+   "H167",
+   "M84",
+   "M85",
+   "M86",
+   "M87",
+   "M88",
+   "M89",
+   "M90",
+   "M91",
+   "M92",
+   "M93"
+  ],
+  "fitted": {
+   "C254": "->",
+   "C261": "->",
+   "C263": "->",
+   "C267": "->",
+   "C269": "->",
+   "C270": "->",
+   "C274": "->",
+   "C275": "->",
+   "C276": "->",
+   "C280": "->",
+   "C281": "->",
+   "C283": "->",
+   "C284": "->",
+   "C285": "->",
+   "C286": "->",
+   "H164": "->"
+  },
+  "fitted_shipped": {
+   "C18": "->",
+   "C212": "->",
+   "C218": "->",
+   "C22": "->",
+   "C223": "->",
+   "C26": "->",
+   "C29": "->",
+   "C30": "->",
+   "C32": "->",
+   "C46": "->",
+   "C73": "->",
+   "C78": "->",
+   "C83": "->"
+  },
+  "retired": [
+   "H18"
   ]
  }
 }

@@ -14,7 +14,13 @@ const PICTURE = /^(VIS|FMT-V|ACC-V)/;
     out.push({ kit: j.kit, q: j.q, verdict: r.verdict, score: r.score,
       picture_fails: (r.failures || []).filter((f) => PICTURE.test(f.id)).map((f) => `${f.id}:${f.level}`),
       other_fails: (r.failures || []).filter((f) => !PICTURE.test(f.id)).map((f) => f.id),
-      tips: (r.tips || []).map((t) => t.id || t) });
+      tips: (r.tips || []).map((t) => t.id || t),
+      // VIS-C12 carries two different tips: letters under the phone tip line ("The letters are ... small"), or a
+      // small block of big letters (a short quote). The auditor returns no evidence numbers on a tip, so read its
+      // reason. qa/batch_report.py counts only the first kind as small letters.
+      c12: (() => { const t = (r.tips || []).find((x) => x && x.id === 'VIS-C12'); if (!t) return null;
+        return { letters_small: /^The letters are (a little )?small/.test(String(t.reason || '')),
+          reason: String(t.reason || '').slice(0, 160) }; })() });
   }
   process.stdout.write(JSON.stringify(out));
 })().catch((e) => { console.error(e.stack || e); process.exit(1); });

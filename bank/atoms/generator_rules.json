@@ -8,13 +8,14 @@
    "match": {
     "layout": "keyword_spotlight",
     "hero": [
-     "syne",
-     "unbounded",
+     "montserrat",
+     "outfit",
      "rubik",
-     "outfit"
+     "syne",
+     "unbounded"
     ]
    },
-   "reason": "wide fonts make the keyword too small (B14, B16, D17, D24)"
+   "reason": "wide fonts make the keyword too small (B14, B16, D17, D24); widened in batch 5 with montserrat (M94, M95: the keyword came out under the kit's minimum)"
   },
   {
    "id": "G2",
@@ -109,5 +110,12 @@
    },
    "reason": "wide heavy sans fonts make stacked caps small, the same as G2 and G8 (batch 4: B84, B92, B94, B103, D70, D71, D73, D74, D75, D77, M73, M80)"
   }
- ]
+ ],
+ "_fit": "Since batch 5 every new kit is also fitted by qa/trim_limits.py: its hero word limit is lowered to the longest quote that keeps letters of 67 px or more (INSTA-6's small-letter tip line, 24 px on a 390 px phone). Measured on batch 5: on half-height orb zones, editorial center fell to 52 px at 15 words, hero support to 72 px at 7 words, editorial left to 67 px at 12 words.",
+ "zone_caps": {
+  "_doc": "Learnt in batches 5 and 6 (qa/trim_limits.py): on a background with a half-height calm zone (zone top or bottom: the orbs), long quotes shrink, so the generator counts these kits as taking at most this many hero words before it picks. The fit after the pick sets the real limit.",
+  "editorial_center": 8,
+  "editorial_left": 11,
+  "hero_support": 6
+ }
 }

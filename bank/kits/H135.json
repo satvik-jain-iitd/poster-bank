@@ -1,17 +1,17 @@
 {
- "id": "H18",
- "name": "hero support, orb ember dark, Syne, dark gold",
+ "id": "H135",
+ "name": "hero support, sun grunge, Fraunces, hot",
  "family": "H",
- "energy": "loud",
+ "energy": "calm",
  "platform": "instagram",
  "layout": "hero_support",
- "background": "orb_ember_dark",
- "zone": "top",
- "anchor": "top",
- "palette": "dark_gold",
+ "background": "sun_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "hot",
  "fonts": {
-  "hero": "syne",
-  "support": "inter"
+  "hero": "fraunces",
+  "support": "dmsans"
  },
  "emphasis": "colour",
  "decor": [],
@@ -26,18 +26,18 @@
   23,
   37
  ],
- "align": "left",
+ "align": "center",
  "limits": {
+  "author": false,
+  "emphasis": "phrase_or_support",
   "hero_words": [
    3,
    10
   ],
+  "support_required": true,
   "support_words": [
    4,
    22
-  ],
-  "author": false,
-  "emphasis": "phrase_or_support",
-  "support_required": true
+  ]
  }
 }

@@ -1,0 +1,43 @@
+{
+ "id": "H130",
+ "name": "hero support, window light, Oswald, light ink",
+ "family": "H",
+ "energy": "calm",
+ "platform": "instagram",
+ "layout": "hero_support",
+ "background": "window_light",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "oswald",
+  "support": "dmsans"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": false,
+  "emphasis": "phrase_or_support",
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_required": true,
+  "support_words": [
+   4,
+   22
+  ]
+ }
+}

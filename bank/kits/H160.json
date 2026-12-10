@@ -1,0 +1,43 @@
+{
+ "id": "H160",
+ "name": "hero support, window dusk, Outfit, dark mint",
+ "family": "H",
+ "energy": "calm",
+ "platform": "instagram",
+ "layout": "hero_support",
+ "background": "window_dusk",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "outfit",
+  "support": "dmsans"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": false,
+  "emphasis": "phrase_or_support",
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_required": true,
+  "support_words": [
+   4,
+   22
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "C281",
+ "name": "editorial center, orb bottom, DM Serif Display, light forest",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "orb_bottom",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "dmserif"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   7
+  ],
+  "support_words": null
+ }
+}

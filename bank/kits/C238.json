@@ -1,0 +1,40 @@
+{
+ "id": "C238",
+ "name": "editorial left, stone paper, Lora, light ink",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "stone_paper",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "lora"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ]
+ }
+}

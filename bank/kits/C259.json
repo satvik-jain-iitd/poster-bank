@@ -1,0 +1,39 @@
+{
+ "id": "C259",
+ "name": "editorial center, forest grunge, Gloock, dark sky",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "forest_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_sky",
+ "fonts": {
+  "hero": "gloock"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null
+ }
+}

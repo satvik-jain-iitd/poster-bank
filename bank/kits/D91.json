@@ -1,0 +1,38 @@
+{
+ "id": "D91",
+ "name": "stack caps, concrete light, Anton, light forest",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "concrete_light",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "anton"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null
+ }
+}

@@ -26,7 +26,10 @@ from engine.poster import load_source_bank, make_poster
 from qa.eligibility import eligible
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TARGET = {"yield": 0.85, "picture_faults": 0, "small_letter_tip_share": 0.6}   # hand-made kits: 0.625 (batch 0)
+# small_letter_tip_share: renders whose letters fall under INSTA-6's phone tip line (24 px on a 390 px phone).
+# Hand-made kits (batch 0): 0.0. Until batch 5 this counted every VIS-C12 tip (0.625 for batch 0), which mostly
+# means a short quote in a small block of big letters - now reported apart as small_block_tip_share.
+TARGET = {"yield": 0.85, "picture_faults": 0, "small_letter_tip_share": 0.05}
 
 
 def caption_for(quote):
@@ -37,6 +40,11 @@ def caption_for(quote):
             "Send this to a friend who is working on the same habit we are.\n\n#discipline #habits #mindset")
 
 
+def small_letters(r):
+    """True when INSTA-6's VIS-C12 tip is about the letters (under the phone tip line), not a small block."""
+    return "VIS-C12" in r["tips"] and bool((r.get("c12") or {}).get("letters_small"))
+
+
 def audit(kits, bank, quotes, out_dir):
     adir = os.environ.get("AUDITOR_DIR", "")
     if not adir or not os.path.exists(os.path.join(adir, "audit.js")):
@@ -44,7 +52,9 @@ def audit(kits, bank, quotes, out_dir):
     jobs = []
     for k in kits:
         inr = [q for q in quotes if eligible(bank["kits"][k], q)[0]]
-        for q in [inr[0], inr[len(inr) // 2]] if len(inr) > 1 else inr:
+        # the two ends of the kit's range: the shortest quote (small block) and the longest (small letters).
+        # Until batch 5 the second render was the middle quote, which never showed the long-quote shrink.
+        for q in [inr[0], inr[-1]] if len(inr) > 1 else inr:
             img, rep = make_poster(bank, k, q, 11)
             if img is None or not rep.get("ok"):
                 continue
@@ -94,18 +104,24 @@ def main():
     au = audit(approved, bank, quotes, out_dir)
     if au is not None:
         faults = [r for r in au if r["picture_fails"]]
-        small = [r for r in au if "VIS-C12" in r["tips"]]
+        # VIS-C12 fires for two reasons; only letters under INSTA-6's phone tip line count as small letters.
+        # (Since batch 5. Batches 1-4 were scored on all VIS-C12 tips, which also counts short quotes in a small
+        # block with big letters - the auditor calls that "a low tip only".)
+        small = [r for r in au if small_letters(r)]
+        small_block = [r for r in au if "VIS-C12" in r["tips"] and r not in small]
         report["audit"] = {"renders": len(au), "verdict_ok": sum(r["verdict"] == "ok" for r in au),
                            "picture_faults": len(faults), "fault_kits": sorted({r["kit"] for r in faults}),
                            "small_letter_tip_share": round(len(small) / max(1, len(au)), 3),
                            "small_letter_kits": sorted({r["kit"] for r in small}),
+                           "small_block_tip_share": round(len(small_block) / max(1, len(au)), 3),
+                           "any_c12_tip_share": round((len(small) + len(small_block)) / max(1, len(au)), 3),
                            "tips": dict(sorted(((t, sum(t in r["tips"] for r in au)) for t in {t for r in au for t in r["tips"]}),
                                                key=lambda x: -x[1]))}
     parts = defaultdict(lambda: [0, 0, 0, 0])   # proposed, approved, audited renders, renders with the small-letter tip
     small_by_kit = defaultdict(lambda: [0, 0])
     for r in au or []:
         small_by_kit[r["kit"]][0] += 1
-        small_by_kit[r["kit"]][1] += "VIS-C12" in r["tips"]
+        small_by_kit[r["kit"]][1] += small_letters(r)
     for r in kits:
         for key in ("layout", "background", "palette", "hero"):
             p = parts[f"{key}:{r[key]}"]

@@ -1,0 +1,39 @@
+{
+ "id": "C241",
+ "name": "editorial center, navy grunge, Libre Baskerville, dark",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "navy_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark",
+ "fonts": {
+  "hero": "baskerville"
+ },
+ "emphasis": "italic",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null
+ }
+}

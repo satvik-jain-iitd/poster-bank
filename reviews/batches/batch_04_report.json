@@ -11,123 +11,19 @@
  },
  "audit": {
   "renders": 276,
-  "verdict_ok": 276,
+  "verdict_ok": 243,
   "picture_faults": 0,
   "fault_kits": [],
-  "small_letter_tip_share": 0.551,
-  "small_letter_kits": [
-   "B100",
-   "B101",
-   "B102",
-   "B104",
-   "B105",
-   "B83",
-   "B85",
-   "B86",
-   "B87",
-   "B88",
-   "B89",
-   "B90",
-   "B91",
-   "B95",
-   "B96",
-   "B97",
-   "B98",
-   "C175",
-   "C176",
-   "C177",
-   "C178",
-   "C179",
-   "C180",
-   "C181",
-   "C182",
-   "C183",
-   "C184",
-   "C185",
-   "C186",
-   "C187",
-   "C188",
-   "C189",
-   "C190",
-   "C191",
-   "C192",
-   "C193",
-   "C194",
-   "C195",
-   "C196",
-   "C197",
-   "C198",
-   "C199",
-   "C200",
-   "C201",
-   "C202",
-   "C203",
-   "C204",
-   "C205",
-   "C206",
-   "C207",
-   "C208",
-   "C209",
-   "C210",
-   "C211",
-   "C212",
-   "C213",
-   "C214",
-   "C215",
-   "C216",
-   "C217",
-   "C218",
-   "C219",
-   "C220",
-   "C221",
-   "C222",
-   "C223",
-   "C224",
-   "C225",
-   "C226",
-   "C227",
-   "C228",
-   "C229",
-   "C230",
-   "C231",
-   "C232",
-   "C233",
-   "D72",
-   "D76",
-   "D78",
-   "D79",
-   "D80",
-   "D81",
-   "D82",
-   "D83",
-   "D84",
-   "D85",
-   "D86",
-   "D87",
-   "D88",
-   "D89",
-   "H116",
-   "H117",
-   "H118",
-   "H125",
-   "H126",
-   "M70",
-   "M71",
-   "M72",
-   "M74",
-   "M75",
-   "M76",
-   "M77",
-   "M79",
-   "M82",
-   "M83"
-  ],
+  "small_letter_tip_share": 0.0,
+  "small_letter_kits": [],
+  "small_block_tip_share": 0.442,
+  "any_c12_tip_share": 0.442,
   "tips": {
-   "W16": 276,
-   "VIS-M2": 276,
    "FMT-C07": 276,
-   "VIS-C12": 152,
-   "VIS-C8": 137
+   "VIS-M2": 276,
+   "W16": 276,
+   "VIS-C12": 122,
+   "VIS-C8": 104
   }
  },
  "parts": {
@@ -135,133 +31,133 @@
    "proposed": 1,
    "approved": 1,
    "renders": 2,
-   "small_letters": 1
+   "small_letters": 0
   },
   "background:charcoal_paper": {
    "proposed": 6,
    "approved": 5,
    "renders": 10,
-   "small_letters": 6
+   "small_letters": 0
   },
   "background:concrete_light": {
    "proposed": 12,
    "approved": 10,
    "renders": 20,
-   "small_letters": 5
+   "small_letters": 0
   },
   "background:coral_paper": {
    "proposed": 4,
    "approved": 3,
    "renders": 6,
-   "small_letters": 4
+   "small_letters": 0
   },
   "background:forest_grunge": {
    "proposed": 2,
    "approved": 2,
    "renders": 4,
-   "small_letters": 2
+   "small_letters": 0
   },
   "background:grunge_dark": {
    "proposed": 2,
    "approved": 2,
    "renders": 4,
-   "small_letters": 3
+   "small_letters": 0
   },
   "background:hot_grunge": {
    "proposed": 1,
    "approved": 1,
    "renders": 2,
-   "small_letters": 2
+   "small_letters": 0
   },
   "background:hot_paper": {
    "proposed": 3,
    "approved": 3,
    "renders": 6,
-   "small_letters": 4
+   "small_letters": 0
   },
   "background:ink_scratch": {
    "proposed": 9,
    "approved": 8,
    "renders": 16,
-   "small_letters": 2
+   "small_letters": 0
   },
   "background:navy_grunge": {
    "proposed": 15,
    "approved": 15,
    "renders": 30,
-   "small_letters": 15
+   "small_letters": 0
   },
   "background:orb_blue_dark": {
    "proposed": 3,
    "approved": 2,
    "renders": 4,
-   "small_letters": 3
+   "small_letters": 0
   },
   "background:orb_bottom": {
    "proposed": 2,
    "approved": 2,
    "renders": 4,
-   "small_letters": 3
+   "small_letters": 0
   },
   "background:orb_ember_dark": {
    "proposed": 3,
    "approved": 3,
    "renders": 6,
-   "small_letters": 4
+   "small_letters": 0
   },
   "background:orb_gold_top": {
    "proposed": 3,
    "approved": 3,
    "renders": 6,
-   "small_letters": 3
+   "small_letters": 0
   },
   "background:orb_sage_top": {
    "proposed": 3,
    "approved": 3,
    "renders": 6,
-   "small_letters": 4
+   "small_letters": 0
   },
   "background:orb_sky_bottom": {
    "proposed": 2,
    "approved": 2,
    "renders": 4,
-   "small_letters": 3
+   "small_letters": 0
   },
   "background:orb_top": {
    "proposed": 9,
    "approved": 7,
    "renders": 14,
-   "small_letters": 9
+   "small_letters": 0
   },
   "background:paper_cream": {
    "proposed": 7,
    "approved": 7,
    "renders": 14,
-   "small_letters": 10
+   "small_letters": 0
   },
   "background:plaster_dark": {
    "proposed": 7,
    "approved": 6,
    "renders": 12,
-   "small_letters": 7
+   "small_letters": 0
   },
   "background:sage_paper": {
    "proposed": 3,
    "approved": 2,
    "renders": 4,
-   "small_letters": 3
+   "small_letters": 0
   },
   "background:sand_paper": {
    "proposed": 9,
    "approved": 8,
    "renders": 16,
-   "small_letters": 12
+   "small_letters": 0
   },
   "background:slate_plaster": {
    "proposed": 8,
    "approved": 8,
    "renders": 16,
-   "small_letters": 12
+   "small_letters": 0
   },
   "background:sun_grunge": {
    "proposed": 2,
@@ -273,103 +169,103 @@
    "proposed": 4,
    "approved": 3,
    "renders": 6,
-   "small_letters": 5
+   "small_letters": 0
   },
   "background:tally_navy": {
    "proposed": 1,
    "approved": 1,
    "renders": 2,
-   "small_letters": 1
+   "small_letters": 0
   },
   "background:window_dusk": {
    "proposed": 8,
    "approved": 8,
    "renders": 16,
-   "small_letters": 11
+   "small_letters": 0
   },
   "background:window_ember": {
    "proposed": 2,
    "approved": 2,
    "renders": 4,
-   "small_letters": 4
+   "small_letters": 0
   },
   "background:window_light": {
    "proposed": 8,
    "approved": 8,
    "renders": 16,
-   "small_letters": 3
+   "small_letters": 0
   },
   "background:window_mist": {
    "proposed": 10,
    "approved": 10,
    "renders": 20,
-   "small_letters": 10
+   "small_letters": 0
   },
   "background:window_night": {
    "proposed": 1,
    "approved": 1,
    "renders": 2,
-   "small_letters": 1
+   "small_letters": 0
   },
   "hero:abril": {
    "proposed": 4,
    "approved": 4,
    "renders": 8,
-   "small_letters": 8
+   "small_letters": 0
   },
   "hero:anton": {
    "proposed": 12,
    "approved": 12,
    "renders": 24,
-   "small_letters": 8
+   "small_letters": 0
   },
   "hero:antonio": {
    "proposed": 26,
    "approved": 26,
    "renders": 52,
-   "small_letters": 16
+   "small_letters": 0
   },
   "hero:baskerville": {
    "proposed": 9,
    "approved": 9,
    "renders": 18,
-   "small_letters": 9
+   "small_letters": 0
   },
   "hero:bebas": {
    "proposed": 10,
    "approved": 10,
    "renders": 20,
-   "small_letters": 10
+   "small_letters": 0
   },
   "hero:bigshoulders": {
    "proposed": 2,
    "approved": 2,
    "renders": 4,
-   "small_letters": 3
+   "small_letters": 0
   },
   "hero:bodoni": {
    "proposed": 12,
    "approved": 12,
    "renders": 24,
-   "small_letters": 24
+   "small_letters": 0
   },
   "hero:bricolage": {
    "proposed": 19,
    "approved": 7,
    "renders": 14,
-   "small_letters": 4
+   "small_letters": 0
   },
   "hero:cormorant": {
    "proposed": 4,
    "approved": 4,
    "renders": 8,
-   "small_letters": 7
+   "small_letters": 0
   },
   "hero:fjalla": {
    "proposed": 9,
    "approved": 9,
    "renders": 18,
-   "small_letters": 4
+   "small_letters": 0
   },
   "hero:fraunces": {
    "proposed": 1,
@@ -381,145 +277,145 @@
    "proposed": 7,
    "approved": 7,
    "renders": 14,
-   "small_letters": 14
+   "small_letters": 0
   },
   "hero:lora": {
    "proposed": 10,
    "approved": 10,
    "renders": 20,
-   "small_letters": 11
+   "small_letters": 0
   },
   "hero:montserrat": {
    "proposed": 1,
    "approved": 1,
    "renders": 2,
-   "small_letters": 2
+   "small_letters": 0
   },
   "hero:oswald": {
    "proposed": 9,
    "approved": 9,
    "renders": 18,
-   "small_letters": 8
+   "small_letters": 0
   },
   "hero:outfit": {
    "proposed": 1,
    "approved": 1,
    "renders": 2,
-   "small_letters": 2
+   "small_letters": 0
   },
   "hero:playfair": {
    "proposed": 12,
    "approved": 12,
    "renders": 24,
-   "small_letters": 19
+   "small_letters": 0
   },
   "hero:rubik": {
    "proposed": 1,
    "approved": 1,
    "renders": 2,
-   "small_letters": 2
+   "small_letters": 0
   },
   "hero:youngserif": {
    "proposed": 1,
    "approved": 1,
    "renders": 2,
-   "small_letters": 1
+   "small_letters": 0
   },
   "layout:editorial_center": {
    "proposed": 33,
    "approved": 33,
    "renders": 66,
-   "small_letters": 66
+   "small_letters": 0
   },
   "layout:editorial_left": {
    "proposed": 26,
    "approved": 26,
    "renders": 52,
-   "small_letters": 27
+   "small_letters": 0
   },
   "layout:hero_support": {
    "proposed": 34,
    "approved": 34,
    "renders": 68,
-   "small_letters": 5
+   "small_letters": 0
   },
   "layout:marker": {
    "proposed": 7,
    "approved": 7,
    "renders": 14,
-   "small_letters": 6
+   "small_letters": 0
   },
   "layout:modern_label": {
    "proposed": 5,
    "approved": 5,
    "renders": 10,
-   "small_letters": 10
+   "small_letters": 0
   },
   "layout:stack_caps": {
    "proposed": 45,
    "approved": 33,
    "renders": 66,
-   "small_letters": 38
+   "small_letters": 0
   },
   "palette:dark": {
    "proposed": 17,
    "approved": 15,
    "renders": 30,
-   "small_letters": 16
+   "small_letters": 0
   },
   "palette:dark_gold": {
    "proposed": 20,
    "approved": 20,
    "renders": 40,
-   "small_letters": 21
+   "small_letters": 0
   },
   "palette:dark_mint": {
    "proposed": 17,
    "approved": 16,
    "renders": 32,
-   "small_letters": 22
+   "small_letters": 0
   },
   "palette:dark_sky": {
    "proposed": 14,
    "approved": 13,
    "renders": 26,
-   "small_letters": 13
+   "small_letters": 0
   },
   "palette:hot": {
    "proposed": 5,
    "approved": 4,
    "renders": 8,
-   "small_letters": 4
+   "small_letters": 0
   },
   "palette:hot_navy": {
    "proposed": 9,
    "approved": 8,
    "renders": 16,
-   "small_letters": 11
+   "small_letters": 0
   },
   "palette:light": {
    "proposed": 14,
    "approved": 13,
    "renders": 26,
-   "small_letters": 11
+   "small_letters": 0
   },
   "palette:light_forest": {
    "proposed": 16,
    "approved": 14,
    "renders": 28,
-   "small_letters": 15
+   "small_letters": 0
   },
   "palette:light_ink": {
    "proposed": 17,
    "approved": 16,
    "renders": 32,
-   "small_letters": 20
+   "small_letters": 0
   },
   "palette:light_plum": {
    "proposed": 21,
    "approved": 19,
    "renders": 38,
-   "small_letters": 19
+   "small_letters": 0
   }
  },
  "weak_parts": [
@@ -529,6 +425,6 @@
  "target": {
   "yield": 0.85,
   "picture_faults": 0,
-  "small_letter_tip_share": 0.6
+  "small_letter_tip_share": 0.05
  }
 }

@@ -1,0 +1,40 @@
+{
+ "id": "C247",
+ "name": "editorial left, orb sage top, Young Serif, light forest",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "orb_sage_top",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "youngserif"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ]
+ }
+}

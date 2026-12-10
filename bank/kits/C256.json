@@ -1,0 +1,39 @@
+{
+ "id": "C256",
+ "name": "editorial center, forest grunge, Libre Baskerville, dark mint",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "forest_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "baskerville"
+ },
+ "emphasis": "italic",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null
+ }
+}

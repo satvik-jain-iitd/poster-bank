@@ -1,0 +1,39 @@
+{
+ "id": "C275",
+ "name": "editorial center, orb ember dark, Lora, dark gold",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "orb_ember_dark",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "lora"
+ },
+ "emphasis": "italic",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "author": true,
+  "emphasis": "phrase",
+  "hero_words": [
+   4,
+   7
+  ],
+  "support_words": null
+ }
+}
