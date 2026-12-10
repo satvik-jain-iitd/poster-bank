@@ -4,8 +4,8 @@ Tested design kits for Instagram quote posters and LinkedIn carousel covers. Cla
 n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
 reach the feed.
 
-Version 1.6.0 (engine 1.1.0): 450 kits (448 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
-8 layouts; the gate checked 14025 renders. No kit is used twice for about 314 posts (worst 5% of
+Version 1.7.0 (engine 1.1.0): 588 kits (586 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
+8 layouts; the gate checked 17793 renders. No kit is used twice for about 417 posts (worst 5% of
 simulated runs); the target is 600.
 
 ## How it works
@@ -93,6 +93,7 @@ Instagram kits, added where the quote mix needs them (1 to 3 words at least 120 
 | 1 | 150 | 124 | 118 | 78.7% | 0 of 236 | 69.9% | 99.5 px |
 | 2 | 150 | 148 | 147 | 98.0% | 0 of 294 | 45.2% | 121 px |
 | 3 | 150 | 148 | 139 | 92.7% | 0 of 278 | 49.6% | 106 px |
+| 4 | 150 | 150 | 138 | 92.0% | 0 of 276 | 55.1% | 106 px |
 
 Parts on 10 Dec 2026: 38 backgrounds, 32 fonts, 10 palettes, 8 layouts. They allow about 1,600 kits under R13.
 

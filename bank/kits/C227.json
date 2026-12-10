@@ -1,0 +1,45 @@
+{
+ "id": "C227",
+ "name": "editorial left, tally navy, Libre Baskerville, dark sky",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "tally_navy",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "dark_sky",
+ "fonts": {
+  "hero": "baskerville"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "repetition",
+  "habit",
+  "consistency",
+  "progress",
+  "patience",
+  "discipline"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

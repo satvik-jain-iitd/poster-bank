@@ -93,6 +93,21 @@
     "hero": "archivoblack"
    },
    "reason": "Archivo Black is too wide for stacked caps: words end up small (B58, B60, B72, B74, D56, D58, D68, M52, M53)"
+  },
+  {
+   "id": "G9",
+   "since": "2026-12-10",
+   "source": "review batch 4",
+   "match": {
+    "layout": "stack_caps",
+    "hero": [
+     "bricolage",
+     "montserrat",
+     "rubik",
+     "outfit"
+    ]
+   },
+   "reason": "wide heavy sans fonts make stacked caps small, the same as G2 and G8 (batch 4: B84, B92, B94, B103, D70, D71, D73, D74, D75, D77, M73, M80)"
   }
  ]
 }

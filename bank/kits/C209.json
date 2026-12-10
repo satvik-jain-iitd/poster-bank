@@ -1,0 +1,39 @@
+{
+ "id": "C209",
+ "name": "editorial center, window mist, Bodoni Moda, light",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "window_mist",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light",
+ "fonts": {
+  "hero": "bodoni"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

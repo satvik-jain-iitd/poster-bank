@@ -1,0 +1,40 @@
+{
+ "id": "B101",
+ "name": "stack caps, orb ember dark, Oswald, dark mint",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "orb_ember_dark",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "oswald"
+ },
+ "emphasis": "bar",
+ "decor": [
+  "paint_line"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

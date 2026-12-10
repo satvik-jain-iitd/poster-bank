@@ -13,6 +13,7 @@ import csv
 import hashlib
 import io
 import json
+import re
 import os
 import shutil
 import sys
@@ -25,7 +26,7 @@ from qa.eligibility import eligible
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
-BANK_VERSION = "1.6.0"
+BANK_VERSION = "1.7.0"
 ROTATION = {"no_repeat_kit_posts": 14, "no_font_in_last_posts": 3, "max_family_in_7_days": 3, "no_background_in_last_posts": 3,
             "never_calm_in_a_row": 2, "never_loud_in_a_row": 3}
 SAFE_KITS = {"instagram": ["C07", "C01", "B02"], "linkedin": ["L01"]}
@@ -55,7 +56,11 @@ def fingerprint(kit, bank, esha) -> str:
 def latest_review():
     rdir = os.path.join(ROOT, "reviews")
     # dated review rounds only (2026-12-10_r7.json); verdicts_generated.json is merged into them by qa/review.py
-    files = sorted(f for f in os.listdir(rdir) if f.endswith(".json") and f[:4].isdigit())
+    # sort by date, then by round number as a number (r10 comes after r9, not before r2)
+    def order(f):
+        m = re.match(r"(\d{4}-\d{2}-\d{2})_r(\d+)\.json$", f)
+        return (m.group(1), int(m.group(2))) if m else (f[:10], 0)
+    files = sorted((f for f in os.listdir(rdir) if f.endswith(".json") and f[:4].isdigit()), key=order)
     if not files:
         return None, {}
     return files[-1], json.load(open(os.path.join(rdir, files[-1])))

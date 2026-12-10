@@ -1,0 +1,43 @@
+{
+ "id": "H118",
+ "name": "hero support, navy grunge, Big Shoulders Display, dark mint",
+ "family": "H",
+ "energy": "loud",
+ "platform": "instagram",
+ "layout": "hero_support",
+ "background": "navy_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "bigshoulders",
+  "support": "inter"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": [
+   4,
+   22
+  ],
+  "author": false,
+  "emphasis": "phrase_or_support",
+  "support_required": true
+ }
+}

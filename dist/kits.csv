@@ -9,6 +9,11 @@ B07,"Plaster label, heavy",instagram,D,loud,dark,modern_label,plaster_dark,dark,
 B08,Cream keyword on a bar,instagram,D,loud,light,keyword_spotlight,paper_cream,light,oswald,,bar,universal,2,10,,no,word,11|23|37,9,6.01,previews/B08.jpg
 B09,"Navy stack, bar",instagram,B,loud,dark,stack_caps,navy_grunge,dark,bebas,,bar,universal,1,8,,yes,phrase,11|23|37,12,5.13,previews/B09.jpg
 B10,"Ember orb, Bricolage label",instagram,B,loud,dark,modern_label,orb_ember_dark,dark,bricolage,,colour,universal,3,10,,no,phrase,11|23|37,9,7.29,previews/B10.jpg
+B100,"stack caps, charcoal paper, Anton, dark mint",instagram,B,loud,dark,stack_caps,charcoal_paper,dark_mint,anton,,colour,universal,1,8,,yes,phrase,11|23|37,12,9.44,previews/B100.jpg
+B101,"stack caps, orb ember dark, Oswald, dark mint",instagram,B,loud,dark,stack_caps,orb_ember_dark,dark_mint,oswald,,bar,universal,1,8,,yes,phrase,11|23|37,12,10.41,previews/B101.jpg
+B102,"stack caps, ink scratch, Antonio, dark mint",instagram,B,loud,dark,stack_caps,ink_scratch,dark_mint,antonio,,colour,universal,2,8,,no,phrase,11|23|37,11,10.46,previews/B102.jpg
+B104,"stack caps, ink scratch, Fjalla One, dark",instagram,B,loud,dark,stack_caps,ink_scratch,dark,fjalla,,colour,universal,2,8,,no,phrase,11|23|37,11,7.32,previews/B104.jpg
+B105,"modern label, grunge dark, Bricolage Grotesque, dark mint",instagram,B,loud,dark,modern_label,grunge_dark,dark_mint,bricolage,,colour,universal,3,10,,yes,phrase,11|23|37,9,9.2,previews/B105.jpg
 B11,"stack caps, charcoal paper, Fjalla One, dark sky",instagram,B,loud,dark,stack_caps,charcoal_paper,dark_sky,fjalla,,bar,universal,1,8,,yes,phrase,11|23|37,12,9.87,previews/B11.jpg
 B12,"stack caps, ink scratch, Barlow Condensed, dark gold",instagram,B,loud,dark,stack_caps,ink_scratch,dark_gold,barlowcond,,colour,universal,1,8,,yes,phrase,11|23|37,12,10.14,previews/B12.jpg
 B13,"stack caps, burgundy grunge, Montserrat, dark sky",instagram,B,loud,dark,stack_caps,burgundy_grunge,dark_sky,montserrat,,bar,universal,1,8,,yes,phrase,11|23|37,12,9.87,previews/B13.jpg
@@ -71,6 +76,20 @@ B79,"marker, ink scratch, Antonio, dark",instagram,B,loud,dark,marker,ink_scratc
 B80,"marker, slate plaster, Fjalla One, dark gold",instagram,B,loud,dark,marker,slate_plaster,dark_gold,fjalla,marker,script,universal,3,8,,no,suffix,11|23|37,8,7.14,previews/B80.jpg
 B81,"marker, ink scratch, Oswald, dark gold",instagram,B,loud,dark,marker,ink_scratch,dark_gold,oswald,marker,script,universal,3,8,,no,suffix,11|23|37,8,10.25,previews/B81.jpg
 B82,"marker, plaster dark, Bebas Neue, dark gold",instagram,B,loud,dark,marker,plaster_dark,dark_gold,bebas,marker,script,universal,3,8,,no,suffix,11|23|37,8,7.86,previews/B82.jpg
+B83,"stack caps, navy grunge, Antonio, dark gold",instagram,B,loud,dark,stack_caps,navy_grunge,dark_gold,antonio,,colour,universal,1,8,,yes,phrase,11|23|37,12,8.08,previews/B83.jpg
+B85,"stack caps, slate plaster, Antonio, dark mint",instagram,B,loud,dark,stack_caps,slate_plaster,dark_mint,antonio,,colour,universal,1,8,,yes,phrase,11|23|37,12,7.2,previews/B85.jpg
+B86,"stack caps, navy grunge, Anton, dark mint",instagram,B,loud,dark,stack_caps,navy_grunge,dark_mint,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,10.41,previews/B86.jpg
+B87,"stack caps, navy grunge, Antonio, dark sky",instagram,B,loud,dark,stack_caps,navy_grunge,dark_sky,antonio,,bar,universal,1,8,,yes,phrase,11|23|37,12,9.87,previews/B87.jpg
+B88,"stack caps, navy grunge, Oswald, dark",instagram,B,loud,dark,stack_caps,navy_grunge,dark,oswald,,colour,universal,1,8,,yes,phrase,11|23|37,12,5.75,previews/B88.jpg
+B89,"stack caps, grunge dark, Antonio, dark gold",instagram,B,loud,dark,stack_caps,grunge_dark,dark_gold,antonio,,colour,universal,2,8,,no,phrase,11|23|37,11,9.13,previews/B89.jpg
+B90,"stack caps, slate plaster, Anton, dark gold",instagram,B,loud,dark,stack_caps,slate_plaster,dark_gold,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,10.15,previews/B90.jpg
+B91,"stack caps, navy grunge, Anton, dark sky",instagram,B,loud,dark,stack_caps,navy_grunge,dark_sky,anton,,colour,universal,1,8,,yes,phrase,11|23|37,12,7.61,previews/B91.jpg
+B93,"marker, navy grunge, Anton, dark gold",instagram,B,loud,dark,marker,navy_grunge,dark_gold,anton,marker,script,universal,3,8,,no,suffix,11|23|37,8,8.1,previews/B93.jpg
+B95,"stack caps, orb blue dark, Antonio, dark gold",instagram,B,loud,dark,stack_caps,orb_blue_dark,dark_gold,antonio,,bar,universal,1,8,,yes,phrase,11|23|37,12,11.13,previews/B95.jpg
+B96,"stack caps, orb ember dark, Bebas Neue, dark mint",instagram,B,loud,dark,stack_caps,orb_ember_dark,dark_mint,bebas,,colour,universal,1,8,,yes,phrase,11|23|37,12,10.35,previews/B96.jpg
+B97,"stack caps, orb blue dark, Fjalla One, dark gold",instagram,B,loud,dark,stack_caps,orb_blue_dark,dark_gold,fjalla,,colour,universal,1,8,,yes,phrase,11|23|37,12,9.48,previews/B97.jpg
+B98,"stack caps, charcoal paper, Bebas Neue, dark mint",instagram,B,loud,dark,stack_caps,charcoal_paper,dark_mint,bebas,,bar,universal,1,8,,yes,phrase,11|23|37,12,10.41,previews/B98.jpg
+B99,"marker, navy grunge, Antonio, dark sky",instagram,B,loud,dark,marker,navy_grunge,dark_sky,antonio,marker,script,universal,3,8,,no,suffix,11|23|37,8,7.64,previews/B99.jpg
 C01,"Window light, italic",instagram,C,calm,light,editorial_left,window_light,light,instrument,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,4.74,previews/C01.jpg
 C02,"Cream serif, quote mark",instagram,C,calm,light,editorial_left,paper_cream,light,dmserif,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.3,previews/C02.jpg
 C03,"Cream classic, centred",instagram,C,calm,light,editorial_center,paper_cream,light,playfair,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.83,previews/C03.jpg
@@ -162,11 +181,70 @@ C171,"editorial left, navy grunge, Playfair Display, dark mint",instagram,C,calm
 C172,"editorial left, slate plaster, Lora, dark sky",instagram,C,calm,dark,editorial_left,slate_plaster,dark_sky,lora,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,6.62,previews/C172.jpg
 C173,"editorial center, plaster dark, DM Serif Display, dark sky",instagram,C,calm,dark,editorial_center,plaster_dark,dark_sky,dmserif,,italic,universal,4,16,,yes,phrase,11|23|37,12,7.47,previews/C173.jpg
 C174,"editorial center, concrete light, Abril Fatface, light",instagram,C,calm,light,editorial_center,concrete_light,light,abril,,colour,universal,4,16,,yes,phrase,11|23|37,12,5.73,previews/C174.jpg
+C175,"editorial left, concrete light, Playfair Display, light ink",instagram,C,calm,light,editorial_left,concrete_light,light_ink,playfair,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,5.35,previews/C175.jpg
+C176,"editorial left, window dusk, Playfair Display, dark",instagram,C,calm,dark,editorial_left,window_dusk,dark,playfair,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,5.23,previews/C176.jpg
+C177,"editorial left, navy grunge, Libre Baskerville, dark gold",instagram,C,calm,dark,editorial_left,navy_grunge,dark_gold,baskerville,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,7.28,previews/C177.jpg
+C178,"editorial left, charcoal paper, Playfair Display, dark gold",instagram,C,calm,dark,editorial_left,charcoal_paper,dark_gold,playfair,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,7.83,previews/C178.jpg
+C179,"editorial left, window mist, Libre Baskerville, light ink",instagram,C,calm,light,editorial_left,window_mist,light_ink,baskerville,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,4.7,previews/C179.jpg
 C18,"editorial left, orb ember top, Libre Baskerville, dark sky",instagram,C,calm,dark,editorial_left,orb_ember_top,dark_sky,baskerville,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,8.43,previews/C18.jpg
+C180,"editorial left, orb sage top, Playfair Display, light plum",instagram,C,calm,light,editorial_left,orb_sage_top,light_plum,playfair,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,7.13,previews/C180.jpg
+C181,"editorial center, window ember, Bodoni Moda, dark gold",instagram,C,calm,dark,editorial_center,window_ember,dark_gold,bodoni,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.55,previews/C181.jpg
+C182,"editorial left, concrete light, Libre Baskerville, light forest",instagram,C,calm,light,editorial_left,concrete_light,light_forest,baskerville,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,5.33,previews/C182.jpg
+C183,"editorial left, window dusk, Libre Baskerville, dark",instagram,C,calm,dark,editorial_left,window_dusk,dark,baskerville,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,5.26,previews/C183.jpg
+C184,"editorial center, sand paper, Bodoni Moda, light plum",instagram,C,calm,light,editorial_center,sand_paper,light_plum,bodoni,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.38,previews/C184.jpg
+C185,"editorial left, window mist, Libre Baskerville, light",instagram,C,calm,light,editorial_left,window_mist,light,baskerville,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,4.74,previews/C185.jpg
+C186,"editorial center, navy grunge, Bodoni Moda, dark mint",instagram,C,calm,dark,editorial_center,navy_grunge,dark_mint,bodoni,,italic,universal,4,16,,yes,phrase,11|23|37,12,7.55,previews/C186.jpg
+C187,"editorial left, charcoal paper, Cormorant Garamond, dark sky",instagram,C,calm,dark,editorial_left,charcoal_paper,dark_sky,cormorant,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,7.83,previews/C187.jpg
+C188,"editorial center, window mist, Abril Fatface, light ink",instagram,C,calm,light,editorial_center,window_mist,light_ink,abril,,colour,universal,4,16,,yes,phrase,11|23|37,12,5.07,previews/C188.jpg
+C189,"editorial left, navy grunge, Lora, dark",instagram,C,calm,dark,editorial_left,navy_grunge,dark,lora,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,5.75,previews/C189.jpg
 C19,"editorial center, concrete light, Young Serif, light plum",instagram,C,calm,light,editorial_center,concrete_light,light_plum,youngserif,,colour,universal,4,16,,yes,phrase,11|23|37,12,5.81,previews/C19.jpg
+C190,"editorial center, sand paper, Bodoni Moda, light forest",instagram,C,calm,light,editorial_center,sand_paper,light_forest,bodoni,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.21,previews/C190.jpg
+C191,"editorial left, forest grunge, Playfair Display, dark sky",instagram,C,calm,dark,editorial_left,forest_grunge,dark_sky,playfair,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,6.92,previews/C191.jpg
+C192,"editorial center, paper cream, Bodoni Moda, light",instagram,C,calm,light,editorial_center,paper_cream,light,bodoni,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.78,previews/C192.jpg
+C193,"editorial center, window dusk, Abril Fatface, dark mint",instagram,C,calm,dark,editorial_center,window_dusk,dark_mint,abril,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.09,previews/C193.jpg
+C194,"editorial left, orb top, Libre Baskerville, light ink",instagram,C,calm,light,editorial_left,orb_top,light_ink,baskerville,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,7.54,previews/C194.jpg
+C195,"editorial center, paper cream, Playfair Display, light plum",instagram,C,calm,light,editorial_center,paper_cream,light_plum,playfair,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.83,previews/C195.jpg
+C196,"editorial left, window light, Lora, light ink",instagram,C,calm,light,editorial_left,window_light,light_ink,lora,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,4.57,previews/C196.jpg
+C197,"editorial center, window mist, Bodoni Moda, light forest",instagram,C,calm,light,editorial_center,window_mist,light_forest,bodoni,,italic,universal,4,16,,yes,phrase,11|23|37,12,4.86,previews/C197.jpg
+C198,"editorial left, window dusk, Lora, dark gold",instagram,C,calm,dark,editorial_left,window_dusk,dark_gold,lora,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,6.12,previews/C198.jpg
+C199,"editorial center, slate plaster, Bodoni Moda, dark",instagram,C,calm,dark,editorial_center,slate_plaster,dark,bodoni,,colour,universal,4,16,,yes,phrase,11|23|37,12,5.22,previews/C199.jpg
 C20,"editorial left, window night, Bodoni Moda, dark mint",instagram,C,calm,dark,editorial_left,window_night,dark_mint,bodoni,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,5.71,previews/C20.jpg
+C200,"editorial center, window ember, Playfair Display, dark sky",instagram,C,calm,dark,editorial_center,window_ember,dark_sky,playfair,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.46,previews/C200.jpg
+C201,"editorial center, sand paper, Instrument Serif, light forest",instagram,C,calm,light,editorial_center,sand_paper,light_forest,instrument,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.13,previews/C201.jpg
+C202,"editorial left, orb ember dark, Libre Baskerville, dark gold",instagram,C,calm,dark,editorial_left,orb_ember_dark,dark_gold,baskerville,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,8.02,previews/C202.jpg
+C203,"editorial left, orb top, Lora, light",instagram,C,calm,light,editorial_left,orb_top,light,lora,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,7.54,previews/C203.jpg
+C204,"editorial center, slate plaster, Instrument Serif, dark mint",instagram,C,calm,dark,editorial_center,slate_plaster,dark_mint,instrument,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.33,previews/C204.jpg
+C205,"editorial center, plaster dark, Bodoni Moda, dark",instagram,C,calm,dark,editorial_center,plaster_dark,dark,bodoni,,italic,universal,4,16,,yes,phrase,11|23|37,12,5.73,previews/C205.jpg
+C206,"editorial center, sand paper, Playfair Display, light",instagram,C,calm,light,editorial_center,sand_paper,light,playfair,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.33,previews/C206.jpg
+C207,"editorial left, window night, Libre Baskerville, dark",instagram,C,calm,dark,editorial_left,window_night,dark,baskerville,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,4.92,previews/C207.jpg
+C208,"editorial center, paper cream, Instrument Serif, light ink",instagram,C,calm,light,editorial_center,paper_cream,light_ink,instrument,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.5,previews/C208.jpg
+C209,"editorial center, window mist, Bodoni Moda, light",instagram,C,calm,light,editorial_center,window_mist,light,bodoni,,colour,universal,4,16,,yes,phrase,11|23|37,12,4.88,previews/C209.jpg
 C21,"editorial left, orb gold top, Cormorant Garamond, light ink",instagram,C,calm,light,editorial_left,orb_gold_top,light_ink,cormorant,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,7.54,previews/C21.jpg
+C210,"editorial center, sand paper, Cormorant Garamond, light plum",instagram,C,calm,light,editorial_center,sand_paper,light_plum,cormorant,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.33,previews/C210.jpg
+C211,"editorial center, navy grunge, Abril Fatface, dark gold",instagram,C,calm,dark,editorial_center,navy_grunge,dark_gold,abril,,colour,universal,4,16,,yes,phrase,11|23|37,12,7.55,previews/C211.jpg
+C212,"editorial left, orb sky bottom, Lora, light forest",instagram,C,calm,light,editorial_left,orb_sky_bottom,light_forest,lora,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,6.27,previews/C212.jpg
+C213,"editorial center, plaster dark, Playfair Display, dark mint",instagram,C,calm,dark,editorial_center,plaster_dark,dark_mint,playfair,,italic,universal,4,16,,yes,phrase,11|23|37,12,7.56,previews/C213.jpg
+C214,"editorial center, slate plaster, Bodoni Moda, dark sky",instagram,C,calm,dark,editorial_center,slate_plaster,dark_sky,bodoni,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.85,previews/C214.jpg
+C215,"editorial center, navy grunge, Instrument Serif, dark mint",instagram,C,calm,dark,editorial_center,navy_grunge,dark_mint,instrument,,colour,universal,4,16,,yes,phrase,11|23|37,12,7.03,previews/C215.jpg
+C216,"editorial left, window mist, Young Serif, light plum",instagram,C,calm,light,editorial_left,window_mist,light_plum,youngserif,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,4.71,previews/C216.jpg
+C217,"editorial center, window dusk, Bodoni Moda, dark sky",instagram,C,calm,dark,editorial_center,window_dusk,dark_sky,bodoni,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.1,previews/C217.jpg
+C218,"editorial left, orb bottom, Lora, light plum",instagram,C,calm,light,editorial_left,orb_bottom,light_plum,lora,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,5.89,previews/C218.jpg
+C219,"editorial center, window light, Playfair Display, light forest",instagram,C,calm,light,editorial_center,window_light,light_forest,playfair,,italic,universal,4,16,,yes,phrase,11|23|37,12,4.67,previews/C219.jpg
 C22,"editorial center, orb sage top, Abril Fatface, light plum",instagram,C,calm,light,editorial_center,orb_sage_top,light_plum,abril,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.74,previews/C22.jpg
+C220,"editorial center, plaster dark, Bodoni Moda, dark gold",instagram,C,calm,dark,editorial_center,plaster_dark,dark_gold,bodoni,,colour,universal,4,16,,yes,phrase,11|23|37,12,7.56,previews/C220.jpg
+C221,"editorial center, window dusk, Instrument Serif, dark",instagram,C,calm,dark,editorial_center,window_dusk,dark,instrument,,colour,universal,4,16,,yes,phrase,11|23|37,12,5.36,previews/C221.jpg
+C222,"editorial center, paper cream, Cormorant Garamond, light ink",instagram,C,calm,light,editorial_center,paper_cream,light_ink,cormorant,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.87,previews/C222.jpg
+C223,"editorial left, orb bottom, Lora, light forest",instagram,C,calm,light,editorial_left,orb_bottom,light_forest,lora,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,5.89,previews/C223.jpg
+C224,"editorial center, sand paper, Cormorant Garamond, light ink",instagram,C,calm,light,editorial_center,sand_paper,light_ink,cormorant,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.33,previews/C224.jpg
+C225,"editorial left, forest grunge, Lora, dark",instagram,C,calm,dark,editorial_left,forest_grunge,dark,lora,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,5.37,previews/C225.jpg
+C226,"editorial center, slate plaster, Playfair Display, dark gold",instagram,C,calm,dark,editorial_center,slate_plaster,dark_gold,playfair,,italic,universal,4,16,,yes,phrase,11|23|37,12,7.04,previews/C226.jpg
+C227,"editorial left, tally navy, Libre Baskerville, dark sky",instagram,C,calm,dark,editorial_left,tally_navy,dark_sky,baskerville,,colour,repetition|habit|consistency|progress|patience|discipline,4,16,0-8,yes,phrase,11|23|37,7,6.48,previews/C227.jpg
+C228,"editorial center, sage paper, Instrument Serif, light plum",instagram,C,calm,light,editorial_center,sage_paper,light_plum,instrument,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.18,previews/C228.jpg
+C229,"editorial left, orb sage top, Lora, light",instagram,C,calm,light,editorial_left,orb_sage_top,light,lora,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,6.77,previews/C229.jpg
+C230,"editorial center, slate plaster, Playfair Display, dark sky",instagram,C,calm,dark,editorial_center,slate_plaster,dark_sky,playfair,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.82,previews/C230.jpg
+C231,"editorial left, burgundy grunge, Lora, dark mint",instagram,C,calm,dark,editorial_left,burgundy_grunge,dark_mint,lora,,colour,universal,4,16,0-8,yes,phrase,11|23|37,13,7.7,previews/C231.jpg
+C232,"editorial center, window dusk, Instrument Serif, dark gold",instagram,C,calm,dark,editorial_center,window_dusk,dark_gold,instrument,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.21,previews/C232.jpg
+C233,"editorial center, charcoal paper, Abril Fatface, dark",instagram,C,calm,dark,editorial_center,charcoal_paper,dark,abril,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.73,previews/C233.jpg
 C24,"editorial left, forest grunge, Lora, dark mint",instagram,C,calm,dark,editorial_left,forest_grunge,dark_mint,lora,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,7.01,previews/C24.jpg
 C25,"editorial center, mist paper, Bodoni Moda, light ink",instagram,C,calm,light,editorial_center,mist_paper,light_ink,bodoni,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.87,previews/C25.jpg
 C26,"editorial left, orb sky bottom, Libre Baskerville, light plum",instagram,C,calm,light,editorial_left,orb_sky_bottom,light_plum,baskerville,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,6.27,previews/C26.jpg
@@ -298,6 +376,20 @@ D65,"stack caps, sand paper, Antonio, light ink",instagram,D,loud,light,stack_ca
 D66,"stack caps, concrete light, Fjalla One, light plum",instagram,D,loud,light,stack_caps,concrete_light,light_plum,fjalla,,bar,universal,1,8,,yes,phrase,11|23|37,12,10.56,previews/D66.jpg
 D67,"stack caps, sage paper, Bebas Neue, light ink",instagram,D,loud,light,stack_caps,sage_paper,light_ink,bebas,,colour,universal,1,8,,yes,phrase,11|23|37,12,6.65,previews/D67.jpg
 D69,"marker, sand paper, Anton, light ink",instagram,D,loud,light,marker,sand_paper,light_ink,anton,marker,script,universal,3,8,,no,suffix,11|23|37,8,6.85,previews/D69.jpg
+D72,"stack caps, orb top, Antonio, light plum",instagram,D,loud,light,stack_caps,orb_top,light_plum,antonio,,colour,universal,1,8,,yes,phrase,11|23|37,12,6.69,previews/D72.jpg
+D76,"stack caps, concrete light, Bebas Neue, light ink",instagram,D,loud,light,stack_caps,concrete_light,light_ink,bebas,,bar,universal,1,8,,yes,phrase,11|23|37,12,9.2,previews/D76.jpg
+D78,"stack caps, orb top, Bebas Neue, light forest",instagram,D,loud,light,stack_caps,orb_top,light_forest,bebas,,bar,universal,1,8,,yes,phrase,11|23|37,12,8.59,previews/D78.jpg
+D79,"stack caps, concrete light, Anton, light ink",instagram,D,loud,light,stack_caps,concrete_light,light_ink,anton,,colour,universal,1,8,,yes,phrase,11|23|37,12,6.04,previews/D79.jpg
+D80,"stack caps, sage paper, Anton, light forest",instagram,D,loud,light,stack_caps,sage_paper,light_forest,anton,,colour,universal,1,8,,yes,phrase,11|23|37,12,6.21,previews/D80.jpg
+D81,"stack caps, orb gold top, Bebas Neue, light plum",instagram,D,loud,light,stack_caps,orb_gold_top,light_plum,bebas,,colour,universal,1,8,,yes,phrase,11|23|37,12,7.72,previews/D81.jpg
+D82,"stack caps, orb gold top, Antonio, light",instagram,D,loud,light,stack_caps,orb_gold_top,light,antonio,,bar,universal,1,8,,yes,phrase,11|23|37,12,6.01,previews/D82.jpg
+D83,"stack caps, orb gold top, Anton, light plum",instagram,D,loud,light,stack_caps,orb_gold_top,light_plum,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,10.59,previews/D83.jpg
+D84,"stack caps, orb top, Oswald, light ink",instagram,D,loud,light,stack_caps,orb_top,light_ink,oswald,,colour,universal,1,8,,yes,phrase,11|23|37,12,5.64,previews/D84.jpg
+D85,"marker, orb sky bottom, Bebas Neue, light ink",instagram,D,loud,light,marker,orb_sky_bottom,light_ink,bebas,marker,script,universal,3,8,,no,suffix,11|23|37,8,7.6,previews/D85.jpg
+D86,"stack caps, paper cream, Antonio, light plum",instagram,D,loud,light,stack_caps,paper_cream,light_plum,antonio,,colour,universal,2,8,,no,phrase,11|23|37,11,7.95,previews/D86.jpg
+D87,"marker, orb top, Big Shoulders Display, light ink",instagram,D,loud,light,marker,orb_top,light_ink,bigshoulders,marker,script,universal,3,8,,no,suffix,11|23|37,8,8.06,previews/D87.jpg
+D88,"stack caps, paper cream, Fjalla One, light",instagram,D,loud,light,stack_caps,paper_cream,light,fjalla,,colour,universal,2,8,,no,phrase,11|23|37,11,6.7,previews/D88.jpg
+D89,"marker, orb sage top, Antonio, light plum",instagram,D,loud,light,marker,orb_sage_top,light_plum,antonio,marker,script,universal,3,8,,no,suffix,11|23|37,8,8.75,previews/D89.jpg
 E01,Orb low long quote,instagram,C,calm,light,editorial_left,orb_top,light,fraunces,,colour,universal,11,22,,no,phrase,11|23|37,4,7.24,previews/E01.jpg
 E02,"Orb high long quote, centred",instagram,C,calm,light,editorial_center,orb_bottom,light,fraunces,,colour,universal,11,22,,no,phrase,11|23|37,4,6.62,previews/E02.jpg
 E03,Plaster long quote,instagram,C,calm,dark,editorial_left,plaster_dark,dark,playfair,,italic,universal,11,22,,no,phrase,11|23|37,4,5.33,previews/E03.jpg
@@ -311,7 +403,36 @@ H07,Stone serif hero and support,instagram,H,calm,light,hero_support,stone_paper
 H08,"hero support, tally navy, Antonio, dark mint",instagram,H,calm,dark,hero_support,tally_navy,dark_mint,antonio,dmsans,colour,repetition|habit|consistency|progress|patience|discipline,3,10,4-22,no,phrase_or_support,11|23|37,5,8.37,previews/H08.jpg
 H09,"hero support, orb blue dark, Rubik, dark sky",instagram,H,calm,dark,hero_support,orb_blue_dark,dark_sky,rubik,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,9.11,previews/H09.jpg
 H10,"hero support, window ember, Montserrat, dark gold",instagram,H,calm,dark,hero_support,window_ember,dark_gold,montserrat,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.87,previews/H10.jpg
+H100,"hero support, ink scratch, Fjalla One, dark gold",instagram,H,calm,dark,hero_support,ink_scratch,dark_gold,fjalla,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,10.14,previews/H100.jpg
+H101,"hero support, ink scratch, Oswald, dark",instagram,H,loud,dark,hero_support,ink_scratch,dark,oswald,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.29,previews/H101.jpg
+H102,"hero support, window light, Bricolage Grotesque, light plum",instagram,H,calm,light,hero_support,window_light,light_plum,bricolage,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.09,previews/H102.jpg
+H103,"hero support, ink scratch, Antonio, dark sky",instagram,H,calm,dark,hero_support,ink_scratch,dark_sky,antonio,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,9.55,previews/H103.jpg
+H104,"hero support, navy grunge, Antonio, dark",instagram,H,loud,dark,hero_support,navy_grunge,dark,antonio,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.76,previews/H104.jpg
+H105,"hero support, sand paper, Fjalla One, light ink",instagram,H,calm,light,hero_support,sand_paper,light_ink,fjalla,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.78,previews/H105.jpg
+H106,"hero support, concrete light, Antonio, light plum",instagram,H,calm,light,hero_support,concrete_light,light_plum,antonio,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.17,previews/H106.jpg
+H107,"hero support, navy grunge, Bricolage Grotesque, dark",instagram,H,calm,dark,hero_support,navy_grunge,dark,bricolage,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.76,previews/H107.jpg
+H108,"hero support, window mist, Bricolage Grotesque, light plum",instagram,H,loud,light,hero_support,window_mist,light_plum,bricolage,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.14,previews/H108.jpg
+H109,"hero support, concrete light, Fjalla One, light plum",instagram,H,loud,light,hero_support,concrete_light,light_plum,fjalla,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.18,previews/H109.jpg
 H11,"hero support, orb ember dark, Rubik, dark sky",instagram,H,loud,dark,hero_support,orb_ember_dark,dark_sky,rubik,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,9.65,previews/H11.jpg
+H110,"hero support, window light, Bricolage Grotesque, light forest",instagram,H,loud,light,hero_support,window_light,light_forest,bricolage,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,4.96,previews/H110.jpg
+H111,"hero support, window light, Antonio, light forest",instagram,H,calm,light,hero_support,window_light,light_forest,antonio,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.05,previews/H111.jpg
+H112,"hero support, slate plaster, Anton, dark gold",instagram,H,calm,dark,hero_support,slate_plaster,dark_gold,anton,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.96,previews/H112.jpg
+H113,"hero support, window dusk, Oswald, dark",instagram,H,calm,dark,hero_support,window_dusk,dark,oswald,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.51,previews/H113.jpg
+H114,"hero support, window light, Fjalla One, light",instagram,H,calm,light,hero_support,window_light,light,fjalla,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.29,previews/H114.jpg
+H115,"hero support, concrete light, Fjalla One, light forest",instagram,H,calm,light,hero_support,concrete_light,light_forest,fjalla,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.83,previews/H115.jpg
+H116,"hero support, window mist, Bebas Neue, light plum",instagram,H,calm,light,hero_support,window_mist,light_plum,bebas,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.06,previews/H116.jpg
+H117,"hero support, plaster dark, Bebas Neue, dark gold",instagram,H,calm,dark,hero_support,plaster_dark,dark_gold,bebas,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.98,previews/H117.jpg
+H118,"hero support, navy grunge, Big Shoulders Display, dark mint",instagram,H,loud,dark,hero_support,navy_grunge,dark_mint,bigshoulders,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,8.26,previews/H118.jpg
+H119,"hero support, concrete light, Antonio, light",instagram,H,loud,light,hero_support,concrete_light,light,antonio,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.03,previews/H119.jpg
+H120,"hero support, ink scratch, Fraunces, dark sky",instagram,H,loud,dark,hero_support,ink_scratch,dark_sky,fraunces,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,9.55,previews/H120.jpg
+H121,"hero support, concrete light, Bricolage Grotesque, light",instagram,H,calm,light,hero_support,concrete_light,light,bricolage,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.18,previews/H121.jpg
+H122,"hero support, plaster dark, Anton, dark gold",instagram,H,loud,dark,hero_support,plaster_dark,dark_gold,anton,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.75,previews/H122.jpg
+H123,"hero support, window light, Oswald, light",instagram,H,loud,light,hero_support,window_light,light,oswald,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.29,previews/H123.jpg
+H124,"hero support, window mist, Antonio, light forest",instagram,H,loud,light,hero_support,window_mist,light_forest,antonio,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,4.97,previews/H124.jpg
+H125,"hero support, concrete light, Bebas Neue, light forest",instagram,H,loud,light,hero_support,concrete_light,light_forest,bebas,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.93,previews/H125.jpg
+H126,"hero support, orb top, Anton, light plum",instagram,H,loud,light,hero_support,orb_top,light_plum,anton,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,9.19,previews/H126.jpg
+H127,"hero support, plaster dark, Oswald, dark sky",instagram,H,loud,dark,hero_support,plaster_dark,dark_sky,oswald,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.3,previews/H127.jpg
+H128,"hero support, window mist, Antonio, light",instagram,H,calm,light,hero_support,window_mist,light,antonio,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.16,previews/H128.jpg
 H13,"hero support, sage paper, Outfit, light forest",instagram,H,calm,light,hero_support,sage_paper,light_forest,outfit,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.46,previews/H13.jpg
 H15,"hero support, sun grunge, Unbounded, hot navy",instagram,H,calm,hot,hero_support,sun_grunge,hot_navy,unbounded,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,9.52,previews/H15.jpg
 H16,"hero support, tally wall, Oswald, dark sky",instagram,H,calm,dark,hero_support,tally_wall,dark_sky,oswald,dmsans,colour,repetition|habit|consistency|progress|patience|discipline,3,10,4-22,no,phrase_or_support,11|23|37,5,9.15,previews/H16.jpg
@@ -392,6 +513,11 @@ H91,"hero support, sand paper, Fjalla One, light forest",instagram,H,loud,light,
 H92,"hero support, ink scratch, Big Shoulders Display, dark",instagram,H,calm,dark,hero_support,ink_scratch,dark,bigshoulders,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.35,previews/H92.jpg
 H93,"hero support, sage paper, Big Shoulders Display, light forest",instagram,H,loud,light,hero_support,sage_paper,light_forest,bigshoulders,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.35,previews/H93.jpg
 H94,"hero support, paper cream, Fjalla One, light ink",instagram,H,loud,light,hero_support,paper_cream,light_ink,fjalla,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.12,previews/H94.jpg
+H95,"hero support, ink scratch, Antonio, dark gold",instagram,H,loud,dark,hero_support,ink_scratch,dark_gold,antonio,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,10.15,previews/H95.jpg
+H96,"hero support, ink scratch, Oswald, dark mint",instagram,H,calm,dark,hero_support,ink_scratch,dark_mint,oswald,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,10.35,previews/H96.jpg
+H97,"hero support, paper cream, Antonio, light ink",instagram,H,calm,light,hero_support,paper_cream,light_ink,antonio,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.07,previews/H97.jpg
+H98,"hero support, sand paper, Antonio, light ink",instagram,H,loud,light,hero_support,sand_paper,light_ink,antonio,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.72,previews/H98.jpg
+H99,"hero support, window light, Antonio, light plum",instagram,H,loud,light,hero_support,window_light,light_plum,antonio,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.22,previews/H99.jpg
 L01,"LinkedIn cover, plaster serif",linkedin,L,both,dark,li_cover,plaster_dark,dark,dmserif,,italic,universal,4,12,,no,phrase,11|23|37,3,5.41,previews/L01.jpg
 L02,"LinkedIn cover, cream heavy",linkedin,L,both,light,li_cover,paper_cream,light,archivoblack,,colour,universal,4,12,,no,phrase,11|23|37,3,6.96,previews/L02.jpg
 M01,"Hot stack, black bar",instagram,M,loud,hot,stack_caps,hot_paper,hot,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,4.69,previews/M01.jpg
@@ -449,3 +575,15 @@ M66,"modern label, hot grunge, Outfit, hot navy",instagram,M,loud,hot,modern_lab
 M67,"editorial center, sun paper, Instrument Serif, hot navy",instagram,M,calm,hot,editorial_center,sun_paper,hot_navy,instrument,,italic,universal,4,16,,yes,phrase,11|23|37,12,10.07,previews/M67.jpg
 M68,"editorial center, coral paper, Cormorant Garamond, hot navy",instagram,M,calm,hot,editorial_center,coral_paper,hot_navy,cormorant,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.32,previews/M68.jpg
 M69,"modern label, hot grunge, Montserrat, hot",instagram,M,loud,hot,modern_label,hot_grunge,hot,montserrat,,colour,universal,3,10,,yes,phrase,11|23|37,9,4.72,previews/M69.jpg
+M70,"stack caps, coral paper, Antonio, hot navy",instagram,M,loud,hot,stack_caps,coral_paper,hot_navy,antonio,,bar,universal,1,8,,yes,phrase,11|23|37,12,6.32,previews/M70.jpg
+M71,"stack caps, coral paper, Antonio, hot",instagram,M,loud,hot,stack_caps,coral_paper,hot,antonio,,colour,universal,1,8,,yes,phrase,11|23|37,12,6.35,previews/M71.jpg
+M72,"stack caps, sun paper, Antonio, hot navy",instagram,M,loud,hot,stack_caps,sun_paper,hot_navy,antonio,,colour,universal,2,8,,no,phrase,11|23|37,11,10.17,previews/M72.jpg
+M74,"modern label, sun paper, Montserrat, hot navy",instagram,M,loud,hot,modern_label,sun_paper,hot_navy,montserrat,,colour,universal,3,10,,yes,phrase,11|23|37,9,10.42,previews/M74.jpg
+M75,"modern label, sun paper, Outfit, hot",instagram,M,loud,hot,modern_label,sun_paper,hot,outfit,,colour,universal,3,10,,yes,phrase,11|23|37,9,10.21,previews/M75.jpg
+M76,"stack caps, hot paper, Fjalla One, hot navy",instagram,M,loud,hot,stack_caps,hot_paper,hot_navy,fjalla,,colour,universal,2,8,,no,phrase,11|23|37,11,4.69,previews/M76.jpg
+M77,"stack caps, hot paper, Antonio, hot",instagram,M,loud,hot,stack_caps,hot_paper,hot,antonio,,colour,universal,2,8,,no,phrase,11|23|37,11,4.69,previews/M77.jpg
+M78,"marker, sun grunge, Anton, hot navy",instagram,M,loud,hot,marker,sun_grunge,hot_navy,anton,marker,script,universal,3,8,,no,suffix,11|23|37,8,9.6,previews/M78.jpg
+M79,"stack caps, hot grunge, Oswald, hot navy",instagram,M,loud,hot,stack_caps,hot_grunge,hot_navy,oswald,,colour,universal,2,8,,no,phrase,11|23|37,11,4.67,previews/M79.jpg
+M81,"marker, sun grunge, Bebas Neue, hot",instagram,M,loud,hot,marker,sun_grunge,hot,bebas,marker,script,universal,3,8,,no,suffix,11|23|37,8,9.52,previews/M81.jpg
+M82,"modern label, hot paper, Bricolage Grotesque, hot navy",instagram,M,loud,hot,modern_label,hot_paper,hot_navy,bricolage,,colour,universal,3,10,,yes,phrase,11|23|37,9,4.78,previews/M82.jpg
+M83,"modern label, coral paper, Rubik, hot navy",instagram,M,loud,hot,modern_label,coral_paper,hot_navy,rubik,,colour,universal,3,10,,yes,phrase,11|23|37,9,6.46,previews/M83.jpg

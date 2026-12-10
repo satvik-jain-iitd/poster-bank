@@ -1,0 +1,40 @@
+{
+ "id": "C179",
+ "name": "editorial left, window mist, Libre Baskerville, light ink",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "window_mist",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "baskerville"
+ },
+ "emphasis": "italic",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

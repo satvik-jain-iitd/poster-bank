@@ -1,0 +1,40 @@
+{
+ "id": "M76",
+ "name": "stack caps, hot paper, Fjalla One, hot navy",
+ "family": "M",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "hot_paper",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "hot_navy",
+ "fonts": {
+  "hero": "fjalla"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "paint_line"
+ ],
+ "label": true,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   2,
+   8
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "phrase"
+ }
+}
