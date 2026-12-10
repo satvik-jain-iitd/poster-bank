@@ -44,4 +44,17 @@ const outside = checkCopy('Small steps every day.', '', { hero: 'Small steps eve
 assert.deepStrictEqual(outside.emphasis_candidates, ['day.', 'every day.'], 'invented emphasis replaced by the last words');
 assert.strictEqual(outside.mood, 'reflective');
 assert.deepStrictEqual(good.themes, ['repetition'], 'themes outside the vocabulary are dropped'); n += 2;
+// 6 when only calm kits fit, the weak energy rule gives way first: the background of the last posts is still
+//    never repeated (INSTA-3 dry run 1054599: C11 on tally_wall, then C08 on tally_wall again)
+const memo = (k) => ({ kit_id: k.id, background: k.background, family: k.family,
+  fonts: Object.values(k.fonts).filter((f) => f !== 'inter'), energy: k.energy, tone: k.tone, days_ago: 0 });
+const calmOnly = { hero: 'Discipline is a form of self-respect.', support: "Stay focused. Even when it's hard.", author: '',
+  emphasis_candidates: ['Discipline', 'self-respect', 'Stay focused'], themes: ['discipline', 'focus'], mood: 'calm' };
+for (const day of ['2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13']) {
+  const pick = selectKits(bank, calmOnly, [memo(bank.kits.C11)], 'instagram', day);
+  for (const c of pick.candidates.filter((c) => c.why[0] !== 'safe kit')) {
+    assert.notStrictEqual(bank.kits[c.kit_id].background, bank.kits.C11.background, `${day}: ${c.kit_id} repeats the last background`);
+  }
+  assert.ok(pick.rotation_level < 4, `${day}: background rule must hold while other kits fit`); n++;
+}
 console.log(`selector tests: ${n} checks passed (${fixture.length} eligibility pairs compared with Python)`);

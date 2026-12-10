@@ -68,27 +68,32 @@ const MOOD_ENERGY = { defiant: 'loud', urgent: 'loud', proud: 'loud', playful: '
 
 function kitFonts(kit) { return Object.values(kit.fonts).filter(f => f !== 'inter'); }
 
+// Rotation rules, weakest first. Level n switches off the first n rules, so the rule a viewer notices most
+// (the same background twice in a row) is the last to go. Level 4 also halves the kit window.
+// (10 Dec 2026: before, level 2 dropped the background rule while the weaker energy rule stayed on, so a quote
+// that only calm kits fit repeated the last post's background. Found in INSTA-3 dry run 1054599.)
+const MAX_LEVEL = 4;
+
 function rotationOk(kit, recent, rot, level) {
-  // level 0 = every rule; each higher level drops the weakest rule first
   const last = recent[0];
-  const window = recent.slice(0, level >= 3 ? Math.ceil(rot.no_repeat_kit_posts / 2) : rot.no_repeat_kit_posts);
+  const window = recent.slice(0, level >= 4 ? Math.ceil(rot.no_repeat_kit_posts / 2) : rot.no_repeat_kit_posts);
   if (window.some(r => r.kit_id === kit.id)) return 'kit used recently';
-  if (level < 3) {
+  if (level < 1) {
     const energies = recent.slice(0, 2).map(r => r.energy);
     if (kit.energy === 'calm' && energies[0] === 'calm') return 'two calm in a row';
     if (kit.energy === 'loud' && energies.length === 2 && energies.every(e => e === 'loud')) return 'three loud in a row';
   }
-  if (level < 2 && last && last.family === kit.family) return 'same family as the last post';
-  if (level < 2 && recent.slice(0, rot.no_background_in_last_posts || 0).some(r => r.background === kit.background))
-    return 'background used in the last posts';
   if (level < 2) {
-    const week = recent.filter(r => r.days_ago === undefined || r.days_ago < 7);
-    if (week.filter(r => r.family === kit.family).length >= rot.max_family_in_7_days) return 'family used 3 times this week';
-  }
-  if (level < 1) {
     const used = new Set(recent.slice(0, rot.no_font_in_last_posts).flatMap(r => r.fonts || []));
     if (kitFonts(kit).some(f => used.has(f))) return 'font used in the last 3 posts';
   }
+  if (level < 3) {
+    if (last && last.family === kit.family) return 'same family as the last post';
+    const week = recent.filter(r => r.days_ago === undefined || r.days_ago < 7);
+    if (week.filter(r => r.family === kit.family).length >= rot.max_family_in_7_days) return 'family used 3 times this week';
+  }
+  if (level < 4 && recent.slice(0, rot.no_background_in_last_posts || 0).some(r => r.background === kit.background))
+    return 'background used in the last posts';
   return '';
 }
 
@@ -103,7 +108,7 @@ function selectKits(bank, copy, recent, platform, today) {
     if (ok) fit.push(k); else rejected[k.id] = why;
   }
   let level = 0, pool = [];
-  for (; level <= 3; level++) {
+  for (; level <= MAX_LEVEL; level++) {
     pool = fit.filter(k => !rotationOk(k, recent, rot, level));
     if (pool.length) break;
   }
