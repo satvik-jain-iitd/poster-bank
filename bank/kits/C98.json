@@ -1,0 +1,40 @@
+{
+ "id": "C98",
+ "name": "editorial left, paper cream, DM Serif Display, light forest",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "paper_cream",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "dmserif"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "M33",
+ "name": "marker, hot grunge, Fjalla One, hot",
+ "family": "M",
+ "platform": "instagram",
+ "layout": "marker",
+ "background": "hot_grunge",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "hot",
+ "fonts": {
+  "hero": "fjalla",
+  "script": "marker"
+ },
+ "emphasis": "script",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   8
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "suffix"
+ }
+}

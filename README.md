@@ -4,8 +4,8 @@ Tested design kits for Instagram quote posters and LinkedIn carousel covers. Cla
 n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
 reach the feed.
 
-Version 1.4.0 (engine 1.1.0): 164 kits (162 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
-8 layouts; the last build checked 5181 renders. No kit is used twice for about 113 posts (worst 5% of
+Version 1.5.0 (engine 1.1.0): 311 kits (309 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
+8 layouts; the gate checked 9522 renders. No kit is used twice for about 212 posts (worst 5% of
 simulated runs); the target is 600.
 
 ## How it works
@@ -80,7 +80,18 @@ Instagram kits, added where the quote mix needs them (1 to 3 words at least 120 
    Pairings the gate, the review or the audit refused are rules in `bank/atoms/generator_rules.json`.
 2. `python3 -m qa.gate <new ids>`; delete the kits that fail.
 3. Look at every contact sheet; write verdicts to `reviews/verdicts_generated.json` (rejected ones are deleted).
-4. `python3 -m qa.review`, `python3 -m qa.build`, tests, commit, push.
+4. `AUDITOR_DIR=<local copy of INSTA-6> python3 -m qa.batch_report <n>`: yield, INSTA-6 audit of two renders per
+   kit, letter size, part reliability. A batch is good at yield 85%+, no picture fault, small-letter tips at most
+   60%. Turn every refusal into a rule in `generator_rules.json`; the generator also reads the reports and picks
+   fewer kits from parts that failed or gave small letters, and caps each layout at 30% of a batch.
+5. `python3 -m qa.review`, `python3 -m qa.build --reuse-gate` (reruns the gate only for kits whose fingerprint
+   changed), tests, commit, push.
+
+| Batch | Proposed | Gate pass | Approved | Yield | INSTA-6 picture faults | Small-letter tips | Median letter |
+|---|---|---|---|---|---|---|---|
+| 0 (hand-made) | 44 | 44 | 44 | - | 0 of 88 | 62.5% | 97.5 px |
+| 1 | 150 | 124 | 118 | 78.7% | 0 of 236 | 69.9% | 99.5 px |
+| 2 | 150 | 148 | 147 | 98.0% | 0 of 294 | 45.2% | 121 px |
 
 Parts on 10 Dec 2026: 38 backgrounds, 32 fonts, 10 palettes, 8 layouts. They allow about 1,600 kits under R13.
 

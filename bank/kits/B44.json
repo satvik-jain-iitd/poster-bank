@@ -1,0 +1,38 @@
+{
+ "id": "B44",
+ "name": "marker, plaster dark, Fjalla One, dark mint",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "marker",
+ "background": "plaster_dark",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "fjalla",
+  "script": "marker"
+ },
+ "emphasis": "script",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   8
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "suffix"
+ }
+}

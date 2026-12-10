@@ -46,11 +46,19 @@ def main(only=None):
     os.makedirs(os.path.join(OUT, "sheets"), exist_ok=True)
     bank = load_source_bank()
     quotes = json.load(open(os.path.join(ROOT, "qa", "stress_quotes.json")))
+    from qa.build import engine_sha, fingerprint   # here, not at the top: qa.build imports this module
+    esha = engine_sha()
     report, t0 = {"kits": {}, "built": time.strftime("%Y-%m-%d %H:%M")}, time.time()
+    old_path = os.path.join(OUT, "gate_report.json")
+    if only and os.path.exists(old_path):
+        # a partial run updates the last report; each entry carries the kit's fingerprint, so a stale one is visible
+        old = json.load(open(old_path))
+        report["kits"] = {k: v for k, v in old.get("kits", {}).items() if k in bank["kits"] and k not in only}
     for kid, kit in bank["kits"].items():
         if only and kid not in only:
             continue
-        r = {"rules": check_kit(kit, bank), "in_range": [], "failures": [], "renders": 0, "min_contrast": 99}
+        r = {"rules": check_kit(kit, bank), "in_range": [], "failures": [], "renders": 0, "min_contrast": 99,
+             "fingerprint": fingerprint(kit, bank, esha)}
         qs = quotes["linkedin" if kit.get("platform") == "linkedin" else "instagram"]
         sample = []
         if not r["rules"]:
@@ -87,7 +95,7 @@ def main(only=None):
     report["passed"] = sorted(k for k, v in report["kits"].items() if v["pass"])
     json.dump(report, open(os.path.join(OUT, "gate_report.json"), "w"), indent=1)
     # review pages: 5 kits per page
-    ids = [k for k in report["kits"] if os.path.exists(os.path.join(OUT, "sheets", f"{k}.jpg"))]
+    ids = [k for k in report["kits"] if (not only or k in only) and os.path.exists(os.path.join(OUT, "sheets", f"{k}.jpg"))]
     for p in range(0, len(ids), 5):
         imgs = [Image.open(os.path.join(OUT, "sheets", f"{k}.jpg")) for k in ids[p:p + 5]]
         page = Image.new("RGB", (imgs[0].width, sum(i.height for i in imgs)), (20, 20, 20))

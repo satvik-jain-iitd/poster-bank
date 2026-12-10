@@ -1,0 +1,38 @@
+{
+ "id": "D37",
+ "name": "stack caps, sand paper, Bebas Neue, light",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "sand_paper",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light",
+ "fonts": {
+  "hero": "bebas"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

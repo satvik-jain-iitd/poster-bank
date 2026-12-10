@@ -25,7 +25,7 @@ from qa.eligibility import eligible
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
-BANK_VERSION = "1.4.0"
+BANK_VERSION = "1.5.0"
 ROTATION = {"no_repeat_kit_posts": 14, "no_font_in_last_posts": 3, "max_family_in_7_days": 3, "no_background_in_last_posts": 3,
             "never_calm_in_a_row": 2, "never_loud_in_a_row": 3}
 SAFE_KITS = {"instagram": ["C07", "C01", "B02"], "linkedin": ["L01"]}
@@ -130,20 +130,21 @@ def stable(out):
     return {k: v for k, v in out.items()}
 
 
-def fresh_gate_report():
-    """the last gate report, if it is newer than every kit, atom, engine file and test quote (else None)."""
+def fresh_gate_report(bank):
+    """the last gate report, with the gate rerun only for kits whose fingerprint changed or that it does not hold.
+    The test quotes are not in the fingerprint: when qa/stress_quotes.json is newer than the report, rerun all."""
     path = os.path.join(ROOT, "qa", "out", "gate_report.json")
-    if not os.path.exists(path):
+    if not os.path.exists(path) or os.path.getmtime(os.path.join(ROOT, "qa", "stress_quotes.json")) > os.path.getmtime(path):
         return None
-    newest = max(os.path.getmtime(os.path.join(d, f)) for sub in ("bank", "engine")
-                 for d, _, fs in os.walk(os.path.join(ROOT, sub)) for f in fs if not f.endswith(".pyc"))
-    newest = max(newest, os.path.getmtime(os.path.join(ROOT, "qa", "stress_quotes.json")))
-    return json.load(open(path)) if os.path.getmtime(path) > newest else None
+    rep, esha = json.load(open(path)), engine_sha()
+    stale = [k for k, kit in bank["kits"].items()
+             if rep["kits"].get(k, {}).get("fingerprint") != fingerprint(kit, bank, esha)]
+    return gate.main(set(stale)) if stale else rep
 
 
 def main(check=False, reuse=False):
     bank = load_source_bank()
-    report = (fresh_gate_report() if reuse else None) or gate.main()
+    report = (fresh_gate_report(bank) if reuse else None) or gate.main()
     out, excluded = assemble(report, bank)
     text = json.dumps(stable(out), indent=1, ensure_ascii=False, sort_keys=True)
     if check:

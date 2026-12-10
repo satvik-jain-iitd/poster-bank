@@ -37,7 +37,7 @@ RULES_PATH = os.path.join(ROOT, "bank", "atoms", "generator_rules.json")
 def refused(k, rules):
     """the first learnt rule that refuses this kit, else None (bank/atoms/generator_rules.json)."""
     vals = {"layout": k["layout"], "hero": k["fonts"]["hero"], "emphasis": k["emphasis"], "palette": k["palette"],
-            "background": k["background"]}
+            "background": k["background"], "align": k.get("align", "center")}
     for r in rules:
         ok = True
         for key, want in r["match"].items():
@@ -175,15 +175,21 @@ def main():
     print(f"{len(cands)} valid candidates; supply per bucket now: " + ", ".join(f"{n} {s:.1f}" for (n, _, _), s in zip(BUCKETS, supply)))
     picked = []
     next_no = Counter()
-    for k in bank["kits"].values():
-        letter, num = k["id"][0], k["id"][1:]
+    used_ids = [k["id"] for k in bank["kits"].values()]
+    for f in glob.glob(os.path.join(ROOT, "reviews", "batches", "batch_*.json")):   # ids of refused kits stay retired
+        used_ids += [r["id"] for r in json.load(open(f)).get("kits", [])]
+    for kid in used_ids:
+        letter, num = kid[0], kid[1:]
         if num.isdigit():
             next_no[letter] = max(next_no[letter], int(num))
+    batch_layouts = Counter()
     while len(picked) < a.count:
         need = [p / max(0.5, s) for (_, p, _), s in zip(BUCKETS, supply)]   # demand per kit that can take it
         best, best_score = None, -1.0
         for k in cands:
             if blocked(cues(k)):
+                continue
+            if batch_layouts[k["layout"]] >= max(10, 0.3 * a.count):   # batch 2 review: too many marker kits look alike
                 continue
             f = fits[id(k)]
             if not any(f):
@@ -203,6 +209,7 @@ def main():
                          f"{bank['fonts'][best['fonts']['hero']]['name']}, {best['palette'].replace('_', ' ')}")
         picked.append(best)
         take(cues(best))
+        batch_layouts[best["layout"]] += 1
         for i, x in enumerate(fits[id(orig)]):
             supply[i] += x
         use.update([("bg", best["background"]), ("font", best["fonts"]["hero"]), ("pal", best["palette"]), ("lay", best["layout"])])

@@ -1,0 +1,38 @@
+{
+ "id": "B31",
+ "name": "marker, orb blue dark, Bebas Neue, dark sky",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "marker",
+ "background": "orb_blue_dark",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "dark_sky",
+ "fonts": {
+  "hero": "bebas",
+  "script": "marker"
+ },
+ "emphasis": "script",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   8
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "suffix"
+ }
+}

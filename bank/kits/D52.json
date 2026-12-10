@@ -1,0 +1,38 @@
+{
+ "id": "D52",
+ "name": "stack caps, paper cream, Fjalla One, light forest",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "paper_cream",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "fjalla"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

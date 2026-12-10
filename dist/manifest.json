@@ -1,16 +1,16 @@
 {
- "version": "1.4.0",
- "built_at": "2026-12-10T07:58:17Z",
+ "version": "1.5.0",
+ "built_at": "2026-12-10T08:22:03Z",
  "gate": "PASS",
- "kits": 164,
+ "kits": 311,
  "kits_by_platform": {
-  "instagram": 162,
+  "instagram": 309,
   "linkedin": 2
  },
- "renders_checked": 5181,
+ "renders_checked": 9522,
  "excluded": {},
  "engine_version": "1.1.0",
  "engine_sha": "cb21534e8bf383ee",
- "review": "2026-12-10_r7.json",
- "bank_sha256": "3fcb23a92d69a1f4f317fa48c1a3a753f9701e9c7aed53b2943538350cc80809"
+ "review": "2026-12-10_r8.json",
+ "bank_sha256": "bd8e113b43e07665131aba8f0221d550a5576d15ca7dbd3bf23dfaf32498772a"
 }

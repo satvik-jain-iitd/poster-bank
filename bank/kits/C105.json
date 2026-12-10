@@ -1,0 +1,40 @@
+{
+ "id": "C105",
+ "name": "editorial left, orb ember dark, DM Serif Display, dark mint",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "orb_ember_dark",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "dmserif"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

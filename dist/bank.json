@@ -2497,6 +2497,1344 @@
    },
    "zone": "full"
   },
+  "B29": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "fjalla",
+    "script": "marker"
+   },
+   "id": "B29",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, grunge dark, Fjalla One, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B29.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "90c875be064fb2aa",
+    "min_contrast": 8.6,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B30": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bebas",
+    "script": "marker"
+   },
+   "id": "B30",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, grunge dark, Bebas Neue, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/B30.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "4bda8d38a701fb17",
+    "min_contrast": 9.32,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B31": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bebas",
+    "script": "marker"
+   },
+   "id": "B31",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb blue dark, Bebas Neue, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B31.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "98fcf5790bce7e29",
+    "min_contrast": 9.04,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "B32": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bigshoulders",
+    "script": "marker"
+   },
+   "id": "B32",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, grunge dark, Big Shoulders Display, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/B32.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "df8fbbcacac2bfc3",
+    "min_contrast": 9.13,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B33": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "B33",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb blue dark, Oswald, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/B33.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "c0d92746063cc915",
+    "min_contrast": 9.78,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "B34": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "fjalla",
+    "script": "marker"
+   },
+   "id": "B34",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb blue dark, Fjalla One, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/B34.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "2c01ad7e33f25b09",
+    "min_contrast": 6.95,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "B35": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "grunge_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bebas"
+   },
+   "id": "B35",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, grunge dark, Bebas Neue, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B35.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "0e03df6b1e8b50bf",
+    "min_contrast": 9.87,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "B36": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "grunge_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "fjalla"
+   },
+   "id": "B36",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, grunge dark, Fjalla One, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/B36.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "8dbbe19abe0ada98",
+    "min_contrast": 10.41,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "B37": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "grunge_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bigshoulders"
+   },
+   "id": "B37",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, grunge dark, Big Shoulders Display, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B37.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "4ce9520842bc0620",
+    "min_contrast": 8.6,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "B38": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "antonio",
+    "script": "marker"
+   },
+   "id": "B38",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb blue dark, Antonio, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/B38.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "d34ca946a86256fe",
+    "min_contrast": 9.6,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "B39": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_ember_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "B39",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb ember dark, Oswald, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/B39.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "5b39a419166607d5",
+    "min_contrast": 7.36,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "B40": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "grunge_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "oswald"
+   },
+   "id": "B40",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, grunge dark, Oswald, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/B40.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "35219163805c20ae",
+    "min_contrast": 9.2,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "B41": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_ember_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "anton",
+    "script": "marker"
+   },
+   "id": "B41",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb ember dark, Anton, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B41.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "6683fe30fb33ded0",
+    "min_contrast": 9.75,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "B42": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "grunge_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "anton"
+   },
+   "id": "B42",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, grunge dark, Anton, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/B42.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "7610ebc575989145",
+    "min_contrast": 9.13,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "B43": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "slate_plaster",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bebas",
+    "script": "marker"
+   },
+   "id": "B43",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, slate plaster, Bebas Neue, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/B43.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "3ccb97476714274e",
+    "min_contrast": 5.13,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B44": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "plaster_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "fjalla",
+    "script": "marker"
+   },
+   "id": "B44",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, plaster dark, Fjalla One, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/B44.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "3ecea699416475a5",
+    "min_contrast": 8.02,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B45": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "grunge_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bricolage"
+   },
+   "id": "B45",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, grunge dark, Bricolage Grotesque, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/B45.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "8a22d7424bef9cea",
+    "min_contrast": 11.25,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "B46": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "anton"
+   },
+   "id": "B46",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, orb blue dark, Anton, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/B46.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "327c13812ab1b3e1",
+    "min_contrast": 6.81,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "top"
+  },
+  "B47": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "slate_plaster",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bigshoulders",
+    "script": "marker"
+   },
+   "id": "B47",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, slate plaster, Big Shoulders Display, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B47.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "b983212e73866507",
+    "min_contrast": 6.72,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B48": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "anton"
+   },
+   "id": "B48",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, orb blue dark, Anton, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B48.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "5240fa0d8c1187df",
+    "min_contrast": 9.87,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "top"
+  },
+  "B49": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "fjalla"
+   },
+   "id": "B49",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, orb blue dark, Fjalla One, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/B49.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "b14a682b7d73eba0",
+    "min_contrast": 5.13,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "top"
+  },
+  "B50": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "plaster_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "B50",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, plaster dark, Oswald, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B50.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "2eab0df5589452cd",
+    "min_contrast": 7.41,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B51": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "slate_plaster",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "antonio",
+    "script": "marker"
+   },
+   "id": "B51",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, slate plaster, Antonio, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/B51.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "3aa4180af939afc6",
+    "min_contrast": 7.28,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B52": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bebas"
+   },
+   "id": "B52",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, orb blue dark, Bebas Neue, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B52.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "e3d8f99dd06d795f",
+    "min_contrast": 8.92,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "top"
+  },
+  "B53": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "plaster_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bigshoulders",
+    "script": "marker"
+   },
+   "id": "B53",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, plaster dark, Big Shoulders Display, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/B53.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "44798bdf62d6c423",
+    "min_contrast": 5.65,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "B54": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_ember_dark",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bigshoulders",
+    "script": "marker"
+   },
+   "id": "B54",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb ember dark, Big Shoulders Display, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/B54.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "60848be2e67070c5",
+    "min_contrast": 10.52,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "B56": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "bebas"
+   },
+   "id": "B56",
+   "label": true,
+   "layout": "stack_caps",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase",
+    "hero_words": [
+     2,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, grunge dark, Bebas Neue, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/B56.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "65bf8911bb58491d",
+    "min_contrast": 8.6,
+    "renders": 33,
+    "test_quotes": 11
+   },
+   "zone": "full"
+  },
+  "B57": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "ink_scratch",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "anton",
+    "script": "marker"
+   },
+   "id": "B57",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, ink scratch, Anton, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/B57.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "fdc61af31c73af2e",
+    "min_contrast": 10.46,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
   "C01": {
    "align": "center",
    "anchor": "center",
@@ -2989,6 +4327,496 @@
    },
    "zone": "full"
   },
+  "C100": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "plaster_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "gloock"
+   },
+   "id": "C100",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, plaster dark, Gloock, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C100.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "b7bcfd1e28b98ffa",
+    "min_contrast": 5.52,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C101": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_ember_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "C101",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb ember dark, Instrument Serif, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/C101.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "f5309339f9081fe4",
+    "min_contrast": 8.02,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
+  },
+  "C102": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "cormorant"
+   },
+   "id": "C102",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, sand paper, Cormorant Garamond, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/C102.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "0b3d1f89dd210330",
+    "min_contrast": 6.01,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C103": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "plaster_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "C103",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, plaster dark, Fraunces, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/C103.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "5abf7468bf34cf4b",
+    "min_contrast": 7.38,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C104": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C104",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, sand paper, DM Serif Display, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/C104.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "c0cdae9bc55fbafe",
+    "min_contrast": 6.01,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C105": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_ember_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C105",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb ember dark, DM Serif Display, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/C105.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "d4af7c3401d9fe5a",
+    "min_contrast": 8.02,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
+  },
+  "C106": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "abril"
+   },
+   "id": "C106",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, sand paper, Abril Fatface, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/C106.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "3ac97e6affa84de2",
+    "min_contrast": 6.01,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C107": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_gold_top",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C107",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb gold top, DM Serif Display, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/C107.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "cced4d053e858953",
+    "min_contrast": 7.32,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "bottom"
+  },
+  "C108": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sage_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "cormorant"
+   },
+   "id": "C108",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, sage paper, Cormorant Garamond, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/C108.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "3fcf2dcae674037e",
+    "min_contrast": 6.06,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C109": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "gloock"
+   },
+   "id": "C109",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb top, Gloock, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/C109.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "071e06d120046401",
+    "min_contrast": 7.3,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "bottom"
+  },
   "C11": {
    "align": "center",
    "anchor": "top",
@@ -3040,6 +4868,494 @@
    },
    "zone": "top"
   },
+  "C110": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "C110",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, paper cream, Instrument Serif, light ink",
+   "palette": "light_ink",
+   "platform": "instagram",
+   "preview": "previews/C110.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "7efe9e9bcc14e5e6",
+    "min_contrast": 6.25,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C111": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sage_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C111",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, sage paper, DM Serif Display, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/C111.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "aa95506d995af83e",
+    "min_contrast": 6.06,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C112": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_ember",
+   "decor": [
+    "glyph"
+   ],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "gloock"
+   },
+   "id": "C112",
+   "label": false,
+   "layout": "editorial_center",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": null
+   },
+   "name": "editorial center, window ember, Gloock, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C112.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "25fbf919bc151440",
+    "min_contrast": 5.71,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "C113": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "bodoni"
+   },
+   "id": "C113",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb blue dark, Bodoni Moda, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C113.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "72da5c75c28fbb94",
+    "min_contrast": 6.81,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
+  },
+  "C114": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_ember",
+   "decor": [
+    "glyph"
+   ],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "C114",
+   "label": false,
+   "layout": "editorial_center",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": null
+   },
+   "name": "editorial center, window ember, Fraunces, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/C114.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "3892c23f82c1e33f",
+    "min_contrast": 6.32,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "C115": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_gold_top",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "bodoni"
+   },
+   "id": "C115",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb gold top, Bodoni Moda, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/C115.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "0f4cbe722e52c8b2",
+    "min_contrast": 7.54,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "bottom"
+  },
+  "C116": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "slate_plaster",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "abril"
+   },
+   "id": "C116",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, slate plaster, Abril Fatface, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C116.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "798a0b768e944d95",
+    "min_contrast": 5.03,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C117": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_light",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "C117",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, window light, Fraunces, light ink",
+   "palette": "light_ink",
+   "platform": "instagram",
+   "preview": "previews/C117.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "ae7824120729fcae",
+    "min_contrast": 4.57,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C118": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "navy_grunge",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "gloock"
+   },
+   "id": "C118",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, navy grunge, Gloock, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/C118.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "4e0d7f4cad806633",
+    "min_contrast": 7.27,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C119": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C119",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb blue dark, DM Serif Display, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/C119.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "e74297d89bd41050",
+    "min_contrast": 7.73,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
+  },
   "C12": {
    "align": "center",
    "anchor": "center",
@@ -3085,6 +5401,152 @@
     "test_quotes": 12
    },
    "zone": "full"
+  },
+  "C120": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_gold_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "cormorant"
+   },
+   "id": "C120",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb gold top, Cormorant Garamond, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/C120.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "a85af3574fc7f63d",
+    "min_contrast": 7.54,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "bottom"
+  },
+  "C121": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_ember",
+   "decor": [
+    "glyph"
+   ],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "C121",
+   "label": false,
+   "layout": "editorial_center",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": null
+   },
+   "name": "editorial center, window ember, Instrument Serif, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C121.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "13c34316853cb6e5",
+    "min_contrast": 5.74,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "C122": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_ember_dark",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "cormorant"
+   },
+   "id": "C122",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb ember dark, Cormorant Garamond, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/C122.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "a35bff183ae492da",
+    "min_contrast": 8.02,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
   },
   "C13": {
    "align": "center",
@@ -6098,6 +8560,790 @@
    },
    "zone": "bottom"
   },
+  "C84": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C84",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, window ember, DM Serif Display, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C84.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "d45cc82367dd5199",
+    "min_contrast": 5.66,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C85": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C85",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, window ember, DM Serif Display, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/C85.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "4fff3dc731a1698b",
+    "min_contrast": 7.42,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C86": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "C86",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, window ember, Instrument Serif, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/C86.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "df24c370e6ccbdac",
+    "min_contrast": 8.04,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C87": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_gold_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "C87",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb gold top, Fraunces, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/C87.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "d44f5121d7697171",
+    "min_contrast": 7.53,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "bottom"
+  },
+  "C88": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "gloock"
+   },
+   "id": "C88",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, paper cream, Gloock, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/C88.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "257f60db6d3b84c1",
+    "min_contrast": 6.32,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C89": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "C89",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb blue dark, Instrument Serif, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C89.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "20bd7eead04d4dca",
+    "min_contrast": 6.74,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
+  },
+  "C90": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C90",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb top, DM Serif Display, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/C90.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "6486bd4d095c7988",
+    "min_contrast": 7.53,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "bottom"
+  },
+  "C91": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "cormorant"
+   },
+   "id": "C91",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, window ember, Cormorant Garamond, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C91.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "a3cb740a0f5c21c9",
+    "min_contrast": 5.66,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C92": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "C92",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, paper cream, Fraunces, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/C92.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "219ab74e1d91f045",
+    "min_contrast": 6.36,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C93": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "C93",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb blue dark, Instrument Serif, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/C93.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "50618c3fcdaa15e5",
+    "min_contrast": 7.73,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
+  },
+  "C94": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "C94",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, window ember, Fraunces, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/C94.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "26ec6573a0829864",
+    "min_contrast": 7.55,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C95": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C95",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb blue dark, DM Serif Display, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/C95.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "4ab92af85cdd6dc3",
+    "min_contrast": 7.73,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
+  },
+  "C96": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "C96",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, paper cream, Instrument Serif, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/C96.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "57945475b02137f5",
+    "min_contrast": 6.24,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C97": {
+   "align": "center",
+   "anchor": "top",
+   "author": true,
+   "background": "orb_ember_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "C97",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb ember dark, Fraunces, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/C97.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "6899672b5e0462e1",
+    "min_contrast": 7.29,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "top"
+  },
+  "C98": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "C98",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, paper cream, DM Serif Display, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/C98.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "9988f1715aea7624",
+    "min_contrast": 6.36,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "C99": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "C99",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, orb top, Instrument Serif, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/C99.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "13580a462275ed46",
+    "min_contrast": 7.54,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "bottom"
+  },
   "D01": {
    "align": "center",
    "anchor": "bottom",
@@ -7002,6 +10248,1369 @@
     "test_quotes": 12
    },
    "zone": "top"
+  },
+  "D23": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "orb_gold_top",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "D23",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb gold top, Oswald, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D23.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "d7e503d0dcd94bf3",
+    "min_contrast": 7.82,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "bottom"
+  },
+  "D24": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "anton",
+    "script": "marker"
+   },
+   "id": "D24",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb top, Anton, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D24.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "a09fb01de472663f",
+    "min_contrast": 7.82,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "bottom"
+  },
+  "D25": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "fjalla",
+    "script": "marker"
+   },
+   "id": "D25",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, sand paper, Fjalla One, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D25.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "01758ff0f0c9d278",
+    "min_contrast": 6.64,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D26": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bigshoulders",
+    "script": "marker"
+   },
+   "id": "D26",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, paper cream, Big Shoulders Display, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/D26.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "732e001175a32140",
+    "min_contrast": 6.79,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D27": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "anton",
+    "script": "marker"
+   },
+   "id": "D27",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, paper cream, Anton, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/D27.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "648a0852d2d78414",
+    "min_contrast": 8.37,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D28": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sage_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bigshoulders",
+    "script": "marker"
+   },
+   "id": "D28",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, sage paper, Big Shoulders Display, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D28.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "8b95942678cd29fc",
+    "min_contrast": 6.66,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D29": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "D29",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, sand paper, Oswald, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/D29.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "00d34e15db365d29",
+    "min_contrast": 6.36,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D30": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bebas"
+   },
+   "id": "D30",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, paper cream, Bebas Neue, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D30.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "dd9cd87d3481ec21",
+    "min_contrast": 6.7,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "D31": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "D31",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb top, Oswald, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/D31.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "44cb79084f20e0ea",
+    "min_contrast": 9.28,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "bottom"
+  },
+  "D32": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "orb_gold_top",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "fjalla",
+    "script": "marker"
+   },
+   "id": "D32",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb gold top, Fjalla One, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/D32.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "dc4d57387c44d918",
+    "min_contrast": 9.28,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "bottom"
+  },
+  "D33": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sage_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "antonio",
+    "script": "marker"
+   },
+   "id": "D33",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, sage paper, Antonio, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/D33.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "5cf5250fbe251710",
+    "min_contrast": 6.46,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D34": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bigshoulders",
+    "script": "marker"
+   },
+   "id": "D34",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, sand paper, Big Shoulders Display, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/D34.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "d57d29e41446bf12",
+    "min_contrast": 7.88,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D35": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_gold_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "anton"
+   },
+   "id": "D35",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, orb gold top, Anton, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D35.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "766b6ab8b7a479ff",
+    "min_contrast": 6.57,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "bottom"
+  },
+  "D36": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_sky_bottom",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "antonio",
+    "script": "marker"
+   },
+   "id": "D36",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb sky bottom, Antonio, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D36.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "45a7df05f2d62bae",
+    "min_contrast": 7.42,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "D37": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bebas"
+   },
+   "id": "D37",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, sand paper, Bebas Neue, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D37.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "f769bdc237c94099",
+    "min_contrast": 6.01,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "D38": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sage_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "D38",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, sage paper, Oswald, light ink",
+   "palette": "light_ink",
+   "platform": "instagram",
+   "preview": "previews/D38.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "1123fbe456a51c94",
+    "min_contrast": 6.86,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D39": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bebas",
+    "script": "marker"
+   },
+   "id": "D39",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb top, Bebas Neue, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/D39.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "0161a7d26b1da9e6",
+    "min_contrast": 7.53,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "bottom"
+  },
+  "D41": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sage_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bebas",
+    "script": "marker"
+   },
+   "id": "D41",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, sage paper, Bebas Neue, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/D41.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "2c1fd858dea11562",
+    "min_contrast": 7.89,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D42": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "fjalla",
+    "script": "marker"
+   },
+   "id": "D42",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, paper cream, Fjalla One, light ink",
+   "palette": "light_ink",
+   "platform": "instagram",
+   "preview": "previews/D42.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "454c88b42bc92a99",
+    "min_contrast": 7.27,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D43": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "orb_gold_top",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "anton",
+    "script": "marker"
+   },
+   "id": "D43",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb gold top, Anton, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/D43.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "b72b5150f046d893",
+    "min_contrast": 7.53,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "bottom"
+  },
+  "D44": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bigshoulders"
+   },
+   "id": "D44",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, orb top, Big Shoulders Display, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D44.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "db88efdd2f8e84e9",
+    "min_contrast": 5.63,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "bottom"
+  },
+  "D45": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "anton"
+   },
+   "id": "D45",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, paper cream, Anton, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/D45.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "18cdb46f2eaa7381",
+    "min_contrast": 7.97,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "D46": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "fjalla"
+   },
+   "id": "D46",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, sand paper, Fjalla One, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D46.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "0dd5884b6eb4659f",
+    "min_contrast": 6.39,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "D47": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": true,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "fjalla"
+   },
+   "id": "D47",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, orb top, Fjalla One, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D47.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "75cd898540eca303",
+    "min_contrast": 6.01,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "bottom"
+  },
+  "D48": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bebas"
+   },
+   "id": "D48",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, paper cream, Bebas Neue, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/D48.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "e03631d4256cfa1d",
+    "min_contrast": 10.59,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "D49": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "concrete_light",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "antonio",
+    "script": "marker"
+   },
+   "id": "D49",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, concrete light, Antonio, light ink",
+   "palette": "light_ink",
+   "platform": "instagram",
+   "preview": "previews/D49.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "f9955e9f09cbfec3",
+    "min_contrast": 6.35,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "D50": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_sky_bottom",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "fjalla",
+    "script": "marker"
+   },
+   "id": "D50",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, orb sky bottom, Fjalla One, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/D50.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "3c33e5f682e9278c",
+    "min_contrast": 7.15,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "top"
+  },
+  "D51": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sage_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "oswald"
+   },
+   "id": "D51",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, sage paper, Oswald, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/D51.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "7e85caee0edf0086",
+    "min_contrast": 6.45,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "D52": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "fjalla"
+   },
+   "id": "D52",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, paper cream, Fjalla One, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/D52.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "0ac6cc11daba9dce",
+    "min_contrast": 6.45,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
   },
   "E01": {
    "align": "left",
@@ -8231,6 +12840,1673 @@
    },
    "zone": "top"
   },
+  "H25": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "dmsans"
+   },
+   "id": "H25",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, grunge dark, Anton, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/H25.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "32745e7fd4fdf33b",
+    "min_contrast": 8.6,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H26": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "fjalla",
+    "support": "dmsans"
+   },
+   "id": "H26",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, grunge dark, Fjalla One, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/H26.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "ddcbbf62f64744e3",
+    "min_contrast": 6.56,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H27": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "inter"
+   },
+   "id": "H27",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, window ember, Anton, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/H27.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "19e966d8ed546452",
+    "min_contrast": 5.77,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H28": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "tally_navy",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "dmsans"
+   },
+   "id": "H28",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, tally navy, Anton, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/H28.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "repetition",
+    "habit",
+    "consistency",
+    "progress",
+    "patience",
+    "discipline"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "f30c595b80dafd17",
+    "min_contrast": 5.89,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
+  },
+  "H29": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "fjalla",
+    "support": "inter"
+   },
+   "id": "H29",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, grunge dark, Fjalla One, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/H29.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "02a2b246d56ceaaa",
+    "min_contrast": 8.6,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H30": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bebas",
+    "support": "dmsans"
+   },
+   "id": "H30",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, window ember, Bebas Neue, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/H30.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "90c8966e35096621",
+    "min_contrast": 5.9,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H31": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "inter"
+   },
+   "id": "H31",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, grunge dark, Anton, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/H31.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "fa709d856ac1d1f8",
+    "min_contrast": 9.32,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H32": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "tally_navy",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bebas",
+    "support": "dmsans"
+   },
+   "id": "H32",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, tally navy, Bebas Neue, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/H32.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "repetition",
+    "habit",
+    "consistency",
+    "progress",
+    "patience",
+    "discipline"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "45bc886148c167ee",
+    "min_contrast": 7.52,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
+  },
+  "H33": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "bebas",
+    "support": "inter"
+   },
+   "id": "H33",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, window ember, Bebas Neue, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/H33.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "1b465ac44f1ad8f3",
+    "min_contrast": 7.74,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H34": {
+   "align": "left",
+   "anchor": "top",
+   "author": false,
+   "background": "tally_navy",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "fjalla",
+    "support": "inter"
+   },
+   "id": "H34",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, tally navy, Fjalla One, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/H34.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "repetition",
+    "habit",
+    "consistency",
+    "progress",
+    "patience",
+    "discipline"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "f10d47dcb9dc0e53",
+    "min_contrast": 5.83,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
+  },
+  "H35": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_grunge",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "dmsans"
+   },
+   "id": "H35",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, hot grunge, Anton, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/H35.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "d9cbc90d01cc79da",
+    "min_contrast": 4.67,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H36": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "inter"
+   },
+   "id": "H36",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, paper cream, Anton, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/H36.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "5225f50ad4a28e33",
+    "min_contrast": 6.9,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H37": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bebas",
+    "support": "dmsans"
+   },
+   "id": "H37",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, grunge dark, Bebas Neue, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/H37.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "0dd36f0262636c29",
+    "min_contrast": 9.44,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H38": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "dmsans"
+   },
+   "id": "H38",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, window ember, Anton, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/H38.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "920aa25d21ea3967",
+    "min_contrast": 8.19,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H39": {
+   "align": "left",
+   "anchor": "top",
+   "author": false,
+   "background": "tally_navy",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "bricolage",
+    "support": "inter"
+   },
+   "id": "H39",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, tally navy, Bricolage Grotesque, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/H39.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "repetition",
+    "habit",
+    "consistency",
+    "progress",
+    "patience",
+    "discipline"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "4f03c68f8ac3b5dc",
+    "min_contrast": 8.09,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
+  },
+  "H40": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "fjalla",
+    "support": "dmsans"
+   },
+   "id": "H40",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, hot paper, Fjalla One, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/H40.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "33d77093e3ab9264",
+    "min_contrast": 4.7,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H41": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "fjalla",
+    "support": "dmsans"
+   },
+   "id": "H41",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, window ember, Fjalla One, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/H41.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "39836b101a99ce20",
+    "min_contrast": 7.59,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H42": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_grunge",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bigshoulders",
+    "support": "dmsans"
+   },
+   "id": "H42",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, hot grunge, Big Shoulders Display, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/H42.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "db547dbfdcb26291",
+    "min_contrast": 4.67,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H43": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "fjalla",
+    "support": "inter"
+   },
+   "id": "H43",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, window ember, Fjalla One, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/H43.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "32669ea086085e99",
+    "min_contrast": 8.22,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H44": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "tally_navy",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bigshoulders",
+    "support": "dmsans"
+   },
+   "id": "H44",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, tally navy, Big Shoulders Display, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/H44.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "repetition",
+    "habit",
+    "consistency",
+    "progress",
+    "patience",
+    "discipline"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "4addafb106e698c8",
+    "min_contrast": 8.08,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
+  },
+  "H45": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "bebas",
+    "support": "inter"
+   },
+   "id": "H45",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, grunge dark, Bebas Neue, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/H45.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "7759f502f1ea7391",
+    "min_contrast": 9.25,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H46": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "dmsans"
+   },
+   "id": "H46",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, orb top, Anton, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/H46.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "d63b76772f38eff4",
+    "min_contrast": 7.73,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "bottom"
+  },
+  "H47": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bricolage",
+    "support": "dmsans"
+   },
+   "id": "H47",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, grunge dark, Bricolage Grotesque, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/H47.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "a62a48a59328d36b",
+    "min_contrast": 9.13,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H48": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "archivoblack",
+    "support": "inter"
+   },
+   "id": "H48",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, hot paper, Archivo Black, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/H48.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "740f43a3c3eb1bc5",
+    "min_contrast": 4.72,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H49": {
+   "align": "left",
+   "anchor": "top",
+   "author": false,
+   "background": "tally_wall",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "bricolage",
+    "support": "inter"
+   },
+   "id": "H49",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, tally wall, Bricolage Grotesque, dark",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/H49.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "repetition",
+    "habit",
+    "consistency",
+    "progress",
+    "patience",
+    "discipline"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "8c6797614c386670",
+    "min_contrast": 6.98,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
+  },
+  "H50": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "window_ember",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "oswald",
+    "support": "inter"
+   },
+   "id": "H50",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, window ember, Oswald, dark gold",
+   "palette": "dark_gold",
+   "platform": "instagram",
+   "preview": "previews/H50.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "26d7ba6bbeffcb66",
+    "min_contrast": 8.02,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H51": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bebas",
+    "support": "dmsans"
+   },
+   "id": "H51",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, hot paper, Bebas Neue, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/H51.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "0e0017142c48259b",
+    "min_contrast": 4.75,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H52": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "sun_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "archivoblack",
+    "support": "inter"
+   },
+   "id": "H52",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, sun paper, Archivo Black, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/H52.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "3437db09c7cbaa34",
+    "min_contrast": 10.21,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H53": {
+   "align": "left",
+   "anchor": "top",
+   "author": false,
+   "background": "orb_blue_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "anton",
+    "support": "inter"
+   },
+   "id": "H53",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, orb blue dark, Anton, dark sky",
+   "palette": "dark_sky",
+   "platform": "instagram",
+   "preview": "previews/H53.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "29ebda8aad462dcb",
+    "min_contrast": 9.01,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
+  },
+  "H54": {
+   "align": "center",
+   "anchor": "top",
+   "author": false,
+   "background": "tally_wall",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bricolage",
+    "support": "dmsans"
+   },
+   "id": "H54",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, tally wall, Bricolage Grotesque, dark mint",
+   "palette": "dark_mint",
+   "platform": "instagram",
+   "preview": "previews/H54.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "repetition",
+    "habit",
+    "consistency",
+    "progress",
+    "patience",
+    "discipline"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "f0ef897c8acbe887",
+    "min_contrast": 9.91,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
+  },
+  "H55": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sand_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "bebas",
+    "support": "dmsans"
+   },
+   "id": "H55",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, sand paper, Bebas Neue, light",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/H55.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "d08bb2c24938d983",
+    "min_contrast": 6.6,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H56": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "paper_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "H",
+   "fonts": {
+    "hero": "bigshoulders",
+    "support": "inter"
+   },
+   "id": "H56",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, paper cream, Big Shoulders Display, light plum",
+   "palette": "light_plum",
+   "platform": "instagram",
+   "preview": "previews/H56.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "13efcf3e57a62e2f",
+    "min_contrast": 8.19,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
   "L01": {
    "align": "center",
    "anchor": "center",
@@ -9387,6 +15663,924 @@
     "test_quotes": 12
    },
    "zone": "full"
+  },
+  "M32": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_grunge",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "bebas",
+    "script": "marker"
+   },
+   "id": "M32",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, hot grunge, Bebas Neue, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M32.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "aed72880189bc212",
+    "min_contrast": 4.72,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "M33": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_grunge",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "fjalla",
+    "script": "marker"
+   },
+   "id": "M33",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, hot grunge, Fjalla One, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M33.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "bf05b4c93230c1c8",
+    "min_contrast": 4.72,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "M34": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "bigshoulders",
+    "script": "marker"
+   },
+   "id": "M34",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, hot paper, Big Shoulders Display, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M34.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "2af470eb62263b99",
+    "min_contrast": 4.72,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "M35": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "M",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "M35",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, hot paper, Instrument Serif, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M35.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "584082c74398f524",
+    "min_contrast": 4.64,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "M36": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "M",
+   "fonts": {
+    "hero": "dmserif"
+   },
+   "id": "M36",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, hot paper, DM Serif Display, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M36.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "59b00808af10816c",
+    "min_contrast": 4.59,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "M37": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "M",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "M37",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, hot paper, Fraunces, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M37.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "fadf1b00626dc1d2",
+    "min_contrast": 4.59,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "M38": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_grunge",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "bricolage"
+   },
+   "id": "M38",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, hot grunge, Bricolage Grotesque, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M38.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "da0f5da69ae14ea8",
+    "min_contrast": 4.72,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "M39": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_paper",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "bebas"
+   },
+   "id": "M39",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, hot paper, Bebas Neue, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M39.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "67ba0fed624ff355",
+    "min_contrast": 4.72,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "M40": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_grunge",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "bigshoulders"
+   },
+   "id": "M40",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, hot grunge, Big Shoulders Display, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M40.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "a71c32d306160a30",
+    "min_contrast": 4.72,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "M41": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "sun_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "M41",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, sun paper, Oswald, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M41.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "dbe3171b08071733",
+    "min_contrast": 10.21,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "M42": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_paper",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "anton"
+   },
+   "id": "M42",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, hot paper, Anton, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M42.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "eb917fe21ad304ff",
+    "min_contrast": 4.72,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "M43": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "coral_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "antonio",
+    "script": "marker"
+   },
+   "id": "M43",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, coral paper, Antonio, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M43.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "d091d750297d0abc",
+    "min_contrast": 6.35,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
+  },
+  "M44": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_paper",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "fjalla"
+   },
+   "id": "M44",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, hot paper, Fjalla One, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M44.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "d5e2cdb2a6a31867",
+    "min_contrast": 4.7,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "M45": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sun_paper",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "M",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "M45",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, sun paper, Instrument Serif, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M45.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "5a35fc19f32b40ec",
+    "min_contrast": 10.06,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "M46": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "M",
+   "fonts": {
+    "hero": "cormorant"
+   },
+   "id": "M46",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, hot paper, Cormorant Garamond, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M46.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "2fb6b8403b80c263",
+    "min_contrast": 4.59,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "M47": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "coral_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "M",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "M47",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": [
+     0,
+     8
+    ]
+   },
+   "name": "editorial left, coral paper, Fraunces, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M47.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": true,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "ec0ab6580d1be89f",
+    "min_contrast": 6.17,
+    "renders": 39,
+    "test_quotes": 13
+   },
+   "zone": "full"
+  },
+  "M48": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "sun_paper",
+   "decor": [
+    "paint_line"
+   ],
+   "emphasis": "bar",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "bricolage"
+   },
+   "id": "M48",
+   "label": false,
+   "layout": "stack_caps",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     1,
+     8
+    ],
+    "support_words": null
+   },
+   "line_chars": 14,
+   "name": "stack caps, sun paper, Bricolage Grotesque, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M48.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "d8d72138c7e6941d",
+    "min_contrast": 10.17,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "M49": {
+   "align": "center",
+   "anchor": "center",
+   "author": true,
+   "background": "hot_paper",
+   "decor": [
+    "glyph"
+   ],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "M",
+   "fonts": {
+    "hero": "instrument"
+   },
+   "id": "M49",
+   "label": false,
+   "layout": "editorial_center",
+   "limits": {
+    "author": true,
+    "emphasis": "phrase",
+    "hero_words": [
+     4,
+     16
+    ],
+    "support_words": null
+   },
+   "name": "editorial center, hot paper, Instrument Serif, hot",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/M49.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "aa3993f816604950",
+    "min_contrast": 4.64,
+    "renders": 36,
+    "test_quotes": 12
+   },
+   "zone": "full"
+  },
+  "M50": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "coral_paper",
+   "decor": [],
+   "emphasis": "script",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "oswald",
+    "script": "marker"
+   },
+   "id": "M50",
+   "label": false,
+   "layout": "marker",
+   "limits": {
+    "author": false,
+    "emphasis": "suffix",
+    "hero_words": [
+     3,
+     8
+    ],
+    "support_words": null
+   },
+   "name": "marker, coral paper, Oswald, hot navy",
+   "palette": "hot_navy",
+   "platform": "instagram",
+   "preview": "previews/M50.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "f7e0b352c878af7e",
+    "min_contrast": 6.35,
+    "renders": 24,
+    "test_quotes": 8
+   },
+   "zone": "full"
   }
  },
  "layouts": {
@@ -9656,7 +16850,7 @@
    "tone": "light"
   }
  },
- "review": "2026-12-10_r7.json",
+ "review": "2026-12-10_r8.json",
  "rotation": {
   "max_family_in_7_days": 3,
   "never_calm_in_a_row": 2,
@@ -9676,7 +16870,7 @@
   ]
  },
  "schema": 1,
- "version": "1.4.0",
+ "version": "1.5.0",
  "vocab": {
   "energies": [
    "loud",
