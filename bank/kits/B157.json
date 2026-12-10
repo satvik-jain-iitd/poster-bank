@@ -1,0 +1,40 @@
+{
+ "id": "B157",
+ "name": "stack caps, mesh aurora, League Gothic, dark gold",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "mesh_aurora",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "leaguegothic"
+ },
+ "emphasis": "bar",
+ "decor": [
+  "paint_line"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

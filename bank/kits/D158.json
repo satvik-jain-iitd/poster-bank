@@ -1,0 +1,38 @@
+{
+ "id": "D158",
+ "name": "stack caps, paint cream, League Gothic, light plum",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "paint_cream",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_plum",
+ "fonts": {
+  "hero": "leaguegothic"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

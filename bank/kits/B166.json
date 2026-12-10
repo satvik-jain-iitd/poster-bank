@@ -1,0 +1,38 @@
+{
+ "id": "B166",
+ "name": "modern label, grad deep teal, Unbounded, dark sky",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "modern_label",
+ "background": "grad_deep_teal",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_sky",
+ "fonts": {
+  "hero": "unbounded"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "default_label": "REMINDER",
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

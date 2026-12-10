@@ -1,0 +1,39 @@
+{
+ "id": "C320",
+ "name": "editorial center, grad deep teal, EB Garamond, dark mint",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "grad_deep_teal",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "ebgaramond"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

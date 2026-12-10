@@ -1,0 +1,40 @@
+{
+ "id": "B162",
+ "name": "stack caps, paint navy, League Gothic, dark",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "paint_navy",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark",
+ "fonts": {
+  "hero": "leaguegothic"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "paint_line"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

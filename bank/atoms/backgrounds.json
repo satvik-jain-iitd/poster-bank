@@ -972,5 +972,695 @@
     0.85
    ]
   }
+ },
+ "grad_dusk": {
+  "kind": "gradient",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "angle": 0,
+   "stops": [
+    [
+     0,
+     "#1B2140"
+    ],
+    [
+     0.5,
+     "#2E2148"
+    ],
+    [
+     1,
+     "#5E2442"
+    ]
+   ]
+  },
+  "grade": {
+   "vignette": 0.2,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "grad_ember_night": {
+  "kind": "gradient",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "angle": 0,
+   "stops": [
+    [
+     0,
+     "#111111"
+    ],
+    [
+     0.5,
+     "#22160F"
+    ],
+    [
+     1,
+     "#6A2E14"
+    ]
+   ]
+  },
+  "grade": {
+   "vignette": 0.22,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "grad_deep_teal": {
+  "kind": "gradient",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "angle": 25,
+   "stops": [
+    [
+     0,
+     "#0D3F42"
+    ],
+    [
+     1,
+     "#121A34"
+    ]
+   ]
+  },
+  "grade": {
+   "vignette": 0.2,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "mesh_aurora": {
+  "kind": "gradient",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "angle": 0,
+   "stops": [
+    [
+     0,
+     "#0E1220"
+    ],
+    [
+     1,
+     "#121826"
+    ]
+   ],
+   "blobs": [
+    {
+     "x": 0.12,
+     "y": 0.18,
+     "r": 0.5,
+     "colour": "#1F6F6A",
+     "alpha": 125
+    },
+    {
+     "x": 0.92,
+     "y": 0.78,
+     "r": 0.55,
+     "colour": "#4B2C6F",
+     "alpha": 125
+    }
+   ],
+   "blur": 200
+  },
+  "grade": {
+   "vignette": 0.18,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "grad_dawn": {
+  "kind": "gradient",
+  "tone": "light",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "angle": 0,
+   "stops": [
+    [
+     0,
+     "#FBF2E8"
+    ],
+    [
+     1,
+     "#EFC3A4"
+    ]
+   ]
+  },
+  "grade": {
+   "vignette": 0.06,
+   "grain": 0.025
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "grad_mist": {
+  "kind": "gradient",
+  "tone": "light",
+  "energy": "calm",
+  "audit_kind": "abstract",
+  "params": {
+   "angle": 160,
+   "stops": [
+    [
+     0,
+     "#F5F7F9"
+    ],
+    [
+     1,
+     "#C7D5E2"
+    ]
+   ]
+  },
+  "grade": {
+   "vignette": 0.06,
+   "grain": 0.025
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "mesh_peach": {
+  "kind": "gradient",
+  "tone": "light",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "angle": 0,
+   "stops": [
+    [
+     0,
+     "#F5EEE6"
+    ],
+    [
+     1,
+     "#F3E8DE"
+    ]
+   ],
+   "blobs": [
+    {
+     "x": 0.08,
+     "y": 0.08,
+     "r": 0.45,
+     "colour": "#F4C3A0",
+     "alpha": 130
+    },
+    {
+     "x": 0.96,
+     "y": 0.92,
+     "r": 0.5,
+     "colour": "#C7D8E8",
+     "alpha": 130
+    }
+   ],
+   "blur": 190
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.025
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "grad_sunset_hot": {
+  "kind": "gradient",
+  "tone": "hot",
+  "energy": "loud",
+  "audit_kind": "abstract",
+  "params": {
+   "angle": 0,
+   "stops": [
+    [
+     0,
+     "#F2A65A"
+    ],
+    [
+     1,
+     "#E86A4A"
+    ]
+   ]
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.02
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "grad_sun_hot": {
+  "kind": "gradient",
+  "tone": "hot",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "mode": "radial",
+   "x": 0.5,
+   "y": 0.0,
+   "r": 1.15,
+   "stops": [
+    [
+     0,
+     "#F7D774"
+    ],
+    [
+     1,
+     "#F2A65A"
+    ]
+   ]
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.02
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "paint_cream": {
+  "kind": "paint",
+  "tone": "light",
+  "energy": "both",
+  "audit_kind": "painting",
+  "params": {
+   "colour": "#EFE6D8",
+   "tonal": {
+    "count": 10,
+    "width": [
+     0.12,
+     0.26
+    ],
+    "shift": 0.11,
+    "alpha": 160
+   },
+   "strokes": [
+    {
+     "from": [
+      -0.05,
+      0.055
+     ],
+     "to": [
+      0.58,
+      0.035
+     ],
+     "width": 0.07,
+     "colour": "#C4552F",
+     "alpha": 225,
+     "bristles": 110
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.06,
+   "grain": 0.025
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "paint_charcoal": {
+  "kind": "paint",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "painting",
+  "params": {
+   "colour": "#1E1E1E",
+   "tonal": {
+    "count": 10,
+    "width": [
+     0.12,
+     0.26
+    ],
+    "shift": 0.16,
+    "alpha": 170
+   }
+  },
+  "grade": {
+   "vignette": 0.25,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "paint_navy": {
+  "kind": "paint",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "painting",
+  "params": {
+   "colour": "#16203A",
+   "tonal": {
+    "count": 10,
+    "width": [
+     0.12,
+     0.26
+    ],
+    "shift": 0.16,
+    "alpha": 170
+   },
+   "strokes": [
+    {
+     "from": [
+      0.45,
+      0.05
+     ],
+     "to": [
+      1.08,
+      0.03
+     ],
+     "width": 0.07,
+     "colour": "#F2C14E",
+     "alpha": 230,
+     "bristles": 110
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.22,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "paint_sage": {
+  "kind": "paint",
+  "tone": "light",
+  "energy": "calm",
+  "audit_kind": "painting",
+  "params": {
+   "colour": "#DDE3D6",
+   "tonal": {
+    "count": 10,
+    "width": [
+     0.12,
+     0.26
+    ],
+    "shift": 0.11,
+    "alpha": 160
+   }
+  },
+  "grade": {
+   "vignette": 0.06,
+   "grain": 0.025
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "paint_coral": {
+  "kind": "paint",
+  "tone": "hot",
+  "energy": "loud",
+  "audit_kind": "painting",
+  "params": {
+   "colour": "#E9785A",
+   "tonal": {
+    "count": 10,
+    "width": [
+     0.12,
+     0.26
+    ],
+    "shift": 0.11,
+    "alpha": 160
+   }
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.02
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "geo_rings_navy": {
+  "kind": "geo",
+  "tone": "dark",
+  "energy": "calm",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#151C2E",
+   "shapes": [
+    {
+     "type": "ring",
+     "x": 1.0,
+     "y": 0.0,
+     "r": 0.22,
+     "count": 8,
+     "step": 0.1,
+     "width": 0.004,
+     "colour": "#E8EEF5",
+     "alpha": 30
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.22,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "geo_sun_cream": {
+  "kind": "geo",
+  "tone": "light",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#F1E9DC",
+   "shapes": [
+    {
+     "type": "dots",
+     "region": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "gap": 0.05,
+     "r": 0.003,
+     "colour": "#3A2A1E",
+     "alpha": 26
+    },
+    {
+     "type": "circle",
+     "x": 0.5,
+     "y": 0.0,
+     "r": 0.15,
+     "colour": "#E4572E",
+     "alpha": 235
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.05,
+   "grain": 0.025
+  },
+  "calm_zones": {
+   "full": [
+    0.17,
+    0.85
+   ]
+  }
+ },
+ "geo_arcs_charcoal": {
+  "kind": "geo",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#1A1A1A",
+   "shapes": [
+    {
+     "type": "arc",
+     "x": 0.0,
+     "y": 1.0,
+     "r": 0.3,
+     "count": 7,
+     "step": 0.12,
+     "width": 0.005,
+     "start": 270,
+     "end": 360,
+     "colour": "#F5F1E8",
+     "alpha": 32
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.25,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "geo_dots_sage": {
+  "kind": "geo",
+  "tone": "light",
+  "energy": "calm",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#E3E8DC",
+   "shapes": [
+    {
+     "type": "dots",
+     "region": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "gap": 0.045,
+     "r": 0.0035,
+     "colour": "#4A5A45",
+     "alpha": 36
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.05,
+   "grain": 0.025
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "geo_stripes_sun": {
+  "kind": "geo",
+  "tone": "hot",
+  "energy": "loud",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#F2C14E",
+   "shapes": [
+    {
+     "type": "stripes",
+     "angle": 35,
+     "gap": 0.06,
+     "width": 0.02,
+     "colour": "#E6A93A",
+     "alpha": 105
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.0,
+   "grain": 0.02
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "geo_band_ink": {
+  "kind": "geo",
+  "tone": "dark",
+  "energy": "loud",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#121826",
+   "shapes": [
+    {
+     "type": "dots",
+     "region": [
+      0,
+      0.08,
+      1,
+      1
+     ],
+     "gap": 0.05,
+     "r": 0.003,
+     "colour": "#E8EEF5",
+     "alpha": 22
+    },
+    {
+     "type": "band",
+     "y0": 0.0,
+     "y1": 0.055,
+     "colour": "#E4572E",
+     "alpha": 255
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.2,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
  }
 }

@@ -1,0 +1,41 @@
+{
+ "id": "M136",
+ "name": "keyword spotlight, grad sunset hot, Barlow Condensed, hot",
+ "family": "M",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "grad_sunset_hot",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "hot",
+ "fonts": {
+  "hero": "barlowcond"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "D154",
+ "name": "stack caps, grad dawn, League Gothic, light ink",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "grad_dawn",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "leaguegothic"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

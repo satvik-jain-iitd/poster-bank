@@ -1,0 +1,40 @@
+{
+ "id": "M113",
+ "name": "stack caps, grad sunset hot, Big Shoulders Display, hot navy",
+ "family": "M",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "grad_sunset_hot",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "hot_navy",
+ "fonts": {
+  "hero": "bigshoulders"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "paint_line"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

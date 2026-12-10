@@ -1,0 +1,39 @@
+{
+ "id": "C309",
+ "name": "editorial center, grad ember night, Young Serif, dark",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "grad_ember_night",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark",
+ "fonts": {
+  "hero": "youngserif"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

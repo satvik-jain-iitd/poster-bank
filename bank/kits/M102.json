@@ -1,0 +1,40 @@
+{
+ "id": "M102",
+ "name": "editorial left, grad sun hot, Cormorant Garamond, hot",
+ "family": "M",
+ "platform": "instagram",
+ "layout": "editorial_left",
+ "background": "grad_sun_hot",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "hot",
+ "fonts": {
+  "hero": "cormorant"
+ },
+ "emphasis": "italic",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": true,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": [
+   0,
+   8
+  ],
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

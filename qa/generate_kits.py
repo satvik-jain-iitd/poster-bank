@@ -133,6 +133,7 @@ def main():
     ap.add_argument("--count", type=int, default=100)
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--seed", type=int, default=1)
+    ap.add_argument("--backgrounds", default="", help="comma list: only make kits on these backgrounds (a new batch of backgrounds)")
     a = ap.parse_args()
     bank = load_source_bank()
     quotes = {q["id"]: q for q in json.load(open(os.path.join(ROOT, "qa", "stress_quotes.json")))["instagram"]}
@@ -177,6 +178,10 @@ def main():
         return q
 
     cands = candidates(bank)
+    if a.backgrounds:
+        only_bg = set(a.backgrounds.split(","))
+        assert only_bg <= set(bank["backgrounds"]), f"unknown backgrounds: {only_bg - set(bank['backgrounds'])}"
+        cands = [k for k in cands if k["background"] in only_bg]
     random.Random(a.seed).shuffle(cands)
     fits = {id(k): bucket_fit(k, quotes) for k in cands}
     qual = {id(k): quality(k) for k in cands}

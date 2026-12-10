@@ -1,0 +1,38 @@
+{
+ "id": "D156",
+ "name": "stack caps, geo sun cream, League Gothic, light forest",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "stack_caps",
+ "background": "geo_sun_cream",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "leaguegothic"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "line_chars": 14,
+ "limits": {
+  "hero_words": [
+   1,
+   8
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

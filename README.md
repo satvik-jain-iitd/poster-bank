@@ -4,9 +4,9 @@ Tested design kits for Instagram quote posters and LinkedIn carousel covers. Cla
 n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
 reach the feed.
 
-Version 1.9.0 (engine 1.1.0): 835 kits (833 Instagram, 2 LinkedIn), 38 backgrounds, 32 free fonts, 10 palettes,
-8 layouts; the gate checked 24660 renders. No kit is used twice for about 659 posts (worst 5% of
-simulated runs; median 689); the target was 600 (500 posts plus 20%).
+Version 1.10.0 (engine 1.2.0): 986 kits (984 Instagram, 2 LinkedIn), 58 backgrounds, 32 free fonts, 10 palettes,
+8 layouts; the gate checked 28728 renders. No kit is used twice for about 791 posts (worst 5% of
+simulated runs; median 801); the target was 600 (500 posts plus 20%).
 
 ## How it works
 
@@ -26,10 +26,29 @@ then skips the quote and sends an alert.
 
 ## Design facts for the auditor
 
-Every Instagram render reports `design` (INSTA-6 input, audit plan A13): background kind (`paper` or `abstract`, from the
-background's `audit_kind`), fonts, quote size, letter height, text block, line count, text colour, weakest contrast and one
+Every Instagram render reports `design` (INSTA-6 input, audit plan A13): background kind (`paper`, `abstract` or `painting`,
+from the background's `audit_kind`), fonts, quote size, letter height, text block, line count, text colour, weakest contrast and one
 entry per text item. The service returns it with the poster, and INSTA-3 passes it to the audit gate, because the auditor's
 pixel reader cannot see lines of words on a textured background.
+
+## Backgrounds (`engine/bg.py`, recipes in `bank/atoms/backgrounds.json`)
+
+Every background is drawn by code from a recipe and a seed: no image files, no image model, no cost. The same recipe
+and seed always give the same picture.
+
+| Kind | Looks like | Recipes |
+|---|---|---|
+| `grunge` | dark wall with scratches and dust, optional tally marks | 14 |
+| `paper` | paper or plaster grain in one colour | 11 |
+| `orb` | a soft glow of light in one part of the poster | 8 |
+| `light_wall` | window light falling on a wall | 5 |
+| `gradient` (1.2.0) | two or three colours blending top to bottom, at an angle, or from a point; optional soft colour clouds (mesh) | 9 |
+| `paint` (1.2.0) | wide brush strokes in nearly the base colour, optional accent stroke at an edge | 5 |
+| `geo` (1.2.0) | flat-print shapes: rings, arcs, dots, stripes, a sun circle, a band | 6 |
+
+Shapes and strokes behind the words stay close to the base colour; strong colour stays at the edges, so every word
+still meets 4.5:1 against the worst pixels behind it. Engine 1.2.0 only added the three new kinds: the 38 older
+recipes draw pixel-identical (114 of 114 renders compared with 1.1.0).
 
 ## Files for n8n (`dist/`)
 
@@ -75,7 +94,8 @@ To pin a version, create a release tag on GitHub (for example `v1.0.0` on this c
 The goal set on 10 Dec 2026: no kit used twice in 500 posts, with a 20% margin. The simulation says about 700
 Instagram kits, added where the quote mix needs them (1 to 3 words at least 120 kits, hero + support at least 108).
 
-1. `python3 -m qa.generate_kits --count 150 --write` proposes kits from the existing parts: every kit passes R1 to
+1. `python3 -m qa.generate_kits --count 150 --write [--backgrounds a,b]` proposes kits (`--backgrounds` limits a batch to
+   new backgrounds) from the existing parts: every kit passes R1 to
    R12, differs from every other kit in 2 of 5 cues (R13), and fills the quote lengths with the fewest kits first.
    Pairings the gate, the review or the audit refused are rules in `bank/atoms/generator_rules.json`. Then it fits
    each new kit's word limit to the letter size it really gives (`qa/trim_limits.py`): the longest quote a kit may
@@ -105,6 +125,12 @@ size 11, weight 600, made with fontTools), and all 36 Bodoni kits were re-gated.
 INSTA-6's small-letter tip on purpose (the words around the keyword are about 50 px); they are left out of the fit.
 The 19 'weak' verdicts in batch 6 are all W17 (a caption check) on the test caption for one quote, not the poster.
 
+What batch 7 taught (11 Dec 2026): the first batch on the new code-drawn backgrounds (gradient, paint, geo). Shapes
+with a strong colour need two checks the gate cannot make: room around them (words came close to the sun circle,
+so `geo_sun_cream` now keeps text below 0.17 of the height) and colour harmony (plum fought the orange sun: rule
+G10). The 8 small-letter renders are all keyword spotlight kits (the open design question above); without them the
+share is 0%. The 17 'weak' verdicts are again W17 on one test caption (q16), not the poster.
+
 | Batch | Proposed | Gate pass | Approved now | Yield | INSTA-6 picture faults | Small letters | Short quote, small block | Median letter |
 |---|---|---|---|---|---|---|---|---|
 | 0 (hand-made) | 44 | 44 | 44 | - | 0 of 88 | 15.9% | 42.0% | 97.5 px |
@@ -114,8 +140,10 @@ The 19 'weak' verdicts in batch 6 are all W17 (a caption check) on the test capt
 | 4 | 150 | 150 | 138 | 92.0% | 0 of 276 | 0.0% | 44.2% | 106.0 px |
 | 5 | 150 | 148 | 148 | 98.7% | 0 of 296 | 0.0% | 51.7% | 103.0 px |
 | 6 | 100 | 100 | 100 | 100.0% | 0 of 200 | 0.0% | 61.0% | 107.0 px |
+| 7 (new backgrounds) | 154 | 154 | 151 | 98.1% | 0 of 302 | 5.3% (keyword spotlight only) | 36.4% | 105 px |
 
-Parts on 10 Dec 2026: 38 backgrounds, 32 fonts, 10 palettes, 8 layouts. They allow about 1,600 kits under R13.
+Parts on 11 Dec 2026: 58 backgrounds, 32 fonts, 10 palettes, 8 layouts. Batch 7 alone found 10,564 valid candidates
+on the 20 new backgrounds, so the parts allow far more kits than the bank needs.
 
 ## Variety: how many kits are enough
 

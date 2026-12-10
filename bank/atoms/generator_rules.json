@@ -109,6 +109,16 @@
     ]
    },
    "reason": "wide heavy sans fonts make stacked caps small, the same as G2 and G8 (batch 4: B84, B92, B94, B103, D70, D71, D73, D74, D75, D77, M73, M80)"
+  },
+  {
+   "id": "G10",
+   "since": "2026-12-11",
+   "source": "review batch 7",
+   "match": {
+    "background": "geo_sun_cream",
+    "palette": "light_plum"
+   },
+   "reason": "plum fights the orange sun of geo_sun_cream (D153, H186, H192)"
   }
  ],
  "_fit": "Since batch 5 every new kit is also fitted by qa/trim_limits.py: its hero word limit is lowered to the longest quote that keeps letters of 67 px or more (INSTA-6's small-letter tip line, 24 px on a 390 px phone). Measured on batch 5: on half-height orb zones, editorial center fell to 52 px at 15 words, hero support to 72 px at 7 words, editorial left to 67 px at 12 words.",

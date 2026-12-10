@@ -1,0 +1,39 @@
+{
+ "id": "C311",
+ "name": "editorial center, mesh peach, Lora, light ink",
+ "family": "C",
+ "platform": "instagram",
+ "layout": "editorial_center",
+ "background": "mesh_peach",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "lora"
+ },
+ "emphasis": "colour",
+ "decor": [
+  "glyph"
+ ],
+ "label": false,
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   4,
+   16
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

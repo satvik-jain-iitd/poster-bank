@@ -165,7 +165,157 @@ def bg_orb(w, h, b, rng):
     return img
 
 
-BACKGROUNDS = {"grunge": bg_grunge, "paper": bg_paper, "light_wall": bg_light_wall, "orb": bg_orb}
+# ------------------------------------------------------------------ added in engine 1.2.0 (11 Dec 2026)
+# Three more kinds, still drawn by code: a colour gradient, painted brush strokes, and geometric shapes.
+# Shapes or strokes that sit behind the words are kept close to the base colour (tonal); strong colour stays at the
+# edges, so every word still meets the contrast check against the worst pixels behind it.
+
+def bg_gradient(w, h, b, rng):
+    """smooth colour field. mode linear (angle in degrees: 0 = top to bottom, 90 = left to right) or radial (from
+    x, y). Optional blobs: soft colour clouds on top (a mesh gradient). Low-frequency noise ("wobble") stops banding."""
+    stops = b.get("stops", [[0.0, "#1B2540"], [1.0, "#3A1F3D"]])
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    if b.get("mode", "linear") == "radial":
+        cx, cy, r = b.get("x", 0.5) * w, b.get("y", 0.0) * h, b.get("r", 1.2) * max(w, h)
+        t = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2) / r
+    else:
+        a = math.radians(b.get("angle", 0))
+        dx, dy = math.sin(a), math.cos(a)
+        span = abs(w * dx) / 2 + abs(h * dy) / 2
+        t = ((xx - w / 2) * dx + (yy - h / 2) * dy + span) / (2 * span)
+    t = np.clip(t + (fbm(w, h, [520, 220], rng) - 0.5) * b.get("wobble", 0.06), 0, 1)
+    pos = np.array([s[0] for s in stops], np.float32)
+    cols = np.array([hexrgb(s[1]) for s in stops], np.float32)
+    arr = np.stack([np.interp(t, pos, cols[:, i]) for i in range(3)], -1)
+    img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGB")
+    if b.get("blobs"):
+        layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        for o in b["blobs"]:
+            r = o["r"] * w
+            d.ellipse([o["x"] * w - r, o["y"] * h - r, o["x"] * w + r, o["y"] * h + r], fill=hexrgb(o["colour"], o.get("alpha", 120)))
+        layer = layer.filter(ImageFilter.GaussianBlur(b.get("blur", 170)))
+        img.paste(layer, (0, 0), layer)
+    return img
+
+
+def shade(rgb, amount):
+    """amount > 0 lightens toward white, < 0 darkens toward black."""
+    c = np.array(rgb, np.float32)
+    c = c + (255 - c) * amount if amount > 0 else c * (1 + amount)
+    return tuple(int(round(v)) for v in np.clip(c, 0, 255))
+
+
+def brush(d, pts, width, colour, alpha, rng, bristles=40):
+    """one brush stroke along a path: thin bristle lines side by side, each with its own pressure and its own start
+    and end (a dry brush), so the edges are ragged and the inside shows streaks."""
+    n = len(pts)
+    normals = []
+    for i in range(n):
+        (x0, y0), (x1, y1) = pts[max(0, i - 1)], pts[min(n - 1, i + 1)]
+        L = math.hypot(x1 - x0, y1 - y0) or 1.0
+        normals.append((-(y1 - y0) / L, (x1 - x0) / L))
+    lw = max(1, int(round(width / bristles * 2.6)))
+    for j in range(bristles):
+        off = (j / max(1, bristles - 1) - 0.5) * width
+        a = int(alpha * rng.uniform(0.35, 1.0))
+        s, e = int(rng.uniform(0, 0.14) * n), n - int(rng.uniform(0, 0.18) * n)
+        line = [(pts[i][0] + normals[i][0] * (off + rng.normal(0, 1.0)), pts[i][1] + normals[i][1] * (off + rng.normal(0, 1.0)))
+                for i in range(s, e)]
+        if len(line) > 1:
+            d.line(line, fill=(*colour, a), width=lw)
+
+
+def stroke_path(x0, y0, x1, y1, bend, n=70):
+    """a gently curved path from (x0, y0) to (x1, y1); bend moves the middle sideways (share of the length)."""
+    mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+    L = math.hypot(x1 - x0, y1 - y0) or 1.0
+    cx, cy = mx - (y1 - y0) / L * bend * L, my + (x1 - x0) / L * bend * L
+    return [((1 - t) ** 2 * x0 + 2 * (1 - t) * t * cx + t ** 2 * x1, (1 - t) ** 2 * y0 + 2 * (1 - t) * t * cy + t ** 2 * y1)
+            for t in (i / (n - 1) for i in range(n))]
+
+
+def bg_paint(w, h, b, rng):
+    """a painted surface: paper, then wide tonal brush strokes in nearly the same colour (texture behind the words),
+    then optional accent strokes placed by the recipe away from the text zone."""
+    base = hexrgb(b.get("colour", "#EFE7DA"))
+    img = bg_paper(w, h, {"colour": b.get("colour", "#EFE7DA")}, rng)
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    tn = b.get("tonal", {})
+    for _ in range(int(tn.get("count", 9))):
+        y0 = rng.uniform(-0.05, 1.05) * h
+        x0, x1 = rng.uniform(-0.25, 0.1) * w, rng.uniform(0.9, 1.25) * w
+        y1 = y0 + rng.uniform(-0.18, 0.18) * h
+        width = rng.uniform(*tn.get("width", [0.10, 0.22])) * w
+        amt = rng.uniform(-1, 1) * tn.get("shift", 0.06)
+        brush(d, stroke_path(x0, y0, x1, y1, rng.uniform(-0.08, 0.08)), width, shade(base, amt), int(tn.get("alpha", 90)), rng)
+    for s in b.get("strokes", []):
+        brush(d, stroke_path(s["from"][0] * w, s["from"][1] * h, s["to"][0] * w, s["to"][1] * h, s.get("bend", 0.05)),
+              s.get("width", 0.12) * w, hexrgb(s["colour"]), int(s.get("alpha", 230)), rng, int(s.get("bristles", 48)))
+    layer = layer.filter(ImageFilter.GaussianBlur(b.get("soft", 0.8)))
+    img.paste(layer, (0, 0), layer)
+    return img
+
+
+def bg_geo(w, h, b, rng):
+    """flat-print geometry on paper: circles, rings, arcs, stripes, dots, bands. Drawn at twice the size and scaled
+    down, so edges are smooth. Positions and sizes are shares of the width (x, r) and height (y)."""
+    img = bg_paper(w, h, {"colour": b.get("colour", "#F1E9DC")}, rng)
+    S = 2
+    layer = Image.new("RGBA", (w * S, h * S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    W, H = w * S, h * S
+    for s in b.get("shapes", []):
+        t, col = s["type"], hexrgb(s.get("colour", "#000000"), int(s.get("alpha", 40)))
+        if t in ("circle", "ring", "arc"):
+            for i in range(int(s.get("count", 1))):
+                r = (s["r"] + i * s.get("step", 0.05)) * W
+                box = [s["x"] * W - r, s["y"] * H - r, s["x"] * W + r, s["y"] * H + r]
+                lw = max(1, int(s.get("width", 0.006) * W))
+                if t == "circle":
+                    d.ellipse(box, fill=col)
+                elif t == "ring":
+                    d.ellipse(box, outline=col, width=lw)
+                else:
+                    d.arc(box, s.get("start", 180), s.get("end", 360), fill=col, width=lw)
+        elif t == "band":
+            d.rectangle([s.get("x0", 0) * W, s["y0"] * H, s.get("x1", 1) * W, s["y1"] * H], fill=col)
+        elif t == "dots":
+            x0, y0, x1, y1 = s.get("region", [0, 0, 1, 1])
+            gap, r = s.get("gap", 0.04) * W, s.get("r", 0.004) * W
+            y = y0 * H + gap / 2
+            while y < y1 * H:
+                x = x0 * W + gap / 2
+                while x < x1 * W:
+                    d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+                    x += gap
+                y += gap
+        elif t == "stripes":
+            big = int(max(W, H) * 1.6)
+            st = Image.new("RGBA", (big, big), (0, 0, 0, 0))
+            sd = ImageDraw.Draw(st)
+            gap, lw = s.get("gap", 0.05) * W, max(1, s.get("width", 0.012) * W)
+            x = 0.0
+            while x < big:
+                sd.rectangle([x, 0, x + lw, big], fill=col)
+                x += gap
+            st = st.rotate(s.get("angle", 30), resample=Image.BICUBIC)
+            st = st.crop(((big - W) // 2, (big - H) // 2, (big - W) // 2 + W, (big - H) // 2 + H))
+            x0, y0, x1, y1 = s.get("region", [0, 0, 1, 1])
+            mask = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(mask).rectangle([x0 * W, y0 * H, x1 * W, y1 * H], fill=255)
+            st.putalpha(Image.fromarray(np.minimum(np.asarray(st.split()[3]), np.asarray(mask))))
+            layer.alpha_composite(st)
+    layer = layer.resize((w, h), Image.LANCZOS)
+    if b.get("blur"):
+        layer = layer.filter(ImageFilter.GaussianBlur(b["blur"]))
+    img.paste(layer, (0, 0), layer)
+    return img
+
+
+BACKGROUNDS = {"grunge": bg_grunge, "paper": bg_paper, "light_wall": bg_light_wall, "orb": bg_orb,
+               "gradient": bg_gradient, "paint": bg_paint, "geo": bg_geo}
 
 
 

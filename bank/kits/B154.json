@@ -1,0 +1,38 @@
+{
+ "id": "B154",
+ "name": "modern label, grad ember night, Archivo Black, dark gold",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "modern_label",
+ "background": "grad_ember_night",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "dark_gold",
+ "fonts": {
+  "hero": "archivoblack"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "default_label": "REMINDER",
+ "author": true,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": null,
+  "author": true,
+  "emphasis": "phrase"
+ }
+}

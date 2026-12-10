@@ -1,0 +1,43 @@
+{
+ "id": "H197",
+ "name": "hero support, grad mist, Gloock, light ink",
+ "family": "H",
+ "energy": "loud",
+ "platform": "instagram",
+ "layout": "hero_support",
+ "background": "grad_mist",
+ "zone": "full",
+ "anchor": "center",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "gloock",
+  "support": "inter"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": [
+   4,
+   22
+  ],
+  "author": false,
+  "emphasis": "phrase_or_support",
+  "support_required": true
+ }
+}
