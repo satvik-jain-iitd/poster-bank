@@ -156,6 +156,14 @@ def main(check=False, reuse=False):
         committed = open(os.path.join(DIST, "bank.json")).read()
         if committed != text:
             print("FAIL: dist/bank.json is not what the source + gate + review produce. Run python3 -m qa.build")
+            # say where, so a difference between machines (fonts, library versions) can be found from the CI log
+            old, new = json.loads(committed), json.loads(text)
+            top = sorted(k for k in set(old) | set(new) if k != "kits" and old.get(k) != new.get(k))
+            kits = sorted(k for k in set(old["kits"]) | set(new["kits"]) if old["kits"].get(k) != new["kits"].get(k))
+            print("differs at:", top, f"and {len(kits)} kits:", kits[:30])
+            for k in kits[:5]:
+                a, b = old["kits"].get(k) or {}, new["kits"].get(k) or {}
+                print(" ", k, {f: (a.get(f), b.get(f)) for f in set(a) | set(b) if a.get(f) != b.get(f)})
             return 1
         print("dist/bank.json matches the source, the gate and the review")
         return 0

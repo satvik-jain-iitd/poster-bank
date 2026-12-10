@@ -1,0 +1,4938 @@
+{
+ "reviewer": "Claude",
+ "date": "2026-12-10",
+ "engine_sha": "2fabfb3b83795147",
+ "method": "looked at every contact sheet in qa/out (4 test quotes per kit) after the gate passed",
+ "kits": {
+  "B01": {
+   "verdict": "approve",
+   "note": "Strong. Paint line now clears the bar.",
+   "fingerprint": "45e4b3d1aaa9d9a4"
+  },
+  "B02": {
+   "verdict": "approve",
+   "note": "Single words were too small at 0.25 of the width; raised the cap to 0.30.",
+   "fingerprint": "841ba6706738d227"
+  },
+  "B03": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "2957fa2eb7ea70d2"
+  },
+  "B04": {
+   "verdict": "approve",
+   "note": "Engine 1.1.0: small lines grown to 49 px caps (they hold most words), tracking 0.12; keyword still dominant.",
+   "fingerprint": "8e4ccf006056b630"
+  },
+  "B05": {
+   "verdict": "approve",
+   "note": "Marker phrase sits well under the caps.",
+   "fingerprint": "73a90a639cc9a44b"
+  },
+  "B06": {
+   "verdict": "approve",
+   "note": "Second look: switched to Oswald so it no longer looks like B01 (rule R13). A lone WHEN line on one 7-word quote; acceptable.",
+   "fingerprint": "497b0b59328a5f7f"
+  },
+  "B07": {
+   "verdict": "approve",
+   "note": "Limited to 10 words: 12-word quotes could not break cleanly.",
+   "fingerprint": "b80a487eb93105e5"
+  },
+  "B08": {
+   "verdict": "approve",
+   "note": "Cream with a rust bar (R13). Engine 1.1.0: small lines at 49 px caps.",
+   "fingerprint": "f18a28e6d157368e"
+  },
+  "B09": {
+   "verdict": "approve",
+   "note": "Navy grunge with the orange bar: same energy as B01, new colour; Bebas keeps it apart from B03.",
+   "fingerprint": "2e2664975fb83ec8"
+  },
+  "B10": {
+   "verdict": "approve",
+   "note": "Ember orb low right on near-black; text high and clear of the glow.",
+   "fingerprint": "51203db7ae6feb28"
+  },
+  "B100": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "7c4184e30bf5e4ed"
+  },
+  "B101": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "9472033917264a55"
+  },
+  "B102": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "25df5ea71ffa82cd"
+  },
+  "B104": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "48b5d30000b6d45b"
+  },
+  "B105": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "8125a38aaf88fd21"
+  },
+  "B106": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "fe2577b3969385d5"
+  },
+  "B107": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "d53645b9ef1f66d2"
+  },
+  "B108": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "45ee1879eada5572"
+  },
+  "B109": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "9b13dde26ac50673"
+  },
+  "B11": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "486e4d02704b1302"
+  },
+  "B110": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "5e1128053ba4a1f3"
+  },
+  "B111": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ed380b9b4c4d37c7"
+  },
+  "B112": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "903de0a3c3b51f1c"
+  },
+  "B113": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "8a18770c47431104"
+  },
+  "B114": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "e5383c0f3935a9e4"
+  },
+  "B115": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "21f89508ee5cb752"
+  },
+  "B116": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "a769d626c0a9e4cd"
+  },
+  "B117": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ee33409c8cd25125"
+  },
+  "B118": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "1fcf733f7a0917f6"
+  },
+  "B119": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "90ce8f2b57017558"
+  },
+  "B12": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "baccac6d0827283e"
+  },
+  "B120": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "98d03eb8417229c2"
+  },
+  "B121": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "7ffc1a1f6ffe316c"
+  },
+  "B122": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "6ce069daace83bb1"
+  },
+  "B123": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "c0011be3c7f0b2e9"
+  },
+  "B124": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "55d57e86abb11ff8"
+  },
+  "B125": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "3f5124dfa51b2d8d"
+  },
+  "B126": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "462d4b1712c22593"
+  },
+  "B127": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "181ee1dd4768fd97"
+  },
+  "B128": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "8cd5ebede3fe6aa6"
+  },
+  "B129": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "d52334124a6d1624"
+  },
+  "B13": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "1adf1fee57e14bfc"
+  },
+  "B130": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "a45f51b3352e617a"
+  },
+  "B131": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "7cba957872987e31"
+  },
+  "B132": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "d0348a13cc714b30"
+  },
+  "B133": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "b0d832bec284bb88"
+  },
+  "B134": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "132d14266dc7b458"
+  },
+  "B135": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "8944f24cb6105f22"
+  },
+  "B136": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "5511fe8a88c453d4"
+  },
+  "B137": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "d2b3eb9e13e68152"
+  },
+  "B138": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "b9fa0d269cda1e22"
+  },
+  "B139": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "9066d0875cf1a256"
+  },
+  "B140": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "02174487822b3df8"
+  },
+  "B141": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "872b00416ea0c2a4"
+  },
+  "B142": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "8d18f32fcd229815"
+  },
+  "B143": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "0c5633283e7bc853"
+  },
+  "B144": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "4992fd2710779512"
+  },
+  "B145": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "467780361e59e4fe"
+  },
+  "B146": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "aeccc6ed030085b9"
+  },
+  "B147": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "3e0532ab9e9042fc"
+  },
+  "B148": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "7c9ce51da220fc3b"
+  },
+  "B149": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "e791825b74105d6f"
+  },
+  "B150": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "ee0016fb81a3481e"
+  },
+  "B151": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "108e65d07f22513c"
+  },
+  "B152": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "ca0a2b641a239b24"
+  },
+  "B153": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "7cf433bbb5222858"
+  },
+  "B154": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "4ef0569fef28537f"
+  },
+  "B155": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "9bd4a6c08b990190"
+  },
+  "B156": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "4dfd36bddb17eb76"
+  },
+  "B157": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "c24699fe805ee594"
+  },
+  "B158": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "46195e1687d8d28f"
+  },
+  "B159": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "1309251e453f78fd"
+  },
+  "B160": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "ca42752f1b5210a0"
+  },
+  "B161": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "48d17f45053468e4"
+  },
+  "B162": {
+   "verdict": "approve",
+   "note": "Gold paint stroke with an orange accent: a little off-key, still reads well.",
+   "fingerprint": "12bb0ea03571f512"
+  },
+  "B163": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "82e488c00746f5ad"
+  },
+  "B164": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "dcc6d7441b93076e"
+  },
+  "B165": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "88b6fdea6eada828"
+  },
+  "B166": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "206bf09e36475e3e"
+  },
+  "B167": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "c1a5ea3aa28df4ce"
+  },
+  "B168": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "c067b438a453b434"
+  },
+  "B169": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "1388c4871b280c80"
+  },
+  "B17": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "495619f39161f8d1"
+  },
+  "B170": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "17e24e0bcfa80f26"
+  },
+  "B171": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "7fcbfed098a00aa5"
+  },
+  "B172": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "0e440b2370459c4f"
+  },
+  "B173": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "b2bcc091b990b3e3"
+  },
+  "B174": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "52e7d35d0a3c0aa5"
+  },
+  "B175": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "fcf96049aa42efe7"
+  },
+  "B176": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "3f9853d33aa278fa"
+  },
+  "B178": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "d4375bad287429cc"
+  },
+  "B179": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "50207d9ad8b179d6"
+  },
+  "B18": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "d5050c32a113c8cd"
+  },
+  "B180": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "3bdf21e60a8c75f2"
+  },
+  "B21": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "f5b2178b4a5a6900"
+  },
+  "B22": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "25e1a0216735a1d2"
+  },
+  "B23": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "38d5f31098191844"
+  },
+  "B24": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "129b0cadbc02fa51"
+  },
+  "B25": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "90325813b8438f6a"
+  },
+  "B26": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "708b7bed3b56d456"
+  },
+  "B27": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "386ddf5782429e2a"
+  },
+  "B28": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "af2155aba6c7e17d"
+  },
+  "B29": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c54df5cd4ec6b604"
+  },
+  "B30": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "3eb52a5039b0ce20"
+  },
+  "B31": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c1abe264420e8ac5"
+  },
+  "B32": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "66a03ea750537bd8"
+  },
+  "B33": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "43897b4249398b79"
+  },
+  "B34": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "1e7e4d886e8eb1cc"
+  },
+  "B35": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "1897d5cf690db3f4"
+  },
+  "B36": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c9c2e22d2fcd2bc7"
+  },
+  "B37": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "a24e873a22dd2251"
+  },
+  "B38": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "11ae57e8660c9e84"
+  },
+  "B39": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "fb1543eb9fe14d95"
+  },
+  "B40": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "0c88205bde178558"
+  },
+  "B41": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "b4940f2f59f2867c"
+  },
+  "B42": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "d4569834e6e35b10"
+  },
+  "B43": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "555512aec3f207e9"
+  },
+  "B44": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "5355ad42bf561001"
+  },
+  "B45": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "f2faaba69834957d"
+  },
+  "B46": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "f81cc5a0b42f0d6c"
+  },
+  "B47": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "ce6f76b9e890b278"
+  },
+  "B48": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "316fda4f8c964f1f"
+  },
+  "B49": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "496422af20f89e48"
+  },
+  "B50": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "060ac128ee367c10"
+  },
+  "B51": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "2b4f287f50fa20f5"
+  },
+  "B52": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "cd723dae84b5c361"
+  },
+  "B53": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "2411da13c93d8de7"
+  },
+  "B54": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "362397d11d411b50"
+  },
+  "B56": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "dff9d4e3dbe623c3"
+  },
+  "B57": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "b781188890d5261a"
+  },
+  "B59": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "87f357fd7ed706a2"
+  },
+  "B61": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "2e9c04ce687b36ee"
+  },
+  "B62": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "575c6c4873d6e485"
+  },
+  "B63": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "7bec6564091bce2f"
+  },
+  "B64": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "23891b74f86aff32"
+  },
+  "B65": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "f65403f1df6cf93b"
+  },
+  "B66": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "2f5addd394ae9d9b"
+  },
+  "B67": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "1cddc00401d1e10b"
+  },
+  "B68": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "acc3b0e2997ec12a"
+  },
+  "B69": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "ce26e18afec1da39"
+  },
+  "B70": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "a37957a55a5f658a"
+  },
+  "B71": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "e21e2591daa52356"
+  },
+  "B73": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "b1be272858652321"
+  },
+  "B75": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "0f8726da9f756585"
+  },
+  "B76": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "232530b5059bd51b"
+  },
+  "B77": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "2ab613a5ed36f209"
+  },
+  "B78": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "b50ef5a3d14b2209"
+  },
+  "B79": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "5d92c9c7e78a3a4d"
+  },
+  "B80": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "68fd8f9a39916a82"
+  },
+  "B81": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "40fc3346b45635a0"
+  },
+  "B82": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "9b93804eb6606a90"
+  },
+  "B83": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "14031652bb80b9a5"
+  },
+  "B85": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "88e6f9082c07ab79"
+  },
+  "B86": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "cfe3e6cdcbb3ddda"
+  },
+  "B87": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "735afa8f4dc11282"
+  },
+  "B88": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "768c302ff3418f58"
+  },
+  "B89": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "087cdf6ba981267f"
+  },
+  "B90": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "30915a010c3dd3e7"
+  },
+  "B91": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "47fc20142ebd9395"
+  },
+  "B93": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "dde5bba8b9ed312d"
+  },
+  "B95": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "d94babaef73ce664"
+  },
+  "B96": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "a05256250f8bc937"
+  },
+  "B97": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "b5868d541d4ab3ae"
+  },
+  "B98": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "42a6920733dedb79"
+  },
+  "B99": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "83922bac3a13c857"
+  },
+  "C01": {
+   "verdict": "approve",
+   "note": "Best calm kit. Light accent now #7A2410: the 4.5:1 rule holds on the darkest shadow stripe.",
+   "fingerprint": "b6ae637a8c07b4b2"
+  },
+  "C02": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "27ab18c5af76a210"
+  },
+  "C03": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "387de977f51bab4d"
+  },
+  "C04": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "cb996bd985ef6087"
+  },
+  "C05": {
+   "verdict": "approve",
+   "note": "Hero cap raised to 0.13 of the width; second look: emphasis may now sit in the support line (Habit).",
+   "fingerprint": "8fab3eb455e87bac"
+  },
+  "C06": {
+   "verdict": "approve",
+   "note": "Limited to 10 words: long quotes looked cramped above the orb.",
+   "fingerprint": "ea9c66f135b1dc5d"
+  },
+  "C07": {
+   "verdict": "approve",
+   "note": "Safe kit: handles 4 to 16 words, support and author.",
+   "fingerprint": "c28485b860ec3029"
+  },
+  "C08": {
+   "verdict": "approve",
+   "note": "Tally wall only for repetition and habit themes; support-line emphasis checked.",
+   "fingerprint": "0f722571782855f1"
+  },
+  "C09": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "e4ffa6c0dc82dae1"
+  },
+  "C10": {
+   "verdict": "approve",
+   "note": "Thin serif, elegant; support-line emphasis checked.",
+   "fingerprint": "705c2014e67feb86"
+  },
+  "C100": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "a8a36fb32496590d"
+  },
+  "C101": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "a8927e426ba233ee"
+  },
+  "C102": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "e22563c3eec27513"
+  },
+  "C103": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "3808e05478fecaaf"
+  },
+  "C104": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "8527c10edb3b2c89"
+  },
+  "C105": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "beca6c319e45b0c0"
+  },
+  "C106": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "805bb0c6cf30f65e"
+  },
+  "C107": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c981c745056383de"
+  },
+  "C108": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "6976215c0b5a83b0"
+  },
+  "C109": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "8c6e8a403eb4abc3"
+  },
+  "C11": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "7c0a51449a18404d"
+  },
+  "C110": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "28f4eff1f0fc1da8"
+  },
+  "C111": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "caa53ed9d45a5a45"
+  },
+  "C112": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "3dc10658a90451b5"
+  },
+  "C113": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "36a16c533a15d1b5"
+  },
+  "C114": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "4e4f5d9f6b0800f9"
+  },
+  "C115": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "da18a1e39dcde2b2"
+  },
+  "C116": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "1184449be2778a5c"
+  },
+  "C117": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c3776c5d10c767b2"
+  },
+  "C118": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "f5002925f5f65e3d"
+  },
+  "C119": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "56e4c6781cbaf0f9"
+  },
+  "C12": {
+   "verdict": "approve",
+   "note": "Fraunces centred on navy; orange accent reads well.",
+   "fingerprint": "47dc0f0ca78c0033"
+  },
+  "C120": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "3dbee257fd905097"
+  },
+  "C121": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "3210c7c86d3094ea"
+  },
+  "C122": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "41b6a924d1fccfb3"
+  },
+  "C123": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "71f694ba8c89cce0"
+  },
+  "C124": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "6fea918962079425"
+  },
+  "C125": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "830a3e06a8f8dfcc"
+  },
+  "C126": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "370cabecdd82b33d"
+  },
+  "C127": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "5bc68757d52bf49e"
+  },
+  "C128": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "0bde40ea202c9352"
+  },
+  "C129": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "b630ab997a9b166d"
+  },
+  "C13": {
+   "verdict": "approve",
+   "note": "Dusk window light behind Playfair italic; stripes stay soft behind the words.",
+   "fingerprint": "09bd5acdbe38cbb7"
+  },
+  "C130": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "6f5b647136efb82c"
+  },
+  "C131": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "cca31a89b1e2dc56"
+  },
+  "C132": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "b959224df894b287"
+  },
+  "C133": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "fccb775254ca92b6"
+  },
+  "C134": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "4be3181d0bb881db"
+  },
+  "C135": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "48738e4a0821bb7d"
+  },
+  "C136": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "0d5f5f14c3c18b4a"
+  },
+  "C137": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "8e8806e66225bedf"
+  },
+  "C138": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "9c96ce15a932fecb"
+  },
+  "C139": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "ec61b5a7fce9c1f4"
+  },
+  "C14": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "a3ab0f95d0cb03c4"
+  },
+  "C140": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "646cdad3d6f6976f"
+  },
+  "C141": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "bb8e34ef83ad1726"
+  },
+  "C142": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "ed9deb7e9f6d6d64"
+  },
+  "C143": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "b9717d654903496c"
+  },
+  "C144": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "bb449939069f6d1c"
+  },
+  "C145": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "9e110a9d4b9f3afe"
+  },
+  "C146": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "c41862e60c1c3664"
+  },
+  "C147": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "f78d02e6ff4c6fe0"
+  },
+  "C148": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "66fdfaf9ca9b32a5"
+  },
+  "C149": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "a20f54bd764eb301"
+  },
+  "C150": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "23ecb0d1536ba229"
+  },
+  "C151": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "edf234f0ec64acf4"
+  },
+  "C152": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "4985486a0fc2076d"
+  },
+  "C153": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "5532fc1dddf04a46"
+  },
+  "C154": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "4912d5a3a0214ab2"
+  },
+  "C155": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "051d475a7a2ffa10"
+  },
+  "C156": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "a3dac42c89961895"
+  },
+  "C157": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "1d24cac3c8fb3e1c"
+  },
+  "C158": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "61e9c9e9ba578efc"
+  },
+  "C159": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "9fb0d6cfa392f28c"
+  },
+  "C16": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "0df522f78a516b5c"
+  },
+  "C160": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "759dd6998eed6cfd"
+  },
+  "C161": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "a350713e73135ef7"
+  },
+  "C162": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "c7b01ee1f1764bb2"
+  },
+  "C163": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "dd83f14c3508b720"
+  },
+  "C164": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "85fb76b755201b39"
+  },
+  "C165": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "a70e4b2427cb3c13"
+  },
+  "C166": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "a2c0a7c6a6906000"
+  },
+  "C167": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "d27d65753955eb27"
+  },
+  "C168": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "cdedc2ec4f54f13d"
+  },
+  "C169": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "84e8d8d9232cb673"
+  },
+  "C17": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "02b4e38e85b9d7fd"
+  },
+  "C170": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "fb79d34e37ff74aa"
+  },
+  "C171": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "31ef101d98afbecc"
+  },
+  "C172": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "aec3f1b1416b9ba2"
+  },
+  "C173": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "7b18f699cdd9d67f"
+  },
+  "C174": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "302db1611271fdff"
+  },
+  "C175": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "dd1b74b396543ae4"
+  },
+  "C176": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "dfecf7445e2520cb"
+  },
+  "C177": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "4bbcec219407fec3"
+  },
+  "C178": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "89e4c7917b06d9b3"
+  },
+  "C179": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "7aae55263326f8a5"
+  },
+  "C18": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "595b6a47517f5068"
+  },
+  "C180": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "a3f182fc3193972c"
+  },
+  "C181": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "92b2d3daaba85bfc"
+  },
+  "C182": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "97ab09fe7cb301d8"
+  },
+  "C183": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "9eaa95d6f2f6b460"
+  },
+  "C184": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "c8d9e35fb4c0e195"
+  },
+  "C185": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "0de622b5b77eb9a4"
+  },
+  "C186": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "9b3ea2b61be777c7"
+  },
+  "C187": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "87cfe5eb272624c5"
+  },
+  "C188": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "d15f3a22ae785e55"
+  },
+  "C189": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "8c60a2605d32e364"
+  },
+  "C19": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "418319f5e747a1a8"
+  },
+  "C190": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "9ffdb9449a790d8f"
+  },
+  "C191": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "872970e4972e9ca4"
+  },
+  "C192": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "3cffdb3da17935e3"
+  },
+  "C193": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "9bc2682114860c39"
+  },
+  "C194": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "8275703778bb0649"
+  },
+  "C195": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "619916721e931a24"
+  },
+  "C196": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "e1b5e802f58145aa"
+  },
+  "C197": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "8a666c95efc547ca"
+  },
+  "C198": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "83dfc1f7af9d7f1e"
+  },
+  "C199": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "b28d5426632953f3"
+  },
+  "C20": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "eaac4043973232e9"
+  },
+  "C200": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "d0c3f48afae26258"
+  },
+  "C201": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "c360b266edafbc96"
+  },
+  "C202": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "3e2e4cd2c66c948d"
+  },
+  "C203": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "c8269a68d65f5316"
+  },
+  "C204": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "260812d72eed8fdd"
+  },
+  "C205": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "a1feac7a3094d04f"
+  },
+  "C206": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "2410bf4d7d28965f"
+  },
+  "C207": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "5da04c22572ddd90"
+  },
+  "C208": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "40a4eb7d9b79674f"
+  },
+  "C209": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "740575f1664024a4"
+  },
+  "C21": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "59efd523409c630a"
+  },
+  "C210": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "0b11daa9b85aad48"
+  },
+  "C211": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "5d8916b5faab4542"
+  },
+  "C212": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "6b76240b8ce27a38"
+  },
+  "C213": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "397d88ba71e1268a"
+  },
+  "C214": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "791bb9925aa73d6d"
+  },
+  "C215": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "6dc858ce304aff10"
+  },
+  "C216": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "5ec927392c6b7620"
+  },
+  "C217": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "4d5a6407ec26a4d9"
+  },
+  "C218": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "eb82aea7ab249622"
+  },
+  "C219": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "bb1769a7c348d7b2"
+  },
+  "C22": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "75507b56fd1f25f9"
+  },
+  "C220": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "869d50243d61a719"
+  },
+  "C221": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "28b9cf45190bad27"
+  },
+  "C222": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "ddb0f90cd76e621c"
+  },
+  "C223": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "cd8244416743dbb8"
+  },
+  "C224": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "2d3ea9f6d18097ab"
+  },
+  "C225": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "f471e7ca1df2c636"
+  },
+  "C226": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "d2656438d5485910"
+  },
+  "C227": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "5f1b4be4f8304252"
+  },
+  "C228": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "093d4b2af8e4ee5f"
+  },
+  "C229": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "10823874348f07d2"
+  },
+  "C230": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "d30898fc4c535aab"
+  },
+  "C231": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "a93b7deaac7858be"
+  },
+  "C232": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "07f762e8b610bfd4"
+  },
+  "C233": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "7c3658dd5f3b768e"
+  },
+  "C234": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "cff428b6222189b2"
+  },
+  "C235": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "c689511548641e6c"
+  },
+  "C236": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "5f998228dae2cf98"
+  },
+  "C237": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "92a6082ac67fc461"
+  },
+  "C238": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "25c57778b837be51"
+  },
+  "C239": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "246d83d9a9af4871"
+  },
+  "C24": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "662d58d08eb2824e"
+  },
+  "C240": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "6dd54e72b66047ef"
+  },
+  "C241": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "d693a01007ca584a"
+  },
+  "C242": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "d001cf8c2ee75cea"
+  },
+  "C243": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ec46a326ec09862d"
+  },
+  "C244": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "c8de3207576ecd34"
+  },
+  "C245": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "35e4eb0913bc5fdf"
+  },
+  "C246": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "fb009d2ca122e988"
+  },
+  "C247": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "3dc429ce2fe334b0"
+  },
+  "C248": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "e274f616c61a1b8e"
+  },
+  "C249": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "d9e011f7a2347859"
+  },
+  "C25": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "5bb012f894fe84a7"
+  },
+  "C250": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "d5155a28c2412756"
+  },
+  "C251": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "29f30166fe0300fd"
+  },
+  "C252": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "bf811fd115ae6817"
+  },
+  "C253": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "704c15afbe81803d"
+  },
+  "C254": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "af0e406e0cfa75d4"
+  },
+  "C255": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "cc9be0ab90c36de9"
+  },
+  "C256": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "90920768b3f96eca"
+  },
+  "C257": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "f87d7fbc74ada263"
+  },
+  "C258": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "bc6cecf207779c62"
+  },
+  "C259": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "2955158740292251"
+  },
+  "C26": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "e207a52d1bb08ce6"
+  },
+  "C260": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "43ba31f187f72ee3"
+  },
+  "C261": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "992ae199715fbdbe"
+  },
+  "C262": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "f1a0afc8dfa8edaf"
+  },
+  "C263": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "40b692fc3bfe93a4"
+  },
+  "C264": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "b94eefaae8b1188c"
+  },
+  "C265": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "37f06081a4eb696b"
+  },
+  "C266": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "771e6a1110a0a78f"
+  },
+  "C267": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "add044bb13f7d69e"
+  },
+  "C268": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "98d7563f4f01bd63"
+  },
+  "C269": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "1b0d6ecfce907f3e"
+  },
+  "C27": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "e4f2369d9a7db221"
+  },
+  "C270": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "2a2c62784036dcaf"
+  },
+  "C271": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "3b4a990ef7601a74"
+  },
+  "C272": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "f1743cde99e938bd"
+  },
+  "C273": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "49d3aa214e312253"
+  },
+  "C274": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "af146f171c1c6286"
+  },
+  "C275": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ed9f63283ff460b9"
+  },
+  "C276": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "087b785099a165db"
+  },
+  "C277": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "0ba22c75ec147bfd"
+  },
+  "C278": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "87f6cf9229c47058"
+  },
+  "C279": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ed2dea0f0b6da968"
+  },
+  "C28": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "9aae0ce01243f1b5"
+  },
+  "C280": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "fa1ce3b311480dc4"
+  },
+  "C281": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "03d4e09ce05aaddf"
+  },
+  "C282": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "14c398672fe10d86"
+  },
+  "C283": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "fb9a52671dfb72fa"
+  },
+  "C284": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "7070442a294bf1f8"
+  },
+  "C285": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "980fd8841c92e282"
+  },
+  "C286": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "9fbe038c83536e05"
+  },
+  "C287": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "44a2edfad7a6afd4"
+  },
+  "C288": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "ac644cf910bda512"
+  },
+  "C289": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "c013b9863916c201"
+  },
+  "C29": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "e6e5ea30d24c8b23"
+  },
+  "C290": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "63cc6cf4844d030d"
+  },
+  "C291": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "a700ac7b52d224af"
+  },
+  "C292": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "c9ec4c53b781cbdb"
+  },
+  "C293": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "744748c15ee22407"
+  },
+  "C294": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "468092c007c4196e"
+  },
+  "C295": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "1a00e348cdc358c9"
+  },
+  "C296": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "318bf79067fde885"
+  },
+  "C297": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "0f4713531aecd351"
+  },
+  "C298": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "9cd8f3456c6a04ad"
+  },
+  "C299": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "7bb7691ab110ac36"
+  },
+  "C30": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "32abdb8df002137d"
+  },
+  "C300": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "10ffecf73ba48eb9"
+  },
+  "C301": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "c957b6be11e10f63"
+  },
+  "C302": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "a38471addc141064"
+  },
+  "C303": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "1ccffe50e6b580e5"
+  },
+  "C304": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "86ee063f8c549c90"
+  },
+  "C305": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "13fbc02f74abb60b"
+  },
+  "C306": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "88a7260abe379d94"
+  },
+  "C307": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "ef56ac65dec8a353"
+  },
+  "C308": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "7d62a423813b0ee1"
+  },
+  "C309": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "5663ef5eb74589a6"
+  },
+  "C31": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "7bbcc0a55080fe35"
+  },
+  "C310": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "ed7c38df7bb97e3b"
+  },
+  "C311": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "5926cd85e440c628"
+  },
+  "C312": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "2d2d576976229351"
+  },
+  "C313": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "65e53bdcf15e9261"
+  },
+  "C314": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "75ccffae6fd1ac05"
+  },
+  "C315": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "d0fbe54374ec7e29"
+  },
+  "C316": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "36866bc2f15d6a0b"
+  },
+  "C317": {
+   "verdict": "approve",
+   "note": "Sun kit, second look: text zone now starts at 0.17, clear gap under the sun.",
+   "fingerprint": "eefed3f90154f56b"
+  },
+  "C318": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "fc86bbb4912baa90"
+  },
+  "C319": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "3ba71b2aa021cbd8"
+  },
+  "C32": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "fa39aeb190cba78b"
+  },
+  "C320": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "a29d77411b83bf8e"
+  },
+  "C321": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "a6aea668818ff775"
+  },
+  "C322": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "5f5f64f66355ce49"
+  },
+  "C323": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "6cd05540eb310244"
+  },
+  "C33": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "d406628cdb030874"
+  },
+  "C34": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "7953e4f5d5749206"
+  },
+  "C35": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "34174a4b2ed69b66"
+  },
+  "C37": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "614d1b451eecbe72"
+  },
+  "C38": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "50a4456a371d03e6"
+  },
+  "C39": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "984e54e02c3a8925"
+  },
+  "C40": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "09588fef52b16795"
+  },
+  "C41": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "4c157eb91ec9091e"
+  },
+  "C43": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "bdf8c1b2d0cb371b"
+  },
+  "C44": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "d2b31cc0aff6c43e"
+  },
+  "C46": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "cfd4db4c8383152d"
+  },
+  "C47": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "36df3d0fc0d88c02"
+  },
+  "C48": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "9eb7b748c5bd9538"
+  },
+  "C49": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "48c32ded1431a0cf"
+  },
+  "C50": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "dc8d47383578c13e"
+  },
+  "C51": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "1d44ec52db414890"
+  },
+  "C52": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "63902b0fc04eb352"
+  },
+  "C53": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "dae3b7c8d8a0b0f6"
+  },
+  "C54": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "5c5b2cf3b61a602a"
+  },
+  "C55": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "6bcb59ca6161797e"
+  },
+  "C56": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "7471b93161631791"
+  },
+  "C57": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "2a4a9aa987631bae"
+  },
+  "C58": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "411502cc819f5f96"
+  },
+  "C59": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "a80df5d1a112bb62"
+  },
+  "C60": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "868409bd9f18d714"
+  },
+  "C61": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "9f23f1c9b679106d"
+  },
+  "C62": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "0ad02146705a9e23"
+  },
+  "C64": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "a4465818ad628a02"
+  },
+  "C65": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "e9edb37e3a9cd4d2"
+  },
+  "C66": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "685b0b230cda8568"
+  },
+  "C67": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "329bb9bea47ac72c"
+  },
+  "C69": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "261e2430f58570aa"
+  },
+  "C70": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "91e31b8b011194c3"
+  },
+  "C71": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "f9b4a44930f70af6"
+  },
+  "C72": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "868a2e2767a32636"
+  },
+  "C73": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "ef8d3b2b73793276"
+  },
+  "C74": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "cb6ce5e33b83eff4"
+  },
+  "C76": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "4961ca3db3b83df5"
+  },
+  "C78": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "7a01dea1d7cecfac"
+  },
+  "C79": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "1a024f57d3a386ee"
+  },
+  "C80": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "6ec81bcad185bb44"
+  },
+  "C81": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "914f70657a852de5"
+  },
+  "C82": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "12911e53bb096164"
+  },
+  "C83": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "0fe78258abf78430"
+  },
+  "C84": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "65b3c17c702825ca"
+  },
+  "C85": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "aaf6a61972bc3ab1"
+  },
+  "C86": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "346e8d0afe9605d5"
+  },
+  "C87": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "5dfbcffa84eb91e8"
+  },
+  "C88": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "99aca00ddf3ee77d"
+  },
+  "C89": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "b7ecf98eaed27f9e"
+  },
+  "C90": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "dacf9cd04022231f"
+  },
+  "C91": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "e706de050b2b7026"
+  },
+  "C92": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "5ed36975d2f5f40c"
+  },
+  "C93": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "2d2d44d2aed86517"
+  },
+  "C94": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "d6a28eca2c2650ae"
+  },
+  "C95": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "b416b0f0262727c3"
+  },
+  "C96": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "6e814ae6c30c50f2"
+  },
+  "C97": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "599816e3093f009c"
+  },
+  "C98": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "5e57e6cb8c4dff58"
+  },
+  "C99": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "2cbefa049362e14a"
+  },
+  "D01": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "bba149a92131ea24"
+  },
+  "D02": {
+   "verdict": "approve",
+   "note": "Second look: Bricolage Grotesque replaces Archivo Black so it no longer looks like D01 (rule R13).",
+   "fingerprint": "cc9f872901180ff5"
+  },
+  "D03": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "3e03bb0e97f21c41"
+  },
+  "D04": {
+   "verdict": "approve",
+   "note": "Keywords up to 10 letters in Archivo Black; small lines at 49 px caps.",
+   "fingerprint": "f74a9fa826b717d4"
+  },
+  "D05": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "e6216378c1dfba6f"
+  },
+  "D06": {
+   "verdict": "approve",
+   "note": "Cool stone paper with a rust Anton keyword; small lines at 49 px caps.",
+   "fingerprint": "1634497eed67f110"
+  },
+  "D07": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "c55a946ae3ea0f5c"
+  },
+  "D08": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "cfaeac03bcce28b4"
+  },
+  "D10": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "0c8c6582c2c78d2f"
+  },
+  "D100": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "456a3980dc6be225"
+  },
+  "D101": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "08763edc70863094"
+  },
+  "D102": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "67eb5c43ae086bf2"
+  },
+  "D103": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "53a1a88338c2bd39"
+  },
+  "D104": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "4ed446cb108a2424"
+  },
+  "D105": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "47550bfa95d64f9e"
+  },
+  "D106": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "5cf14bac07fff4cf"
+  },
+  "D107": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "b4277e8a057d5b27"
+  },
+  "D108": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "bff1320b9232b56d"
+  },
+  "D109": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "91f892e0c4f93fe7"
+  },
+  "D11": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "8e9fdaaf77af77de"
+  },
+  "D110": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "1e252b86c74d2cec"
+  },
+  "D111": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "af753411e4d79c91"
+  },
+  "D112": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "788a9b34e0b2ad2f"
+  },
+  "D113": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "c857788bf7314e00"
+  },
+  "D114": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "a2fc5af45715eb26"
+  },
+  "D115": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "b146f62af1def493"
+  },
+  "D116": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "4a000ac6af1318ee"
+  },
+  "D117": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "321f2c383b9b2312"
+  },
+  "D118": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "dd59e3d1db11231a"
+  },
+  "D119": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "5395e17e8a77d7b4"
+  },
+  "D12": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "27f97293266498ef"
+  },
+  "D120": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "a613d7f14e15ddde"
+  },
+  "D121": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "2bd4cb99c1d35fb1"
+  },
+  "D122": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "81bd596e1c76a16d"
+  },
+  "D123": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "42093f91812380d0"
+  },
+  "D124": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "2ed09aa08f6b0752"
+  },
+  "D125": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "fee2b3fc56498690"
+  },
+  "D126": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "8c4230c02fc4a11d"
+  },
+  "D127": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "5fc83b8ba2f3f910"
+  },
+  "D128": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "9d58b280e325dada"
+  },
+  "D129": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "f1811301cec76746"
+  },
+  "D13": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "6eb3793c279a6b3c"
+  },
+  "D130": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "6dc0c52c9618c56f"
+  },
+  "D131": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "d8e13fff74386af6"
+  },
+  "D132": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "708822a71870bd04"
+  },
+  "D133": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "9e04f164c475cdc7"
+  },
+  "D134": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "d728867520ff4c4d"
+  },
+  "D135": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "e3ef2efcd85779e3"
+  },
+  "D136": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "85e2dded2fc80d57"
+  },
+  "D137": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "14bf5b131385d8a3"
+  },
+  "D138": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "4309b7f44507ad5e"
+  },
+  "D139": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "b57fe21024a6a5f6"
+  },
+  "D14": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "a39abcb26db8371c"
+  },
+  "D140": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "4ec47bebdc77d4f4"
+  },
+  "D141": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "91715bcde1c293e4"
+  },
+  "D142": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "d12a1e68603fda63"
+  },
+  "D143": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "95a9fc46cabe89d2"
+  },
+  "D144": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "1734e7d46290728f"
+  },
+  "D145": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "fc8b9a9607d97d48"
+  },
+  "D146": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "e1cb73914902aaff"
+  },
+  "D147": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "d8e74abb9e71697a"
+  },
+  "D148": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "3566885ea250905a"
+  },
+  "D149": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "1e28cac671e0adcc"
+  },
+  "D150": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "98071260cd1b69f8"
+  },
+  "D151": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "a7c73f3ddd6bc193"
+  },
+  "D152": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "500cb9db2e2aeee4"
+  },
+  "D154": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "29603cf24fecf8b1"
+  },
+  "D155": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "6f8deb2fdffb13ef"
+  },
+  "D156": {
+   "verdict": "approve",
+   "note": "Sun kit, second look: text zone now starts at 0.17, clear gap under the sun.",
+   "fingerprint": "9972f27fb66d7bc1"
+  },
+  "D157": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "6b9d65f30a80ea4c"
+  },
+  "D158": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "2d8bb32747dbccef"
+  },
+  "D159": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "459bbbeb0cf0a69b"
+  },
+  "D16": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "3c816563c841452a"
+  },
+  "D160": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "76cc74880c1d4ec8"
+  },
+  "D161": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "3eb208511252c34a"
+  },
+  "D162": {
+   "verdict": "approve",
+   "note": "Sun kit, second look: text zone now starts at 0.17, clear gap under the sun.",
+   "fingerprint": "a861b503b30e2b9e"
+  },
+  "D163": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "4b35dca128a9f210"
+  },
+  "D164": {
+   "verdict": "approve",
+   "note": "Sun kit, second look: text zone now starts at 0.17, clear gap under the sun.",
+   "fingerprint": "946ab4c463a00a54"
+  },
+  "D165": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "8f9fa9971cbacc9a"
+  },
+  "D166": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "455090cb5216e9f4"
+  },
+  "D167": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "3741aa59ecf5fb2f"
+  },
+  "D168": {
+   "verdict": "approve",
+   "note": "Sun kit, second look: text zone now starts at 0.17, clear gap under the sun.",
+   "fingerprint": "7c354a987822e049"
+  },
+  "D169": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "0535f8c2a5219280"
+  },
+  "D170": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "bef39b48148e2ef1"
+  },
+  "D171": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "e8ea2ff303e16a80"
+  },
+  "D173": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "234767493bd20e08"
+  },
+  "D18": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "d297d3bdcc87be2d"
+  },
+  "D19": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "94f9bd10dacdbca3"
+  },
+  "D20": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "bd35ba1477a59713"
+  },
+  "D21": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "fbd33ac7812040a0"
+  },
+  "D22": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "2bd235de933762df"
+  },
+  "D23": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "f8e73381e90add74"
+  },
+  "D24": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "83857cd68ea15e7c"
+  },
+  "D25": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "1b0e16e8c70795bc"
+  },
+  "D26": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "f5b705c86a363071"
+  },
+  "D27": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "eaa734b2010093a1"
+  },
+  "D28": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "99461a02a72e1ff2"
+  },
+  "D29": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "89cf5be9451413cf"
+  },
+  "D30": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "7b6c1ff8184f9508"
+  },
+  "D31": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "12529bbbe16fc4c4"
+  },
+  "D32": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "77fa53f72cbcd70a"
+  },
+  "D33": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "de0ba1baafaf22f1"
+  },
+  "D34": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "9cc47d2e3f6f94c0"
+  },
+  "D35": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "78add15e6e1b596e"
+  },
+  "D36": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "4e3e29976e6445e0"
+  },
+  "D37": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "47173c2540eda3cd"
+  },
+  "D38": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "bca820c665dbdf8d"
+  },
+  "D39": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "6809467598600e5e"
+  },
+  "D41": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "704da2791e55b3b2"
+  },
+  "D42": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "7d039633d0908ded"
+  },
+  "D43": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "e3762a6be977c3f9"
+  },
+  "D44": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "9c8c02965e42cd27"
+  },
+  "D45": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "83a7054a9428e873"
+  },
+  "D46": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "be64acbd0d8ade1d"
+  },
+  "D47": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "35d768948e97ffcf"
+  },
+  "D48": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "4ff6f518d6f69936"
+  },
+  "D49": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "489df13b4faa66d1"
+  },
+  "D50": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "ee19a2ae69287ed8"
+  },
+  "D51": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "62e0ce65e6999683"
+  },
+  "D52": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "60e5bd72835cafb8"
+  },
+  "D53": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "13e669159eb934ed"
+  },
+  "D54": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "e035986cd5581d09"
+  },
+  "D55": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "219d7d9423cfa910"
+  },
+  "D57": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "23f35268b5cefac8"
+  },
+  "D59": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "a841f3d39c8abeed"
+  },
+  "D60": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "913f3f18ead5e49a"
+  },
+  "D61": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "c87d2e420cf4b741"
+  },
+  "D62": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "6a90a830a7c1d511"
+  },
+  "D63": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "4ad31639691c9150"
+  },
+  "D64": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "fbd87bac67ad632a"
+  },
+  "D65": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "e3ff039f63e8953d"
+  },
+  "D66": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "16c95d403c68094f"
+  },
+  "D67": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "185521c639ac05e7"
+  },
+  "D69": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "9292e2bfd65aa07c"
+  },
+  "D72": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "2ce8dd5d520f5832"
+  },
+  "D76": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "eb08c24c9e7c3a24"
+  },
+  "D78": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "20d60cd6c25664b7"
+  },
+  "D79": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "38c35938fd86fe1a"
+  },
+  "D80": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "0a81d62a703df31b"
+  },
+  "D81": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "32b624eceb6d2409"
+  },
+  "D82": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "dc390cb17ddaf565"
+  },
+  "D83": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "2a0d74b1951cf275"
+  },
+  "D84": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "18f6c7400c311cfa"
+  },
+  "D85": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "0d40466995998c35"
+  },
+  "D86": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "53cf3f6cc134b9be"
+  },
+  "D87": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "4159f5757adc1e94"
+  },
+  "D88": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "855940ff6c3ea76e"
+  },
+  "D89": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "9df6d99237aa7956"
+  },
+  "D90": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "50b963c433a7fd5d"
+  },
+  "D91": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "126465c885d0541a"
+  },
+  "D92": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "09daa60e2c65ac49"
+  },
+  "D93": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "c96960b44ec57005"
+  },
+  "D94": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "357c8f1576d75c10"
+  },
+  "D95": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "6580cf571bde4577"
+  },
+  "D96": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "4706849eb0eaae2f"
+  },
+  "D97": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "1ab9cffb31ec46b9"
+  },
+  "D98": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ae496dc73d1f9a00"
+  },
+  "D99": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "1a68e7b4d373ae4e"
+  },
+  "E01": {
+   "verdict": "approve",
+   "note": "Long quotes (11 to 22 words) at 22 characters a line; 21 words still fit above the handle.",
+   "fingerprint": "ca21fd30bc020cc4"
+  },
+  "E02": {
+   "verdict": "approve",
+   "note": "Centred long quote, text high, orb low.",
+   "fingerprint": "5dd0af71925e0f88"
+  },
+  "E03": {
+   "verdict": "approve",
+   "note": "Playfair italic emphasis on plaster; calm and readable at 21 words.",
+   "fingerprint": "bb39bd17098a7458"
+  },
+  "E04": {
+   "verdict": "approve",
+   "note": "Emphasis in a black mark: cream on orange is 3.5:1 and INSTA-6 wants 4.5:1 for every text.",
+   "fingerprint": "36e38de626007a68"
+  },
+  "H01": {
+   "verdict": "approve",
+   "note": "Archivo Black on grunge: strong, support line reads at phone size.",
+   "fingerprint": "1fa72a79ab215d82"
+  },
+  "H02": {
+   "verdict": "approve",
+   "note": "Anton on hot paper. Support emphasis bold black, hero emphasis in a black mark.",
+   "fingerprint": "81568aa921bad79a"
+  },
+  "H03": {
+   "verdict": "approve",
+   "note": "Bricolage on hot grunge; close to H02 in colour, the typeface keeps them apart.",
+   "fingerprint": "a4b39ad71b474cb7"
+  },
+  "H04": {
+   "verdict": "approve",
+   "note": "Text sits low, clear of the orb.",
+   "fingerprint": "a527a26591d0ed86"
+  },
+  "H05": {
+   "verdict": "approve",
+   "note": "Text sits high, clear of the orb.",
+   "fingerprint": "d9fc6174ecefbfa3"
+  },
+  "H07": {
+   "verdict": "approve",
+   "note": "DM Serif hero and support on stone; universal themes, calm.",
+   "fingerprint": "8f0e293836eada1a"
+  },
+  "H08": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "4523cf426571c71f"
+  },
+  "H09": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "137b6c7a9ec54c47"
+  },
+  "H10": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "8b1cc4db967f81e0"
+  },
+  "H100": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "912336e1e824f190"
+  },
+  "H101": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "33eb13a6c3019639"
+  },
+  "H102": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "cd9958fba2fe303a"
+  },
+  "H103": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "6040601f73909ee0"
+  },
+  "H104": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "fa69cf0b938d7cde"
+  },
+  "H105": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "b638a1f14013b8e7"
+  },
+  "H106": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "3c9cfa2540b5b117"
+  },
+  "H107": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "485dcaa87013afb0"
+  },
+  "H108": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "2db522a5c7250d0d"
+  },
+  "H109": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "57594ae7d30c3ac4"
+  },
+  "H11": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "bf3a15f15db49571"
+  },
+  "H110": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "3bfcf7b9c65122d7"
+  },
+  "H111": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "877f115fe25f194f"
+  },
+  "H112": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "1355f1650123b982"
+  },
+  "H113": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "6a5d6950f2280529"
+  },
+  "H114": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "da142686a619c01d"
+  },
+  "H115": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "9b9399f0e9ad489c"
+  },
+  "H116": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "560d37208149443e"
+  },
+  "H117": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "b9b86465e86879ac"
+  },
+  "H118": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "743d7137ebbe7434"
+  },
+  "H119": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "2efa4d4c913b876f"
+  },
+  "H120": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "b098db44c0714d67"
+  },
+  "H121": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "5faeab4a1854d854"
+  },
+  "H122": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "c0eee00c1da046e8"
+  },
+  "H123": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "dfd88665287bb724"
+  },
+  "H124": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "8ed544a5e9975a49"
+  },
+  "H125": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "74f9f806939c0d3e"
+  },
+  "H126": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "6f1001f8c95b8d04"
+  },
+  "H127": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "47198e714dfb1cdb"
+  },
+  "H128": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "298b9e0f6654fa87"
+  },
+  "H129": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ab1cc7cd1cc119aa"
+  },
+  "H13": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "b4e589a827490fdb"
+  },
+  "H130": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ae63c925915f205a"
+  },
+  "H131": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "b44d15f22141d681"
+  },
+  "H132": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "283973d8fda40370"
+  },
+  "H133": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "a95c4c69352e670f"
+  },
+  "H134": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "d2b6412948d1a1a4"
+  },
+  "H135": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "493b2f26000ee9fc"
+  },
+  "H136": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "48f23e40873eac43"
+  },
+  "H137": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "99d0f5ef05360202"
+  },
+  "H138": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "98e273f679158248"
+  },
+  "H139": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ef211832c235ba46"
+  },
+  "H140": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "b352d8055dacf838"
+  },
+  "H141": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "9766f317f41cb782"
+  },
+  "H142": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "29626059a20d8d42"
+  },
+  "H143": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "b43bfdfe2a46cd99"
+  },
+  "H144": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "1b176d6e8ba3cd2c"
+  },
+  "H145": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "b01dc2de9b7195c6"
+  },
+  "H146": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "3635725031aaa4ad"
+  },
+  "H147": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "7654fd4fb6436ead"
+  },
+  "H148": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "731d6fca3ef8ee6d"
+  },
+  "H149": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "84da54d459dca624"
+  },
+  "H15": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "82bef593cfa0c864"
+  },
+  "H150": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "2523779e5d9e6755"
+  },
+  "H151": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "f4bc5f5947ae559b"
+  },
+  "H152": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "2fbe5aad0d2b33d3"
+  },
+  "H153": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "aeea4e7c4df5e207"
+  },
+  "H154": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "52b516e86fd247ab"
+  },
+  "H155": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "95eec13e2bd9688f"
+  },
+  "H156": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "afce1d5bdecac7e2"
+  },
+  "H157": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "54487c2dfad41195"
+  },
+  "H158": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "97a6fa8d52966858"
+  },
+  "H159": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "924919c0a6da9ab1"
+  },
+  "H16": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "94a764a9d30d9264"
+  },
+  "H160": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "41a951ca5dce8e32"
+  },
+  "H161": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "72ccac6be3daf719"
+  },
+  "H162": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "be3c2d6ddd3ea3bb"
+  },
+  "H163": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "30a0f742baf64cab"
+  },
+  "H164": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "085267a8c81caa63"
+  },
+  "H165": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "8a634fb1240fd0c4"
+  },
+  "H166": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "6a9bfabfffc786fd"
+  },
+  "H167": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "41651d3dd1d8027b"
+  },
+  "H168": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "b215b2e8ea8dbb59"
+  },
+  "H169": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "0fcc1e67f2e27742"
+  },
+  "H17": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "2b12d64c275fcfdb"
+  },
+  "H170": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "9202e0c4ffa5d0a9"
+  },
+  "H171": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "a68aafa4ab80c5f7"
+  },
+  "H172": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "1cdece32501fb71c"
+  },
+  "H173": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "96e889cdb1ec5bcd"
+  },
+  "H174": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "7fabf40526724073"
+  },
+  "H175": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "ad01738e0ef8c66f"
+  },
+  "H176": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "6929ac6382c81818"
+  },
+  "H177": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "7def6a2ecb195538"
+  },
+  "H178": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "313f771c84171296"
+  },
+  "H179": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "fac34d05562996a8"
+  },
+  "H180": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "87b3c85918deb42d"
+  },
+  "H181": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "00672e9ddcd718a5"
+  },
+  "H182": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "a373ac7cfa1b9485"
+  },
+  "H183": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "26aa66b6ab3a9583"
+  },
+  "H184": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "36b155bc73b8a27a"
+  },
+  "H185": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "9c67bfe1b85c4ab9"
+  },
+  "H187": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "90f3404404d4d154"
+  },
+  "H188": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "8aff89a13fb8a680"
+  },
+  "H189": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "25b25668e17ae9f9"
+  },
+  "H19": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "1c9eb6c49c7931c5"
+  },
+  "H190": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "e51274d89b5878d3"
+  },
+  "H191": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "65eda3bf4884733b"
+  },
+  "H193": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "5cbd0d50275c95f7"
+  },
+  "H194": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "0e1dcf9f2fb8c313"
+  },
+  "H195": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "ecb030bf7e7f81bc"
+  },
+  "H196": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "516dde5284198328"
+  },
+  "H197": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "118d774406dc1473"
+  },
+  "H198": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "d680f7a1a7dbcbc0"
+  },
+  "H199": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "947b14bb2962033a"
+  },
+  "H20": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "024f625baa2640e3"
+  },
+  "H200": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "607d9c51b34fe385"
+  },
+  "H201": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "09900e25724e50e4"
+  },
+  "H202": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "4dc5b2d882a217cf"
+  },
+  "H203": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "7540564218149eaf"
+  },
+  "H204": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "1472ef390aa0eb41"
+  },
+  "H205": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "39875d93d565f17d"
+  },
+  "H206": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "483d4fc21032dc8e"
+  },
+  "H207": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "989b501a9293fd15"
+  },
+  "H208": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "ecdc9304c6e1bbe7"
+  },
+  "H209": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "83dda59727020355"
+  },
+  "H21": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "5101aa521cba1506"
+  },
+  "H210": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "f99980b3c002733f"
+  },
+  "H211": {
+   "verdict": "approve",
+   "note": "Sun kit, second look: text zone now starts at 0.17, clear gap under the sun.",
+   "fingerprint": "cff378151132011e"
+  },
+  "H212": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "e05a0834564e9b4f"
+  },
+  "H213": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "08734e782c6b5bfa"
+  },
+  "H214": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "8441a792a3bbb92a"
+  },
+  "H215": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "74bc78cf772a1b6d"
+  },
+  "H216": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "22cc572cc4fdc1db"
+  },
+  "H217": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "70c47996c37f048d"
+  },
+  "H218": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "c16dff8bfd53a04c"
+  },
+  "H219": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "48f8b1e565aa8997"
+  },
+  "H22": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "803ee4e15683b89c"
+  },
+  "H220": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "6dbfd23fa8fff7a1"
+  },
+  "H221": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "f1f18d291e0aa20f"
+  },
+  "H222": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "1140d25d003c62bd"
+  },
+  "H223": {
+   "verdict": "approve",
+   "note": "Sun kit, second look: text zone now starts at 0.17, clear gap under the sun.",
+   "fingerprint": "c2803a09448979d9"
+  },
+  "H224": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "e2cb7680ded13fe4"
+  },
+  "H225": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "006f3ac0f47eeb92"
+  },
+  "H226": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "e43dcba3efae003f"
+  },
+  "H227": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "b3ee399d50f8178f"
+  },
+  "H228": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "4da3e707c755905d"
+  },
+  "H229": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "32c1490a0cd8bae9"
+  },
+  "H230": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "4c8fcf76b70affd3"
+  },
+  "H231": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "ff01915dfc59556f"
+  },
+  "H232": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "67c1fd835b0e9e82"
+  },
+  "H24": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "253a50d4d918d289"
+  },
+  "H25": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "7e6c43028b8975c7"
+  },
+  "H26": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "9def58d7b413434f"
+  },
+  "H27": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "01b52ef94bda4123"
+  },
+  "H28": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "45508a093d308982"
+  },
+  "H29": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "529b2d43e340af94"
+  },
+  "H30": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "99ec50d5c6aa8959"
+  },
+  "H31": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "4f62156cae829200"
+  },
+  "H32": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "9e3252f521a94b93"
+  },
+  "H33": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "a3ec5284a529a282"
+  },
+  "H34": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "d1bba7ca313ccca0"
+  },
+  "H35": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c8b3a74e5148f8ef"
+  },
+  "H36": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "76fa9de207944df0"
+  },
+  "H37": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "cea604ca5a252003"
+  },
+  "H38": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "b404f72104346743"
+  },
+  "H39": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "3ca9d9da386b2b39"
+  },
+  "H40": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "6710fd516bf2f6fc"
+  },
+  "H41": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "9d38c19f7f8fe723"
+  },
+  "H42": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "324004b7ccfbe94e"
+  },
+  "H43": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "63ae5077a70433fc"
+  },
+  "H44": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "304d9c9606cc841b"
+  },
+  "H45": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "4c413519cd814455"
+  },
+  "H46": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "7d5f83adee22d6f5"
+  },
+  "H47": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "9a1d8e956de3364f"
+  },
+  "H48": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "d35d2fa209aaa829"
+  },
+  "H49": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "779933ac1a9648bc"
+  },
+  "H50": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "23f2ce02ed10f419"
+  },
+  "H51": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "3d47575bddeeb985"
+  },
+  "H52": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "0127ce392655f84a"
+  },
+  "H53": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "be1cdf9fac898071"
+  },
+  "H54": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "b6d74b434a9db639"
+  },
+  "H55": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "26de65ff040b5846"
+  },
+  "H56": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "57943328b986fbbd"
+  },
+  "H57": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "e1a16a2d6e91d1b6"
+  },
+  "H58": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "1223874a56324e1c"
+  },
+  "H59": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "4e050ff4baf63d6e"
+  },
+  "H60": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "5ee20fc82d174973"
+  },
+  "H61": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "53c155317a933e5c"
+  },
+  "H62": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "76aae23e66f7bfd8"
+  },
+  "H63": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "895c2c0fedd4b0b0"
+  },
+  "H64": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "0663547b93a475dd"
+  },
+  "H65": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "3c566ea0050947e6"
+  },
+  "H66": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "2176a4636895be8a"
+  },
+  "H67": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "cd93a3c8a52a7de4"
+  },
+  "H68": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "da29bf8bae5167b6"
+  },
+  "H69": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "9f4d10736e71e3e4"
+  },
+  "H70": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "da738840a6bafc5e"
+  },
+  "H71": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "68c22ebf292813eb"
+  },
+  "H72": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "cfbc84c6feb0634e"
+  },
+  "H73": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "631f3136635e00a0"
+  },
+  "H74": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "ee5a89800a5193cc"
+  },
+  "H75": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "25ed6ed076ebc802"
+  },
+  "H76": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "7776f183594eb802"
+  },
+  "H77": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "ac7d59db59e83cb7"
+  },
+  "H78": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "887815d2f86a36cb"
+  },
+  "H79": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "592e2d29dbf639f0"
+  },
+  "H80": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "59dda25665088cd0"
+  },
+  "H81": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "17d62e5e1cc2e46e"
+  },
+  "H82": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "babd9ab122d66e3e"
+  },
+  "H83": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "582880eeee459925"
+  },
+  "H84": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "669b9334c8e5b819"
+  },
+  "H85": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "acb65ae2574bd9eb"
+  },
+  "H86": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "764ce08909f07d3f"
+  },
+  "H87": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "d10dadd3c7715ae8"
+  },
+  "H88": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "a4fcf0fa26d085a5"
+  },
+  "H89": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "d40b3427732f577b"
+  },
+  "H90": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "21236b2901e2e83b"
+  },
+  "H91": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "ca7605f5af924113"
+  },
+  "H92": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "fa7f6c4e42b2deec"
+  },
+  "H93": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "93e81a15825779fb"
+  },
+  "H94": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "d7cd9235ccd2f038"
+  },
+  "H95": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "118ab2574e84015d"
+  },
+  "H96": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "b5ac3fa4374a5b9c"
+  },
+  "H97": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "d6971e878ffdb3ac"
+  },
+  "H98": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "ed986f6a99426c90"
+  },
+  "H99": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "84aecb3bbb98a6e1"
+  },
+  "L01": {
+   "verdict": "approve",
+   "note": "Centred after review; a top-anchored hook left 60% empty.",
+   "fingerprint": "c429b826f41880b5"
+  },
+  "L02": {
+   "verdict": "approve",
+   "note": "Centred after review.",
+   "fingerprint": "457e6754c8a08946"
+  },
+  "M01": {
+   "verdict": "approve",
+   "note": "Black bar with cream text: cream on orange is only 3.3:1, so hot kits emphasise with a bar.",
+   "fingerprint": "67cc55149ab4e50f"
+  },
+  "M02": {
+   "verdict": "approve",
+   "note": "Script word now black: cream script on orange was 3.5:1.",
+   "fingerprint": "2a14680a8df9bada"
+  },
+  "M03": {
+   "verdict": "approve",
+   "note": "Light-speck texture keeps black small text at 4.5:1; small lines at 49 px caps.",
+   "fingerprint": "67a89c90bf9d5221"
+  },
+  "M04": {
+   "verdict": "approve",
+   "note": "Emphasis in a black mark with cream words (4.5:1 rule).",
+   "fingerprint": "3f1420d7a0615bfa"
+  },
+  "M05": {
+   "verdict": "approve",
+   "note": "Marked loud. Emphasis in a black mark; the mark covers descenders and keeps clear of the next line.",
+   "fingerprint": "4c93521fa9a8f2ae"
+  },
+  "M07": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "502b651c9240a01c"
+  },
+  "M09": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "07e44b9cbcbbab2c"
+  },
+  "M10": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "98b14f557dee7211"
+  },
+  "M100": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "fa33c20d9bb7b5cf"
+  },
+  "M101": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "87a47c30372bfc53"
+  },
+  "M102": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "8af880e99df161aa"
+  },
+  "M103": {
+   "verdict": "approve",
+   "note": "Abril marks sit close to the next line on 9-word quotes; still clear.",
+   "fingerprint": "9394da3c9c3b1c64"
+  },
+  "M104": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "c01814f47e2ebc3e"
+  },
+  "M105": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "a69b736653f85ea1"
+  },
+  "M106": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "c3509f54becbbd32"
+  },
+  "M107": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "448b5edb689ae72d"
+  },
+  "M108": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "f78ae162ca026829"
+  },
+  "M109": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "5a1d955d5cd61e31"
+  },
+  "M11": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "318e97fa922ce55a"
+  },
+  "M110": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "8db6f099db135493"
+  },
+  "M111": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "f32a2aeac5debae1"
+  },
+  "M112": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "2127c8e95df9af39"
+  },
+  "M113": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "6072b58812b921cc"
+  },
+  "M114": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "4839e7fb747f4ba4"
+  },
+  "M115": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "19aa28f6fbaa10bb"
+  },
+  "M116": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "495d1e6f24298c6b"
+  },
+  "M117": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "7cdd65c4813afbea"
+  },
+  "M118": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "ca76796ff76bba80"
+  },
+  "M119": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "87da8979997205c0"
+  },
+  "M120": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "777cb723f61c35af"
+  },
+  "M121": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "ab1cd710c6e5026b"
+  },
+  "M122": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "f9d8851a9abd8506"
+  },
+  "M123": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "64860291fed58c6d"
+  },
+  "M124": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "103a920e107d2e51"
+  },
+  "M125": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "3e62cd97ea29fe43"
+  },
+  "M126": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "0529a9c9c3a0faa4"
+  },
+  "M127": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "cdb915effacaae6b"
+  },
+  "M128": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "9513bde530580b83"
+  },
+  "M129": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "de0b2fdb7ff52fee"
+  },
+  "M13": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "6940040f281dbdd3"
+  },
+  "M130": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "bdcd497bd6003255"
+  },
+  "M131": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "5796962e6ff08062"
+  },
+  "M132": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "5b14586cd31a7f90"
+  },
+  "M135": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "819cc673ee457a87"
+  },
+  "M136": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "01e1bfe8e58c0868"
+  },
+  "M137": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "68134f72f31b0eb3"
+  },
+  "M138": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "946f2e25e715c07a"
+  },
+  "M14": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "b538c75b9a5cb317"
+  },
+  "M16": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "717350631067b944"
+  },
+  "M17": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "906ce431a92361a5"
+  },
+  "M18": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "1afe51e2841d2a1e"
+  },
+  "M20": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "5a8230a9ea7b8c10"
+  },
+  "M21": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "3da4a1467a457c5f"
+  },
+  "M22": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "23fa71af6448addd"
+  },
+  "M25": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "f5ba77121caa0328"
+  },
+  "M26": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "46cfd1b926561baf"
+  },
+  "M27": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "1943e2e64e8ac3e7"
+  },
+  "M30": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "81d0c5cec40ba28a"
+  },
+  "M31": {
+   "verdict": "approve",
+   "note": "generated batch 1, contact sheet looked at",
+   "fingerprint": "5251ef348b2b1309"
+  },
+  "M32": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "6de97999628c76a7"
+  },
+  "M33": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c7260950ba73d4a0"
+  },
+  "M34": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "22f4b80bc67e77fc"
+  },
+  "M35": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "2a2a350de70f7e02"
+  },
+  "M36": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "8fa8f3eedd4d2041"
+  },
+  "M37": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c67f21a0177fa1c0"
+  },
+  "M38": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "b1876c026c224d84"
+  },
+  "M39": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "6a5bfc74037ab2ef"
+  },
+  "M40": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "5539b1881e736192"
+  },
+  "M41": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "23fe07bedba39abc"
+  },
+  "M42": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "e9fd8aeb9371a66f"
+  },
+  "M43": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "0b4b721266b01d84"
+  },
+  "M44": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "c79301da0d64c5f8"
+  },
+  "M45": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "0152dfb52aa60994"
+  },
+  "M46": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "555e3c31d4a90845"
+  },
+  "M47": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "e4eabc189ed8a9cd"
+  },
+  "M48": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "42320966a4ee3989"
+  },
+  "M49": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "9d29914ac988784b"
+  },
+  "M50": {
+   "verdict": "approve",
+   "note": "generated batch 2, contact sheet looked at",
+   "fingerprint": "41b01a9ed5e54d92"
+  },
+  "M54": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "6abecef9c66451a5"
+  },
+  "M55": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "431b0ca2a12f3a90"
+  },
+  "M56": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "0d67c0b4797bff49"
+  },
+  "M57": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "2f6bc09096c225e8"
+  },
+  "M58": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "6cd39871219c4c67"
+  },
+  "M59": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "76d32996246a34f0"
+  },
+  "M60": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "74e4ba205580a702"
+  },
+  "M61": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "b9c494302665b426"
+  },
+  "M62": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "ae828d018a41e2dd"
+  },
+  "M64": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "b8b77115dad563d4"
+  },
+  "M66": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "21f70427b6b1a9e4"
+  },
+  "M67": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "387ba122d0f57c2d"
+  },
+  "M68": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "fe8496a762829c0d"
+  },
+  "M69": {
+   "verdict": "approve",
+   "note": "generated batch 3, contact sheet looked at",
+   "fingerprint": "50269224909b7b2f"
+  },
+  "M70": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "1d96d06700266c36"
+  },
+  "M71": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "612f916d53c0154b"
+  },
+  "M72": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "1e58af0ba568bb72"
+  },
+  "M74": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "8ec3a1b6e95d2c4b"
+  },
+  "M75": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "f6b99f1ebb743f19"
+  },
+  "M76": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "02152db448314a6c"
+  },
+  "M77": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "8a544e45beb3e7df"
+  },
+  "M78": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "c6662a15a220d018"
+  },
+  "M79": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "9f931f76a57a7255"
+  },
+  "M81": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "d4b11d3ffaf2690c"
+  },
+  "M82": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "aab6d3691fc03972"
+  },
+  "M83": {
+   "verdict": "approve",
+   "note": "generated batch 4, contact sheet looked at",
+   "fingerprint": "0d6dde07fc1f1330"
+  },
+  "M84": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "3ee527edf8427444"
+  },
+  "M85": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "7b3d0344923a96dc"
+  },
+  "M86": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "e696157b3cc3ea79"
+  },
+  "M87": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "c9447cd267236c4e"
+  },
+  "M88": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "86796b0e45cf6f6f"
+  },
+  "M89": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "d622f8d51bcc0c89"
+  },
+  "M90": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "ced55bcf9f5f6c2d"
+  },
+  "M91": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "f5a8b2ddcc84b6ec"
+  },
+  "M92": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "7334e38b77ebf413"
+  },
+  "M93": {
+   "verdict": "approve",
+   "note": "generated batch 5, contact sheet looked at",
+   "fingerprint": "0d0f5a13d27e328b"
+  },
+  "M96": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "e8a065ec1a1ee6cf"
+  },
+  "M97": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "657e434a57d35830"
+  },
+  "M98": {
+   "verdict": "approve",
+   "note": "generated batch 6, contact sheet looked at",
+   "fingerprint": "61d43229ffb38ad9"
+  },
+  "M99": {
+   "verdict": "approve",
+   "note": "generated batch 7 (new background kinds), contact sheet looked at",
+   "fingerprint": "8b5f7d050d670d79"
+  }
+ }
+}

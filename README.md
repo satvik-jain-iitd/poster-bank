@@ -130,6 +130,10 @@ with a strong colour need two checks the gate cannot make: room around them (wor
 so `geo_sun_cream` now keeps text below 0.17 of the height) and colour harmony (plum fought the orange sun: rule
 G10). The 8 small-letter renders are all keyword spotlight kits (the open design question above); without them the
 share is 0%. The 17 'weak' verdicts are again W17 on one test caption (q16), not the poster.
+Also found: CI failed for bank 1.9.0 because `tools/fetch_fonts.py` saved Bodoni's variable font under the name of
+the fixed text instance, so CI (and the n8n box) drew Bodoni differently from the reviewed renders. The fetcher now
+makes the instance itself (`instance` in `fonts.json`) and remakes a fixed file that is still variable; the made file
+draws pixel-identical to the reviewed one. `qa.build --check` now names the kits that differ.
 
 | Batch | Proposed | Gate pass | Approved now | Yield | INSTA-6 picture faults | Small letters | Short quote, small block | Median letter |
 |---|---|---|---|---|---|---|---|---|

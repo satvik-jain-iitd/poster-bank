@@ -263,7 +263,11 @@
   "src_italic": "ofl/bodonimoda/BodoniModa-Italic%5Bopsz,wght%5D.ttf",
   "weight": 600,
   "personality": "high contrast, fashion, elegant",
-  "made_from": "fixed instance of the variable font (src, src_italic) at optical size 11 and weight 600: python3 -m fontTools.varLib.instancer <src> opsz=11 wght=600. The engine picked optical size from the pixel size (size/4, up to 96), which on a 1080 px poster gives hairlines so thin that 't' and 'e' lose their bars on a phone ('matters' read as 'mallers'). Found in the batch 6 review, 10 Dec 2026."
+  "made_from": "fixed instance of the variable font (src, src_italic) at optical size 11 and weight 600: python3 -m fontTools.varLib.instancer <src> opsz=11 wght=600. The engine picked optical size from the pixel size (size/4, up to 96), which on a 1080 px poster gives hairlines so thin that 't' and 'e' lose their bars on a phone ('matters' read as 'mallers'). Found in the batch 6 review, 10 Dec 2026.",
+  "instance": {
+   "opsz": 11,
+   "wght": 600
+  }
  },
  "baskerville": {
   "name": "Libre Baskerville",
