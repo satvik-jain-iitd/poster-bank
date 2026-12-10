@@ -56,5 +56,8 @@ for (const day of ['2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13']) {
     assert.notStrictEqual(bank.kits[c.kit_id].background, bank.kits.C11.background, `${day}: ${c.kit_id} repeats the last background`);
   }
   assert.ok(pick.rotation_level < 4, `${day}: background rule must hold while other kits fit`); n++;
+  // and the next post does not reuse the last post's typeface while a kit with another one fits (dry run 1054738)
+  const top = bank.kits[pick.candidates[0].kit_id];
+  assert.notStrictEqual(top.fonts.hero, bank.kits.C11.fonts.hero, `${day}: ${top.id} reuses the last hero font`); n++;
 }
 console.log(`selector tests: ${n} checks passed (${fixture.length} eligibility pairs compared with Python)`);

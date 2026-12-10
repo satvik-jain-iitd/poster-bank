@@ -68,10 +68,11 @@ const MOOD_ENERGY = { defiant: 'loud', urgent: 'loud', proud: 'loud', playful: '
 
 function kitFonts(kit) { return Object.values(kit.fonts).filter(f => f !== 'inter'); }
 
-// Rotation rules, weakest first. Level n switches off the first n rules, so the rule a viewer notices most
+// Rotation rules, weakest first (energy, family, font, background). Level n switches off the first n rules, so the rule a viewer notices most
 // (the same background twice in a row) is the last to go. Level 4 also halves the kit window.
 // (10 Dec 2026: before, level 2 dropped the background rule while the weaker energy rule stayed on, so a quote
-// that only calm kits fit repeated the last post's background. Found in INSTA-3 dry run 1054599.)
+// that only calm kits fit repeated the last post's background. Found in INSTA-3 dry run 1054599. Font is kept longer
+// than family because a viewer sees the typeface first: dry run 1054738 had one font on all three posters.)
 const MAX_LEVEL = 4;
 
 function rotationOk(kit, recent, rot, level) {
@@ -84,13 +85,13 @@ function rotationOk(kit, recent, rot, level) {
     if (kit.energy === 'loud' && energies.length === 2 && energies.every(e => e === 'loud')) return 'three loud in a row';
   }
   if (level < 2) {
-    const used = new Set(recent.slice(0, rot.no_font_in_last_posts).flatMap(r => r.fonts || []));
-    if (kitFonts(kit).some(f => used.has(f))) return 'font used in the last 3 posts';
-  }
-  if (level < 3) {
     if (last && last.family === kit.family) return 'same family as the last post';
     const week = recent.filter(r => r.days_ago === undefined || r.days_ago < 7);
     if (week.filter(r => r.family === kit.family).length >= rot.max_family_in_7_days) return 'family used 3 times this week';
+  }
+  if (level < 3) {
+    const used = new Set(recent.slice(0, rot.no_font_in_last_posts).flatMap(r => r.fonts || []));
+    if (kitFonts(kit).some(f => used.has(f))) return 'font used in the last 3 posts';
   }
   if (level < 4 && recent.slice(0, rot.no_background_in_last_posts || 0).some(r => r.background === kit.background))
     return 'background used in the last posts';
