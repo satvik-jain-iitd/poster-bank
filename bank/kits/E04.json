@@ -1,0 +1,38 @@
+{
+ "platform": "instagram",
+ "zone": "full",
+ "anchor": "center",
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "id": "E04",
+ "name": "Hot paper long quote",
+ "family": "C",
+ "layout": "editorial_left",
+ "background": "hot_paper",
+ "palette": "hot",
+ "fonts": {
+  "hero": "fraunces"
+ },
+ "line_chars": 22,
+ "limits": {
+  "hero_words": [
+   11,
+   22
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "phrase"
+ }
+}

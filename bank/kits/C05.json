@@ -2,6 +2,7 @@
  "id": "C05",
  "name": "Cream hero and support",
  "family": "C",
+ "energy": "calm",
  "platform": "instagram",
  "layout": "hero_support",
  "background": "paper_cream",

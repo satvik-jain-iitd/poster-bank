@@ -2,6 +2,7 @@
  "id": "C10",
  "name": "Plaster hero and support",
  "family": "C",
+ "energy": "calm",
  "platform": "instagram",
  "layout": "hero_support",
  "background": "plaster_dark",

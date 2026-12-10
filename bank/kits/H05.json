@@ -1,0 +1,43 @@
+{
+ "platform": "instagram",
+ "zone": "top",
+ "anchor": "center",
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "id": "H05",
+ "name": "Orb high bold and support",
+ "family": "D",
+ "energy": "loud",
+ "layout": "hero_support",
+ "background": "orb_bottom",
+ "palette": "light",
+ "fonts": {
+  "hero": "archivoblack",
+  "support": "dmsans"
+ },
+ "limits": {
+  "hero_words": [
+   3,
+   10
+  ],
+  "support_words": [
+   4,
+   22
+  ],
+  "author": false,
+  "emphasis": "phrase_or_support",
+  "support_required": true
+ }
+}

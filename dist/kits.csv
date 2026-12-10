@@ -23,6 +23,15 @@ D02,"Orb below, Bricolage label",instagram,D,loud,light,modern_label,orb_bottom,
 D03,"Cream stack, bar",instagram,D,loud,light,stack_caps,paper_cream,light,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,6.01,previews/D03.jpg
 D04,"Cream keyword, heavy",instagram,D,loud,light,keyword_spotlight,paper_cream,light,archivoblack,,colour,universal,2,10,,no,word,11|23|37,8,4.79,previews/D04.jpg
 D05,Cream brush note,instagram,D,loud,light,marker,paper_cream,light,bebas,kaushan,script,universal,3,8,,no,suffix,11|23|37,8,4.75,previews/D05.jpg
+E01,Orb low long quote,instagram,C,calm,light,editorial_left,orb_top,light,fraunces,,colour,universal,11,22,,no,phrase,11|23|37,4,4.88,previews/E01.jpg
+E02,"Orb high long quote, centred",instagram,C,calm,light,editorial_center,orb_bottom,light,fraunces,,colour,universal,11,22,,no,phrase,11|23|37,4,4.96,previews/E02.jpg
+E03,Plaster long quote,instagram,C,calm,dark,editorial_left,plaster_dark,dark,playfair,,italic,universal,11,22,,no,phrase,11|23|37,4,4.16,previews/E03.jpg
+E04,Hot paper long quote,instagram,C,calm,hot,editorial_left,hot_paper,hot,fraunces,,colour,universal,11,22,,no,phrase,11|23|37,4,3.33,previews/E04.jpg
+H01,Grunge bold hero and support,instagram,B,loud,dark,hero_support,grunge_dark,dark,archivoblack,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,4.82,previews/H01.jpg
+H02,Hot paper caps and support,instagram,M,loud,hot,hero_support,hot_paper,hot,anton,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,3.39,previews/H02.jpg
+H03,Hot grunge grotesque and support,instagram,M,loud,hot,hero_support,hot_grunge,hot,bricolage,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,3.39,previews/H03.jpg
+H04,Orb low grotesque and support,instagram,D,loud,light,hero_support,orb_top,light,bricolage,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.15,previews/H04.jpg
+H05,Orb high bold and support,instagram,D,loud,light,hero_support,orb_bottom,light,archivoblack,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.15,previews/H05.jpg
 L01,"LinkedIn cover, plaster serif",linkedin,L,both,dark,li_cover,plaster_dark,dark,dmserif,,italic,universal,4,12,,no,phrase,11|23|37,3,4.58,previews/L01.jpg
 L02,"LinkedIn cover, cream heavy",linkedin,L,both,light,li_cover,paper_cream,light,archivoblack,,colour,universal,4,12,,no,phrase,11|23|37,3,4.69,previews/L02.jpg
 M01,"Hot stack, black bar",instagram,M,loud,hot,stack_caps,hot_paper,hot,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,4.69,previews/M01.jpg

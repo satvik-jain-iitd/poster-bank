@@ -2,6 +2,7 @@
  "id": "C08",
  "name": "Tally wall, hero and support",
  "family": "C",
+ "energy": "calm",
  "platform": "instagram",
  "layout": "hero_support",
  "background": "tally_wall",

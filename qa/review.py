@@ -45,6 +45,17 @@ VERDICTS = {
     "M03": ("approve", "Texture made of light specks so black small text keeps 4.5:1."),
     "M04": ("approve", ""),
     "M05": ("approve", "Marked loud: the saturated colour carries it."),
+    # 10 Dec 2026, round 3: hero_support opened to heavy and condensed-caps heroes (energy both). C05, C08, C10 re-checked:
+    # unchanged renders, energy now set on the kit (calm).
+    "H01": ("approve", "Archivo Black on grunge: strong, support line reads at phone size."),
+    "H02": ("approve", "Anton on hot paper. Support emphasis is bold black (accent_small), hero emphasis cream."),
+    "H03": ("approve", "Bricolage on hot grunge; close to H02 in colour, the typeface keeps them apart."),
+    "H04": ("approve", "Text sits low, clear of the orb."),
+    "H05": ("approve", "Text sits high, clear of the orb."),
+    "E01": ("approve", "Long quotes (11 to 22 words) at 22 characters a line; 21 words still fit above the handle."),
+    "E02": ("approve", "Centred long quote, text high, orb low."),
+    "E03": ("approve", "Playfair italic emphasis on plaster; calm and readable at 21 words."),
+    "E04": ("approve", "Cream emphasis on orange is large text only (3.3:1, passes the 3:1 large-text rule)."),
 }
 
 

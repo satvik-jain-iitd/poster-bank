@@ -1,0 +1,38 @@
+{
+ "platform": "instagram",
+ "zone": "bottom",
+ "anchor": "center",
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "id": "E01",
+ "name": "Orb low long quote",
+ "family": "C",
+ "layout": "editorial_left",
+ "background": "orb_top",
+ "palette": "light",
+ "fonts": {
+  "hero": "fraunces"
+ },
+ "line_chars": 22,
+ "limits": {
+  "hero_words": [
+   11,
+   22
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "phrase"
+ }
+}

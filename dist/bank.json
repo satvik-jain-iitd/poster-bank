@@ -1034,7 +1034,7 @@
    ],
    "tone": "light",
    "verified": {
-    "fingerprint": "b96c5b8677885acf",
+    "fingerprint": "f0bfd14dc276de98",
     "min_contrast": 4.8,
     "renders": 15,
     "test_quotes": 5
@@ -1185,7 +1185,7 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "83455470090f364a",
+    "fingerprint": "b6b914b880dcc788",
     "min_contrast": 5.09,
     "renders": 15,
     "test_quotes": 5
@@ -1284,7 +1284,7 @@
    ],
    "tone": "dark",
    "verified": {
-    "fingerprint": "e3d497aa4c3d0acb",
+    "fingerprint": "3a5f4b802d8f4dd0",
     "min_contrast": 4.48,
     "renders": 15,
     "test_quotes": 5
@@ -1579,6 +1579,449 @@
     "test_quotes": 8
    },
    "zone": "full"
+  },
+  "E01": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "E01",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase",
+    "hero_words": [
+     11,
+     22
+    ],
+    "support_words": null
+   },
+   "line_chars": 22,
+   "name": "Orb low long quote",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/E01.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "99ac5691cafa554b",
+    "min_contrast": 4.88,
+    "renders": 12,
+    "test_quotes": 4
+   },
+   "zone": "bottom"
+  },
+  "E02": {
+   "align": "center",
+   "anchor": "center",
+   "author": false,
+   "background": "orb_bottom",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "E02",
+   "label": false,
+   "layout": "editorial_center",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase",
+    "hero_words": [
+     11,
+     22
+    ],
+    "support_words": null
+   },
+   "line_chars": 22,
+   "name": "Orb high long quote, centred",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/E02.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "18bc1274cb3ae84a",
+    "min_contrast": 4.96,
+    "renders": 12,
+    "test_quotes": 4
+   },
+   "zone": "top"
+  },
+  "E03": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "plaster_dark",
+   "decor": [],
+   "emphasis": "italic",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "playfair"
+   },
+   "id": "E03",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase",
+    "hero_words": [
+     11,
+     22
+    ],
+    "support_words": null
+   },
+   "line_chars": 22,
+   "name": "Plaster long quote",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/E03.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "5fbaaaa339923aa8",
+    "min_contrast": 4.16,
+    "renders": 12,
+    "test_quotes": 4
+   },
+   "zone": "full"
+  },
+  "E04": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "C",
+   "fonts": {
+    "hero": "fraunces"
+   },
+   "id": "E04",
+   "label": false,
+   "layout": "editorial_left",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase",
+    "hero_words": [
+     11,
+     22
+    ],
+    "support_words": null
+   },
+   "line_chars": 22,
+   "name": "Hot paper long quote",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/E04.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "0a49f60ab35e2c76",
+    "min_contrast": 3.33,
+    "renders": 12,
+    "test_quotes": 4
+   },
+   "zone": "full"
+  },
+  "H01": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "grunge_dark",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "B",
+   "fonts": {
+    "hero": "archivoblack",
+    "support": "inter"
+   },
+   "id": "H01",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "Grunge bold hero and support",
+   "palette": "dark",
+   "platform": "instagram",
+   "preview": "previews/H01.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "dark",
+   "verified": {
+    "fingerprint": "a66da82e62ed7957",
+    "min_contrast": 4.82,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H02": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_paper",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "anton",
+    "support": "inter"
+   },
+   "id": "H02",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "Hot paper caps and support",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/H02.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "d97ae1257b4be26b",
+    "min_contrast": 3.39,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H03": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "hot_grunge",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "M",
+   "fonts": {
+    "hero": "bricolage",
+    "support": "dmsans"
+   },
+   "id": "H03",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "Hot grunge grotesque and support",
+   "palette": "hot",
+   "platform": "instagram",
+   "preview": "previews/H03.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "hot",
+   "verified": {
+    "fingerprint": "4441f54b0f1b65dc",
+    "min_contrast": 3.39,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "full"
+  },
+  "H04": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "orb_top",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "bricolage",
+    "support": "inter"
+   },
+   "id": "H04",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "Orb low grotesque and support",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/H04.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "561290ca9815d7d8",
+    "min_contrast": 5.15,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "bottom"
+  },
+  "H05": {
+   "align": "left",
+   "anchor": "center",
+   "author": false,
+   "background": "orb_bottom",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "loud",
+   "family": "D",
+   "fonts": {
+    "hero": "archivoblack",
+    "support": "dmsans"
+   },
+   "id": "H05",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     10
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "Orb high bold and support",
+   "palette": "light",
+   "platform": "instagram",
+   "preview": "previews/H05.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "fe709d1a3ebd40c5",
+    "min_contrast": 5.15,
+    "renders": 15,
+    "test_quotes": 5
+   },
+   "zone": "top"
   },
   "L01": {
    "align": "center",
@@ -1951,9 +2394,11 @@
    "emphasis": [
     "colour"
    ],
-   "energy": "calm",
+   "energy": "both",
    "font_classes": [
-    "serif"
+    "serif",
+    "heavy",
+    "condensed_caps"
    ],
    "line_chars": 15,
    "lines": [
@@ -2089,7 +2534,7 @@
    "tone": "light"
   }
  },
- "review": "2026-12-10_r2.json",
+ "review": "2026-12-10_r3.json",
  "rotation": {
   "max_family_in_7_days": 3,
   "never_calm_in_a_row": 2,
@@ -2109,7 +2554,7 @@
   ]
  },
  "schema": 1,
- "version": "1.0.0",
+ "version": "1.1.0",
  "vocab": {
   "energies": [
    "loud",

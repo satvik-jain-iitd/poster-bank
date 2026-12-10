@@ -264,6 +264,42 @@
     "consistency",
     "repetition"
    ]
+  },
+  {
+   "id": "q22",
+   "hero": "The person who keeps showing up on the hard days becomes the person everyone thought was just lucky.",
+   "emphasis_candidates": [
+    "showing up",
+    "just lucky."
+   ],
+   "themes": [
+    "consistency",
+    "discipline"
+   ]
+  },
+  {
+   "id": "q23",
+   "hero": "You will never feel completely ready, so start before you are ready and let the work teach you the rest.",
+   "emphasis_candidates": [
+    "start before you are ready",
+    "the work"
+   ],
+   "themes": [
+    "start",
+    "action"
+   ]
+  },
+  {
+   "id": "q24",
+   "hero": "Every small promise you keep to yourself quietly adds up, until one day keeping your word feels as natural as breathing.",
+   "emphasis_candidates": [
+    "keeping your word",
+    "small promise"
+   ],
+   "themes": [
+    "self_respect",
+    "habit"
+   ]
   }
  ],
  "linkedin": [

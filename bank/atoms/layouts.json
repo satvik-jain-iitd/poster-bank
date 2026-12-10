@@ -104,9 +104,11 @@
   "min_size": 0.062
  },
  "hero_support": {
-  "energy": "calm",
+  "energy": "both",
   "font_classes": [
-   "serif"
+   "serif",
+   "heavy",
+   "condensed_caps"
   ],
   "emphasis": [
    "colour"

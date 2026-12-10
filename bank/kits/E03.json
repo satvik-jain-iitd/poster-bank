@@ -1,0 +1,38 @@
+{
+ "platform": "instagram",
+ "zone": "full",
+ "anchor": "center",
+ "emphasis": "italic",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "left",
+ "id": "E03",
+ "name": "Plaster long quote",
+ "family": "C",
+ "layout": "editorial_left",
+ "background": "plaster_dark",
+ "palette": "dark",
+ "fonts": {
+  "hero": "playfair"
+ },
+ "line_chars": 22,
+ "limits": {
+  "hero_words": [
+   11,
+   22
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "phrase"
+ }
+}
