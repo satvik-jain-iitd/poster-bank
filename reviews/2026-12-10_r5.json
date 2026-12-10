@@ -1,0 +1,238 @@
+{
+ "reviewer": "Claude",
+ "date": "2026-12-10",
+ "engine_sha": "cb21534e8bf383ee",
+ "method": "looked at every contact sheet in qa/out (4 test quotes per kit) after the gate passed",
+ "kits": {
+  "B01": {
+   "verdict": "approve",
+   "note": "Strong. Paint line now clears the bar.",
+   "fingerprint": "077f937d2a9d6c9b"
+  },
+  "B02": {
+   "verdict": "approve",
+   "note": "Single words were too small at 0.25 of the width; raised the cap to 0.30.",
+   "fingerprint": "7e3dc3f44f162f15"
+  },
+  "B03": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "dc50aadf6af425d6"
+  },
+  "B04": {
+   "verdict": "approve",
+   "note": "Engine 1.1.0: small lines grown to 49 px caps (they hold most words), tracking 0.12; keyword still dominant.",
+   "fingerprint": "87f94daeda3ecae5"
+  },
+  "B05": {
+   "verdict": "approve",
+   "note": "Marker phrase sits well under the caps.",
+   "fingerprint": "4859706d1875eb7c"
+  },
+  "B06": {
+   "verdict": "approve",
+   "note": "Second look: switched to Oswald so it no longer looks like B01 (rule R13). A lone WHEN line on one 7-word quote; acceptable.",
+   "fingerprint": "3d605988135e03bf"
+  },
+  "B07": {
+   "verdict": "approve",
+   "note": "Limited to 10 words: 12-word quotes could not break cleanly.",
+   "fingerprint": "7090ffb3a2085b4f"
+  },
+  "B08": {
+   "verdict": "approve",
+   "note": "Cream with a rust bar (R13). Engine 1.1.0: small lines at 49 px caps.",
+   "fingerprint": "3b3b5e86a9681d3c"
+  },
+  "B09": {
+   "verdict": "approve",
+   "note": "Navy grunge with the orange bar: same energy as B01, new colour; Bebas keeps it apart from B03.",
+   "fingerprint": "e62719990179308a"
+  },
+  "B10": {
+   "verdict": "approve",
+   "note": "Ember orb low right on near-black; text high and clear of the glow.",
+   "fingerprint": "7306bbff2361c3a8"
+  },
+  "C01": {
+   "verdict": "approve",
+   "note": "Best calm kit. Light accent now #7A2410: the 4.5:1 rule holds on the darkest shadow stripe.",
+   "fingerprint": "1b1598e5dc2993e9"
+  },
+  "C02": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "614dbc85474889fa"
+  },
+  "C03": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "d7fed25d3266ee95"
+  },
+  "C04": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "9270c668088ce281"
+  },
+  "C05": {
+   "verdict": "approve",
+   "note": "Hero cap raised to 0.13 of the width; second look: emphasis may now sit in the support line (Habit).",
+   "fingerprint": "6a24822ba54d9f88"
+  },
+  "C06": {
+   "verdict": "approve",
+   "note": "Limited to 10 words: long quotes looked cramped above the orb.",
+   "fingerprint": "30f7d251a83444f8"
+  },
+  "C07": {
+   "verdict": "approve",
+   "note": "Safe kit: handles 4 to 16 words, support and author.",
+   "fingerprint": "29d140c878046716"
+  },
+  "C08": {
+   "verdict": "approve",
+   "note": "Tally wall only for repetition and habit themes; support-line emphasis checked.",
+   "fingerprint": "28180202095ef0ce"
+  },
+  "C09": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "482ec5a469c9bce6"
+  },
+  "C10": {
+   "verdict": "approve",
+   "note": "Thin serif, elegant; support-line emphasis checked.",
+   "fingerprint": "6dc9482c52260aa8"
+  },
+  "C11": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "28a6f34d0d533807"
+  },
+  "C12": {
+   "verdict": "approve",
+   "note": "Fraunces centred on navy; orange accent reads well.",
+   "fingerprint": "f844856821f7e16a"
+  },
+  "C13": {
+   "verdict": "approve",
+   "note": "Dusk window light behind Playfair italic; stripes stay soft behind the words.",
+   "fingerprint": "8983cc9f3c250c41"
+  },
+  "D01": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "6c829eef8a01a825"
+  },
+  "D02": {
+   "verdict": "approve",
+   "note": "Second look: Bricolage Grotesque replaces Archivo Black so it no longer looks like D01 (rule R13).",
+   "fingerprint": "188e51b43fa5e8a6"
+  },
+  "D03": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "3c138d86520018c9"
+  },
+  "D04": {
+   "verdict": "approve",
+   "note": "Keywords up to 10 letters in Archivo Black; small lines at 49 px caps.",
+   "fingerprint": "20b2dfcfe61e36d2"
+  },
+  "D05": {
+   "verdict": "approve",
+   "note": "",
+   "fingerprint": "d37a6eac3276dcec"
+  },
+  "D06": {
+   "verdict": "approve",
+   "note": "Cool stone paper with a rust Anton keyword; small lines at 49 px caps.",
+   "fingerprint": "5904e82181d2f130"
+  },
+  "E01": {
+   "verdict": "approve",
+   "note": "Long quotes (11 to 22 words) at 22 characters a line; 21 words still fit above the handle.",
+   "fingerprint": "07c4c2e00c148a69"
+  },
+  "E02": {
+   "verdict": "approve",
+   "note": "Centred long quote, text high, orb low.",
+   "fingerprint": "542cd8220faa95ff"
+  },
+  "E03": {
+   "verdict": "approve",
+   "note": "Playfair italic emphasis on plaster; calm and readable at 21 words.",
+   "fingerprint": "05a1e5821c6c9f1c"
+  },
+  "E04": {
+   "verdict": "approve",
+   "note": "Emphasis in a black mark: cream on orange is 3.5:1 and INSTA-6 wants 4.5:1 for every text.",
+   "fingerprint": "32fef92b85380901"
+  },
+  "H01": {
+   "verdict": "approve",
+   "note": "Archivo Black on grunge: strong, support line reads at phone size.",
+   "fingerprint": "dfaa672984b5623b"
+  },
+  "H02": {
+   "verdict": "approve",
+   "note": "Anton on hot paper. Support emphasis bold black, hero emphasis in a black mark.",
+   "fingerprint": "0516ee9a6b5c5efb"
+  },
+  "H03": {
+   "verdict": "approve",
+   "note": "Bricolage on hot grunge; close to H02 in colour, the typeface keeps them apart.",
+   "fingerprint": "9399373e0277faab"
+  },
+  "H04": {
+   "verdict": "approve",
+   "note": "Text sits low, clear of the orb.",
+   "fingerprint": "139ba05a7690c7aa"
+  },
+  "H05": {
+   "verdict": "approve",
+   "note": "Text sits high, clear of the orb.",
+   "fingerprint": "33de8aa4c92929fd"
+  },
+  "H07": {
+   "verdict": "approve",
+   "note": "DM Serif hero and support on stone; universal themes, calm.",
+   "fingerprint": "1a44dcf1bc0fbb42"
+  },
+  "L01": {
+   "verdict": "approve",
+   "note": "Centred after review; a top-anchored hook left 60% empty.",
+   "fingerprint": "ef6b75936bb36104"
+  },
+  "L02": {
+   "verdict": "approve",
+   "note": "Centred after review.",
+   "fingerprint": "296c34f74876d7f4"
+  },
+  "M01": {
+   "verdict": "approve",
+   "note": "Black bar with cream text: cream on orange is only 3.3:1, so hot kits emphasise with a bar.",
+   "fingerprint": "12576b2264c6ce81"
+  },
+  "M02": {
+   "verdict": "approve",
+   "note": "Script word now black: cream script on orange was 3.5:1.",
+   "fingerprint": "b5b6334f75e5985c"
+  },
+  "M03": {
+   "verdict": "approve",
+   "note": "Light-speck texture keeps black small text at 4.5:1; small lines at 49 px caps.",
+   "fingerprint": "e05881a4b6212495"
+  },
+  "M04": {
+   "verdict": "approve",
+   "note": "Emphasis in a black mark with cream words (4.5:1 rule).",
+   "fingerprint": "0bf61eeb624a3caa"
+  },
+  "M05": {
+   "verdict": "approve",
+   "note": "Marked loud. Emphasis in a black mark; the mark covers descenders and keeps clear of the next line.",
+   "fingerprint": "6499ac742d158f5e"
+  }
+ }
+}

@@ -56,6 +56,14 @@ VERDICTS = {
     # line), design facts in the report. Light accent #7A2410, dark accent #FF8A4C, hot emphasis in a black mark.
     # Looked at all 8 contact sheets again: every kit approved; hero_support takes one more hero line before growing
     # the support, keyword_spotlight's small lines are bigger, marks checked close up.
+    # 10 Dec 2026, round 5: four new backgrounds made from existing kinds (params only, engine unchanged): navy_grunge,
+    # orb_ember_dark, window_dusk, stone_paper. Six kits on them, each sheet looked at: all approved.
+    "B09": ("approve", "Navy grunge with the orange bar: same energy as B01, new colour; Bebas keeps it apart from B03."),
+    "B10": ("approve", "Ember orb low right on near-black; text high and clear of the glow."),
+    "C12": ("approve", "Fraunces centred on navy; orange accent reads well."),
+    "C13": ("approve", "Dusk window light behind Playfair italic; stripes stay soft behind the words."),
+    "D06": ("approve", "Cool stone paper with a rust Anton keyword; small lines at 49 px caps."),
+    "H07": ("approve", "DM Serif hero and support on stone; universal themes, calm."),
     "E01": ("approve", "Long quotes (11 to 22 words) at 22 characters a line; 21 words still fit above the handle."),
     "E02": ("approve", "Centred long quote, text high, orb low."),
     "E03": ("approve", "Playfair italic emphasis on plaster; calm and readable at 21 words."),

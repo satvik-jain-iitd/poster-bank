@@ -4,8 +4,8 @@ Tested design kits for Instagram quote posters and LinkedIn carousel covers. Cla
 n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
 reach the feed.
 
-Version 1.0.0: 31 kits (29 Instagram, 2 LinkedIn), 9 backgrounds, 13 free fonts, 8 layouts; the last build
-checked 837 renders.
+Version 1.3.0 (engine 1.1.0): 46 kits (44 Instagram, 2 LinkedIn), 13 backgrounds, 13 free fonts, 8 layouts; the last
+build checked 1137 renders.
 
 ## How it works
 

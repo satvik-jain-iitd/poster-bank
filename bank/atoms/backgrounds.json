@@ -252,5 +252,109 @@
    ]
   },
   "audit_kind": "abstract"
+ },
+ "navy_grunge": {
+  "kind": "grunge",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#141B2B",
+   "lift": 0.12,
+   "scratches": 30,
+   "dust": 420,
+   "scratch_colour": "#E8EEF5"
+  },
+  "grade": {
+   "vignette": 0.26,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "orb_ember_dark": {
+  "kind": "orb",
+  "tone": "dark",
+  "energy": "both",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#161514",
+   "blur": 170,
+   "orbs": [
+    {
+     "x": 0.92,
+     "y": 0.95,
+     "r": 0.38,
+     "colour": "#E4572E",
+     "alpha": 150
+    },
+    {
+     "x": 1.0,
+     "y": 1.0,
+     "r": 0.2,
+     "colour": "#F2A65A",
+     "alpha": 120
+    }
+   ]
+  },
+  "grade": {
+   "vignette": 0.1,
+   "grain": 0.03
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.55
+   ]
+  }
+ },
+ "window_dusk": {
+  "kind": "light_wall",
+  "tone": "dark",
+  "energy": "calm",
+  "audit_kind": "abstract",
+  "params": {
+   "colour": "#24201D",
+   "light_colour": "#9C6B42",
+   "angle": -27,
+   "slats": 7,
+   "softness": 30,
+   "dx": 0.2,
+   "dy": -0.1,
+   "shade_min": 0.86
+  },
+  "grade": {
+   "vignette": 0.22,
+   "grain": 0.025
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
+ },
+ "stone_paper": {
+  "kind": "paper",
+  "tone": "light",
+  "energy": "both",
+  "audit_kind": "paper",
+  "params": {
+   "colour": "#E4E1D8"
+  },
+  "grade": {
+   "vignette": 0.06,
+   "grain": 0.02
+  },
+  "calm_zones": {
+   "full": [
+    0.12,
+    0.85
+   ]
+  }
  }
 }

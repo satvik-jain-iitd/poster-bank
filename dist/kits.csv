@@ -7,6 +7,8 @@ B05,"Marker note, grunge",instagram,B,loud,dark,marker,grunge_dark,dark,anton,ma
 B06,"Start line rule, Oswald",instagram,B,loud,dark,stack_caps,grunge_dark,dark,oswald,,bar,start|action|discipline,2,8,,no,phrase,11|23|37,4,5.13,previews/B06.jpg
 B07,"Plaster label, heavy",instagram,D,loud,dark,modern_label,plaster_dark,dark,archivoblack,,colour,universal,3,10,,yes,phrase,11|23|37,9,5.57,previews/B07.jpg
 B08,Cream keyword on a bar,instagram,D,loud,light,keyword_spotlight,paper_cream,light,oswald,,bar,universal,2,10,,no,word,11|23|37,9,6.01,previews/B08.jpg
+B09,"Navy stack, bar",instagram,B,loud,dark,stack_caps,navy_grunge,dark,bebas,,bar,universal,1,8,,yes,phrase,11|23|37,12,5.13,previews/B09.jpg
+B10,"Ember orb, Bricolage label",instagram,B,loud,dark,modern_label,orb_ember_dark,dark,bricolage,,colour,universal,3,10,,no,phrase,11|23|37,9,7.29,previews/B10.jpg
 C01,"Window light, italic",instagram,C,calm,light,editorial_left,window_light,light,instrument,,italic,universal,4,16,0-8,yes,phrase,11|23|37,13,4.74,previews/C01.jpg
 C02,"Cream serif, quote mark",instagram,C,calm,light,editorial_left,paper_cream,light,dmserif,,italic,universal,4,16,,yes,phrase,11|23|37,12,6.3,previews/C02.jpg
 C03,"Cream classic, centred",instagram,C,calm,light,editorial_center,paper_cream,light,playfair,,colour,universal,4,16,,yes,phrase,11|23|37,12,6.83,previews/C03.jpg
@@ -18,11 +20,14 @@ C08,"Tally wall, hero and support",instagram,C,calm,dark,hero_support,tally_wall
 C09,"Plaster classic, centred",instagram,C,calm,dark,editorial_center,plaster_dark,dark,playfair,,colour,universal,4,16,,yes,phrase,11|23|37,12,5.73,previews/C09.jpg
 C10,Plaster hero and support,instagram,C,calm,dark,hero_support,plaster_dark,dark,instrument,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,5.65,previews/C10.jpg
 C11,"Tally wall, serif",instagram,C,calm,dark,editorial_left,tally_wall,dark,instrument,,italic,repetition|habit|consistency|progress|patience|discipline,4,14,,no,phrase,11|23|37,5,6.98,previews/C11.jpg
+C12,"Navy serif, centred",instagram,C,calm,dark,editorial_center,navy_grunge,dark,fraunces,,colour,universal,4,16,,yes,phrase,11|23|37,12,5.73,previews/C12.jpg
+C13,"Dusk window, italic",instagram,C,calm,dark,editorial_center,window_dusk,dark,playfair,,italic,universal,4,16,,yes,phrase,11|23|37,12,5.2,previews/C13.jpg
 D01,"Orb above, heavy label",instagram,D,loud,light,modern_label,orb_top,light,archivoblack,,colour,universal,3,10,,yes,phrase,11|23|37,9,7.65,previews/D01.jpg
 D02,"Orb below, Bricolage label",instagram,D,loud,light,modern_label,orb_bottom,light,bricolage,,colour,universal,3,10,,no,phrase,11|23|37,9,6.33,previews/D02.jpg
 D03,"Cream stack, bar",instagram,D,loud,light,stack_caps,paper_cream,light,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,6.01,previews/D03.jpg
 D04,"Cream keyword, heavy",instagram,D,loud,light,keyword_spotlight,paper_cream,light,archivoblack,,colour,universal,2,10,,no,word,11|23|37,8,7.11,previews/D04.jpg
 D05,Cream brush note,instagram,D,loud,light,marker,paper_cream,light,bebas,kaushan,script,universal,3,8,,no,suffix,11|23|37,8,7.05,previews/D05.jpg
+D06,"Stone keyword, Anton",instagram,D,loud,light,keyword_spotlight,stone_paper,light,anton,,colour,universal,2,10,,no,word,11|23|37,9,6.61,previews/D06.jpg
 E01,Orb low long quote,instagram,C,calm,light,editorial_left,orb_top,light,fraunces,,colour,universal,11,22,,no,phrase,11|23|37,4,7.24,previews/E01.jpg
 E02,"Orb high long quote, centred",instagram,C,calm,light,editorial_center,orb_bottom,light,fraunces,,colour,universal,11,22,,no,phrase,11|23|37,4,6.62,previews/E02.jpg
 E03,Plaster long quote,instagram,C,calm,dark,editorial_left,plaster_dark,dark,playfair,,italic,universal,11,22,,no,phrase,11|23|37,4,5.33,previews/E03.jpg
@@ -32,6 +37,7 @@ H02,Hot paper caps and support,instagram,M,loud,hot,hero_support,hot_paper,hot,a
 H03,Hot grunge grotesque and support,instagram,M,loud,hot,hero_support,hot_grunge,hot,bricolage,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,4.72,previews/H03.jpg
 H04,Orb low grotesque and support,instagram,D,loud,light,hero_support,orb_top,light,bricolage,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,7.73,previews/H04.jpg
 H05,Orb high bold and support,instagram,D,loud,light,hero_support,orb_bottom,light,archivoblack,dmsans,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.62,previews/H05.jpg
+H07,Stone serif hero and support,instagram,H,calm,light,hero_support,stone_paper,light,dmserif,inter,colour,universal,3,10,4-22,no,phrase_or_support,11|23|37,5,6.33,previews/H07.jpg
 L01,"LinkedIn cover, plaster serif",linkedin,L,both,dark,li_cover,plaster_dark,dark,dmserif,,italic,universal,4,12,,no,phrase,11|23|37,3,5.41,previews/L01.jpg
 L02,"LinkedIn cover, cream heavy",linkedin,L,both,light,li_cover,paper_cream,light,archivoblack,,colour,universal,4,12,,no,phrase,11|23|37,3,6.96,previews/L02.jpg
 M01,"Hot stack, black bar",instagram,M,loud,hot,stack_caps,hot_paper,hot,anton,,bar,universal,1,8,,yes,phrase,11|23|37,12,4.69,previews/M01.jpg
