@@ -231,6 +231,19 @@
     "palette": "dark"
    },
    "reason": "the orange bar fights the coral sun: two reds that are close but not the same (B189)"
+  },
+  {
+   "id": "G21",
+   "since": "2026-12-16",
+   "source": "gate batch 9",
+   "match": {
+    "layout": "keyword_spotlight",
+    "hero": [
+     "bricolage",
+     "archivoblack"
+    ]
+   },
+   "reason": "wide fonts: the keyword cannot reach the kit's minimum size, 'nofit' on every test set (31 of 31 in round 1, 31 of 31 in round 2 of batch 9)"
   }
  ],
  "_fit": "Since batch 5 every new kit is also fitted by qa/trim_limits.py: its hero word limit is lowered to the longest quote that keeps letters of 67 px or more (INSTA-6's small-letter tip line, 24 px on a 390 px phone). Measured on batch 5: on half-height orb zones, editorial center fell to 52 px at 15 words, hero support to 72 px at 7 words, editorial left to 67 px at 12 words.",

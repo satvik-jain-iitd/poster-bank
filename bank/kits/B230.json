@@ -1,0 +1,41 @@
+{
+ "id": "B230",
+ "name": "keyword spotlight, rain glass bokeh night, Oswald, dark",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "rain_glass_bokeh_night",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "dark",
+ "fonts": {
+  "hero": "oswald"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}
