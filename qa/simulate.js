@@ -48,6 +48,40 @@ function horizon(bank, runs = 100, days = 800) {
   v.sort((a, b) => a - b);
   return { p10: v[Math.floor(runs * 0.1)], median: v[Math.floor(runs / 2)] };
 }
+// background once ever (owner, 16 Dec 2026): ONCE=1 node qa/simulate.js [posts a day] [used,backgrounds]
+// Each post adds its background to the used list. A quote that finds no unused background waits (up to 5 tries
+// per slot with other quotes). Counts repeats (must be 0) and the day the first slot stays empty.
+if (process.env.ONCE) {
+  const perDay = Number(process.argv[2] || 2);
+  const start = (process.argv[3] || '').split(',').filter(Boolean);
+  const runs = [];
+  for (let r = 0; r < 20; r++) {
+    seed = 1000 + r;
+    const used = new Set(start); const recent = []; let repeats = 0, posts = 0, pictures = 0, day = 0, empty = 0;
+    for (day = 1; day <= 400 && !empty; day++) {
+      for (let s = 0; s < perDay; s++) {
+        let placed = false;
+        for (let t = 0; t < Number(process.env.TRIES || 5) && !placed; t++) {
+          const q = pickQuote();
+          const out = selectKits(base, q, recent.map((x, i) => Object.assign({}, x, { days_ago: Math.floor(i / perDay) })), 'instagram', `d${day}s${s}`, { used_backgrounds: [...used] });
+          if (!out.candidates.length) continue;
+          const k = base.kits[out.candidates[0].kit_id];
+          if (used.has(k.background)) repeats++;
+          used.add(k.background); posts++; placed = true;
+          if ((base.backgrounds[k.background] || {}).kind === 'image') pictures++;
+          recent.unshift({ kit_id: k.id, background: k.background, family: k.family, fonts: Object.values(k.fonts).filter(f => f !== 'inter'), energy: k.energy, tone: k.tone });
+        }
+        if (!placed) { empty = day; break; }
+      }
+    }
+    runs.push({ empty, posts, repeats, pictures });
+  }
+  runs.sort((a, b) => a.empty - b.empty);
+  const med = runs[Math.floor(runs.length / 2)];
+  console.log(`once ever, ${perDay} a day, ${start.length} used at the start: first empty slot day ${med.empty} (median), ${runs[1].empty} (worst 5%), posts ${med.posts}, on pictures ${med.pictures}, repeats in all runs ${runs.reduce((a, x) => a + x.repeats, 0)}`);
+  process.exit(0);
+}
+
 const ig = Object.values(base.kits).filter(k => (k.platform || 'instagram') === 'instagram');
 console.log('Instagram kits now:', ig.length, '| backgrounds:', new Set(ig.map(k => k.background)).size);
 // eligible pool per bucket
@@ -88,3 +122,4 @@ if (process.env.SCEN) {
     console.log(`${name}: ${n} kits (smallest pool per bucket ${pools.join(' / ')}) -> median ${h.median} days, worst 10% ${h.p10} days`);
   }
 }
+

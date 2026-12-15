@@ -60,4 +60,36 @@ for (const day of ['2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13']) {
   const top = bank.kits[pick.candidates[0].kit_id];
   assert.notStrictEqual(top.fonts.hero, bank.kits.C11.fonts.hero, `${day}: ${top.id} reuses the last hero font`); n++;
 }
+// 7 background once ever (owner, 16 Dec 2026): with used_backgrounds, no candidate (safe kit included) sits on a
+//   used background, at any rotation level; pictures come first; a quote with no unused fitting background waits
+const isPic = (id) => (bank.backgrounds[bank.kits[id].background] || {}).kind === 'image';
+const short = byId.q09;
+const free = selectKits(bank, short, [], 'instagram', '2026-12-16', { used_backgrounds: [] });
+assert.ok(free.candidates.length >= 2, 'once-ever: expected candidates with nothing used');
+assert.ok(free.candidates.filter((c) => c.why[0] !== 'safe kit').every((c) => isPic(c.kit_id)), 'once-ever: pictures come first');
+n++;
+const usedNow = free.candidates.map((c) => bank.kits[c.kit_id].background);
+const next = selectKits(bank, short, [], 'instagram', '2026-12-16', { used_backgrounds: usedNow });
+for (const c of next.candidates) assert.ok(!usedNow.includes(bank.kits[c.kit_id].background), `once-ever: ${c.kit_id} reuses a used background`);
+n++;
+// every background but one used: only that one may come back, never a used one, whatever the level
+const fitAll = Object.values(bank.kits).filter((k) => (k.platform || 'instagram') === 'instagram' && eligible(k, short)[0]);
+const bgs = [...new Set(fitAll.map((k) => k.background))];
+const keep = bgs[0];
+const one = selectKits(bank, short, [memo(fitAll[0])], 'instagram', '2026-12-16', { used_backgrounds: bgs.filter((b) => b !== keep) });
+assert.ok(one.candidates.length >= 1, 'once-ever: the one unused background must be offered');
+for (const c of one.candidates) assert.strictEqual(bank.kits[c.kit_id].background, keep, `once-ever: ${c.kit_id} is on a used background`);
+n++;
+const all = selectKits(bank, short, [], 'instagram', '2026-12-16', { used_backgrounds: bgs });
+assert.strictEqual(all.candidates.length, 0, 'once-ever: nothing may be offered when every fitting background is used');
+assert.ok(/waits/.test(all.note), 'once-ever: the note says the quote waits');
+n++;
+// a quote no picture takes still gets a code background
+const longQ = byId.q13;   // 11 words, hero only: no picture kit takes it
+const lng = selectKits(bank, longQ, [], 'instagram', '2026-12-16', { used_backgrounds: [] });
+assert.ok(lng.candidates.length >= 1 && lng.candidates.every((c) => !isPic(c.kit_id)), 'once-ever: a long quote goes to a code background');
+n++;
+// without the option nothing changes
+assert.deepStrictEqual(selectKits(bank, q, recent, 'instagram', '2026-12-10', {}), selectKits(bank, q, recent, 'instagram', '2026-12-10'));
+n++;
 console.log(`selector tests: ${n} checks passed (${fixture.length} eligibility pairs compared with Python)`);

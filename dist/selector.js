@@ -98,9 +98,16 @@ function rotationOk(kit, recent, rot, level) {
   return '';
 }
 
-function selectKits(bank, copy, recent, platform, today) {
+// opts.used_backgrounds (owner, 16 Dec 2026: a background is posted once, ever): the backgrounds of every posted
+// poster and every poster still waiting. When it is given, a kit on one of them is never offered, at any rotation
+// level, safe kit included; kits on stored pictures come before code-drawn backgrounds; and when no unused
+// background fits, nothing is offered and the quote waits. Without it the picker works as before.
+function selectKits(bank, copy, recent, platform, today, opts) {
   platform = platform || 'instagram';
   recent = recent || [];
+  opts = opts || {};
+  const used = Array.isArray(opts.used_backgrounds) ? new Set(opts.used_backgrounds) : null;
+  const isPicture = (k) => ((bank.backgrounds || {})[k.background] || {}).kind === 'image';
   const rot = bank.rotation;
   const kits = Object.values(bank.kits).filter(k => (k.platform || 'instagram') === platform);
   const fit = [], rejected = {};
@@ -108,9 +115,15 @@ function selectKits(bank, copy, recent, platform, today) {
     const [ok, why] = eligible(k, copy);
     if (ok) fit.push(k); else rejected[k.id] = why;
   }
+  let open = fit, source = '';
+  if (used) {
+    open = fit.filter(k => !used.has(k.background));
+    const pics = open.filter(isPicture);
+    if (pics.length) { open = pics; source = 'picture'; } else if (open.length) source = 'code';
+  }
   let level = 0, pool = [];
   for (; level <= MAX_LEVEL; level++) {
-    pool = fit.filter(k => !rotationOk(k, recent, rot, level));
+    pool = open.filter(k => !rotationOk(k, recent, rot, level));
     if (pool.length) break;
   }
   const last = recent[0];
@@ -126,12 +139,15 @@ function selectKits(bank, copy, recent, platform, today) {
     return { kit_id: k.id, score: Math.round(s * 1000) / 1000, why, seed: k.seeds[hash(today + k.id + 's') % k.seeds.length] };
   }).sort((a, b) => b.score - a.score);
   const safe = (bank.safe_kits[platform] || []).filter(id => fit.some(k => k.id === id) && !scored.slice(0, 3).some(c => c.kit_id === id))
+    .filter(id => !used || !used.has(bank.kits[id].background))
     .map(id => ({ kit_id: id, score: 0, why: ['safe kit'], seed: bank.kits[id].seeds[0] }));
   return {
     bank_version: bank.version, platform, today, rotation_level: level,
-    candidates: scored.slice(0, 3).concat(safe.slice(0, 1)),
+    candidates: open.length ? scored.slice(0, 3).concat(safe.slice(0, 1)) : [],
     eligible: fit.length, rejected_count: Object.keys(rejected).length,
-    note: fit.length ? '' : 'no kit fits this copy: skip this quote or split it into a carousel'
+    note: !fit.length ? 'no kit fits this copy: skip this quote or split it into a carousel'
+      : !open.length ? 'no unused background fits this copy: the quote waits' : '',
+    ...(used ? { once_ever: true, source, unused_fit: open.length } : {})
   };
 }
 

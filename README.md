@@ -92,6 +92,13 @@ To pin a version, create a release tag on GitHub (for example `v1.0.0` on this c
 3. Check copy: Code node with `copy_check.js`.
 4. Recent posts: last 14 rows of PosterLog with `kit_id, background, family, fonts, energy, tone, days_ago`.
 5. Pick kit: Code node with `selector.js`. It returns up to 3 candidates plus a safe kit.
+   Background once ever (owner, 16 Dec 2026): pass `{ used_backgrounds: [...] }` as the 6th argument, with the
+   background of every posted poster and every poster still waiting. A kit on one of them is never offered, at any
+   rotation level, safe kit included; stored pictures come before code-drawn backgrounds; when no unused background
+   fits, no candidate comes back and the quote waits. Without the argument nothing changes.
+   `ONCE=1 node qa/simulate.js 2 <used,backgrounds>` measures it: on 158 backgrounds with 8 already posted, 0
+   repeats in every run, and the first slot with no fitting background on day 65 at 2 posts a day (day 74 when
+   20 quotes are waiting to choose from), day 130 to 151 at 1 a day.
 6. Render: the bank's own service on the n8n box, `POST http://127.0.0.1:8776/bank/poster_any` with the
    candidates; it returns the first poster that passes every check, in the Poster Studio's `/recreate` answer
    shape. `integration/ensure_service.sh` (run by INSTA-3 before rendering) pulls the repo, sets up a private
