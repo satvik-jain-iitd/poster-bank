@@ -1,0 +1,41 @@
+{
+ "id": "B193",
+ "name": "keyword spotlight, glaze drip cocoa, Big Shoulders Display, dark mint",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "glaze_drip_cocoa",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "dark_mint",
+ "fonts": {
+  "hero": "bigshoulders"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "D211",
+ "name": "keyword spotlight, emboss ripple sage, Big Shoulders Display, light forest",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "emboss_ripple_sage",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light_forest",
+ "fonts": {
+  "hero": "bigshoulders"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}

@@ -1662,5 +1662,385 @@
     0.85
    ]
   }
+ },
+ "kintsugi_bowl_teal": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "kintsugi_bowl_teal.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.58
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "raked_sand_stone": {
+  "kind": "image",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "file": "raked_sand_stone.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.58
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "paper_peaks_violet": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "paper_peaks_violet.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.58
+   ]
+  },
+  "audit_kind": "paper"
+ },
+ "fern_shoot_moss": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "fern_shoot_moss.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.1,
+    0.5
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "clay_court_terracotta": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "clay_court_terracotta.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.62
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "lit_window_night": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "lit_window_night.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "bottom": [
+    0.42,
+    0.85
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "fog_lake_blue": {
+  "kind": "image",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "file": "fog_lake_blue.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.6
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "ink_bloom_wine": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "ink_bloom_wine.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "bottom": [
+    0.52,
+    0.88
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "river_delta_ochre": {
+  "kind": "image",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "file": "river_delta_ochre.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.44
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "riso_sun_cobalt": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "riso_sun_cobalt.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "bottom": [
+    0.46,
+    0.88
+   ]
+  },
+  "audit_kind": "painting"
+ },
+ "clay_stairs_peach": {
+  "kind": "image",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "file": "clay_stairs_peach.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.44
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "gold_enso_jade": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "gold_enso_jade.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "bottom": [
+    0.46,
+    0.88
+   ]
+  },
+  "audit_kind": "painting"
+ },
+ "glaze_drip_cocoa": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "glaze_drip_cocoa.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "bottom": [
+    0.46,
+    0.88
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "stitch_path_lilac": {
+  "kind": "image",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "file": "stitch_path_lilac.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.56
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "kite_watercolour_sky": {
+  "kind": "image",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "file": "kite_watercolour_sky.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "bottom": [
+    0.44,
+    0.88
+   ]
+  },
+  "audit_kind": "painting"
+ },
+ "emboss_ripple_sage": {
+  "kind": "image",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "file": "emboss_ripple_sage.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.56
+   ]
+  },
+  "audit_kind": "paper"
+ },
+ "star_path_plum": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "star_path_plum.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "bottom": [
+    0.44,
+    0.88
+   ]
+  },
+  "audit_kind": "painting"
+ },
+ "pawn_king_shadow_slate": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "pawn_king_shadow_slate.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.54
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "origami_boat_ruby": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "origami_boat_ruby.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.56
+   ]
+  },
+  "audit_kind": "photo"
+ },
+ "gouache_hill_flag_olive": {
+  "kind": "image",
+  "tone": "dark",
+  "energy": "both",
+  "params": {
+   "file": "gouache_hill_flag_olive.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "top": [
+    0.12,
+    0.58
+   ]
+  },
+  "audit_kind": "painting"
  }
 }

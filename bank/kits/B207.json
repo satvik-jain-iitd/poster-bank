@@ -1,0 +1,41 @@
+{
+ "id": "B207",
+ "name": "keyword spotlight, pawn king shadow slate, Anton, dark sky",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "pawn_king_shadow_slate",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "dark_sky",
+ "fonts": {
+  "hero": "anton"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}
