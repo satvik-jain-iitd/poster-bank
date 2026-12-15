@@ -1,9 +1,9 @@
 {
  "batch": 9,
- "proposed": 282,
- "gate_pass": 198,
- "approved": 195,
- "yield": 0.691,
+ "proposed": 284,
+ "gate_pass": 200,
+ "approved": 197,
+ "yield": 0.694,
  "design": {
   "letter_px_median": 93,
   "text_cover_median": 0.251,
@@ -251,8 +251,8 @@
    "small_letters": 0
   },
   "background:linocut_banyan_cream": {
-   "proposed": 3,
-   "approved": 0,
+   "proposed": 5,
+   "approved": 2,
    "renders": 0,
    "small_letters": 0
   },
@@ -491,8 +491,8 @@
    "small_letters": 0
   },
   "hero:abril": {
-   "proposed": 5,
-   "approved": 3,
+   "proposed": 6,
+   "approved": 4,
    "renders": 0,
    "small_letters": 0
   },
@@ -587,8 +587,8 @@
    "small_letters": 0
   },
   "hero:lora": {
-   "proposed": 18,
-   "approved": 15,
+   "proposed": 19,
+   "approved": 16,
    "renders": 0,
    "small_letters": 0
   },
@@ -647,8 +647,8 @@
    "small_letters": 0
   },
   "layout:hero_support": {
-   "proposed": 167,
-   "approved": 142,
+   "proposed": 169,
+   "approved": 144,
    "renders": 0,
    "small_letters": 0
   },
@@ -689,14 +689,14 @@
    "small_letters": 0
   },
   "palette:light_forest": {
-   "proposed": 37,
-   "approved": 28,
+   "proposed": 38,
+   "approved": 29,
    "renders": 0,
    "small_letters": 0
   },
   "palette:light_ink": {
-   "proposed": 36,
-   "approved": 27,
+   "proposed": 37,
+   "approved": 28,
    "renders": 0,
    "small_letters": 0
   },

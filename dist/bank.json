@@ -1635,6 +1635,25 @@
    },
    "tone": "dark"
   },
+  "linocut_banyan_cream": {
+   "audit_kind": "painting",
+   "calm_zones": {
+    "bottom": [
+     0.54,
+     0.88
+    ]
+   },
+   "energy": "both",
+   "grade": {
+    "grain": 0,
+    "vignette": 0
+   },
+   "kind": "image",
+   "params": {
+    "file": "linocut_banyan_cream.jpg"
+   },
+   "tone": "light"
+  },
   "lit_window_night": {
    "audit_kind": "photo",
    "calm_zones": {
@@ -59498,6 +59517,108 @@
    },
    "zone": "top"
   },
+  "H476": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "linocut_banyan_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "abril",
+    "support": "dmsans"
+   },
+   "id": "H476",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     6
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, linocut banyan cream, Abril Fatface, light ink",
+   "palette": "light_ink",
+   "platform": "instagram",
+   "preview": "previews/H476.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "7e4a88be05abdc52",
+    "min_contrast": 5.6,
+    "renders": 12,
+    "test_quotes": 4
+   },
+   "zone": "bottom"
+  },
+  "H477": {
+   "align": "center",
+   "anchor": "bottom",
+   "author": false,
+   "background": "linocut_banyan_cream",
+   "decor": [],
+   "emphasis": "colour",
+   "energy": "calm",
+   "family": "H",
+   "fonts": {
+    "hero": "lora",
+    "support": "dmsans"
+   },
+   "id": "H477",
+   "label": false,
+   "layout": "hero_support",
+   "limits": {
+    "author": false,
+    "emphasis": "phrase_or_support",
+    "hero_words": [
+     3,
+     6
+    ],
+    "support_required": true,
+    "support_words": [
+     4,
+     22
+    ]
+   },
+   "name": "hero support, linocut banyan cream, Lora, light forest",
+   "palette": "light_forest",
+   "platform": "instagram",
+   "preview": "previews/H477.jpg",
+   "seeds": [
+    11,
+    23,
+    37
+   ],
+   "support": false,
+   "themes": [
+    "universal"
+   ],
+   "tone": "light",
+   "verified": {
+    "fingerprint": "7c4e4d0e26b27c76",
+    "min_contrast": 5.23,
+    "renders": 12,
+    "test_quotes": 4
+   },
+   "zone": "bottom"
+  },
   "H48": {
    "align": "left",
    "anchor": "center",
@@ -68251,7 +68372,7 @@
    "tone": "light"
   }
  },
- "review": "2026-12-15_r17.json",
+ "review": "2026-12-15_r18.json",
  "rotation": {
   "max_family_in_7_days": 3,
   "never_calm_in_a_row": 2,

@@ -5158,6 +5158,14 @@
   "H348": [
    "reject",
    "Same as H319: the banyan roots cross the hero words. Picture left out of the bank."
+  ],
+  "H476": [
+   "approve",
+   "generated batch 9 round 5 (banyan v2, roots shortened), contact sheet and close-ups looked at"
+  ],
+  "H477": [
+   "approve",
+   "generated batch 9 round 5 (banyan v2, roots shortened), contact sheet and close-ups looked at"
   ]
  },
  "batch_2_2026-12-10": {
@@ -6549,10 +6557,12 @@
    "H469",
    "H470",
    "H471",
-   "H472"
+   "H472",
+   "H476",
+   "H477"
   ],
   "rejected": {
-   "H319": "The thin banyan roots of linocut_banyan_cream run through the hero words even after the 3% gap: lines cross letters. The picture has no other design, so it is left out of the bank (kept in Drive).",
+   "H319": "The thin banyan roots of linocut_banyan_cream run through the hero words even after the 3% gap: lines cross letters. Refused on banyan v1; v2 (shorter roots) came in with H476 and H477.",
    "H348": "Same as H319: the banyan roots cross the hero words. Picture left out of the bank."
   },
   "gate_failed": [
@@ -6617,6 +6627,6 @@
   "removed_after_padding": [
    "H426"
   ],
-  "note": "Ids were reused between rounds: a refused id was free again for the next round (B260 to B275, D248 to D262 failed in rounds 1 and 2; H470 to H472 failed once and passed later as other kits). batch_09.json keeps the round of every row. 80 more stored pictures (100 in all), made with an image model with no words in the picture, approved by the owner from collages, captured in a browser at 4K and stripped to pixels only (no EXIF, XMP, ICC or content credentials). Four rounds of the generator, each limited to the pictures that still had no design: picked 408, 102, 23 and 13 (546); the fit to 67 px letters removed 173, 60, 20 and 11 (264, every editorial_left and modern_label kit again); 282 went to the gate, 198 passed. Refusals: 62 'nofit', all keyword_spotlight with Bricolage Grotesque or Archivo Black (rule G21), and 22 contrast, a coloured hero word or a small line over a bright part of the picture. Visual review found words touching the picture's object (rocket trail, seaweed tips, sand plate, clay pots, glass pane, bridge cables): a space measured row by row ends right at the object's edge. Fix: every space of the 80 moved 3% away from the object (tools/add_pictures.py now does it), four spaces set by eye, all kits re-fitted and re-gated (198 of 198 pass, H426 removed by the fit). Second review: H319 and H348 refused (the banyan's thin roots cross the words even with the gap), so linocut_banyan_cream is left out: 99 pictures in the bank, 79 new ones with at least one design. Salt flat space ended at the horizon line: moved up to 0.49, its 3 kits re-gated. INSTA-6 audit of two renders per kit: not run in this batch (no local copy of the auditor)."
+  "note": "Ids were reused between rounds: a refused id was free again for the next round (B260 to B275, D248 to D262 failed in rounds 1 and 2; H470 to H472 failed once and passed later as other kits). batch_09.json keeps the round of every row. 80 more stored pictures (100 in all), made with an image model with no words in the picture, approved by the owner from collages, captured in a browser at 4K and stripped to pixels only (no EXIF, XMP, ICC or content credentials). Four rounds of the generator, each limited to the pictures that still had no design: picked 408, 102, 23 and 13 (546); the fit to 67 px letters removed 173, 60, 20 and 11 (264, every editorial_left and modern_label kit again); 282 went to the gate, 198 passed. Refusals: 62 'nofit', all keyword_spotlight with Bricolage Grotesque or Archivo Black (rule G21), and 22 contrast, a coloured hero word or a small line over a bright part of the picture. Visual review found words touching the picture's object (rocket trail, seaweed tips, sand plate, clay pots, glass pane, bridge cables): a space measured row by row ends right at the object's edge. Fix: every space of the 80 moved 3% away from the object (tools/add_pictures.py now does it), four spaces set by eye, all kits re-fitted and re-gated (198 of 198 pass, H426 removed by the fit). Second review: H319 and H348 refused (the banyan's thin roots cross the words even with the gap), so linocut_banyan_cream v1 was left out (see round 5). Salt flat space ended at the horizon line: moved up to 0.49, its 3 kits re-gated. INSTA-6 audit of two renders per kit: not run in this batch (no local copy of the auditor). Banyan v2 (round 5, 16 Dec): the owner asked for the banyan too. Its longest hanging roots were shortened (a smooth squeeze below 0.44 of the height; the paper is copied from beside each root, so the grain stays): the lowest root went from 0.591 to 0.505 of the height, and the space for words is 0.54 to 0.88. Picked 12, fit removed 10, gate 2 of 2 (H476, H477), both approved after a close look. 100 pictures in the bank."
  }
 }

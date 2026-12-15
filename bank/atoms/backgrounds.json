@@ -3543,5 +3543,24 @@
    ]
   },
   "audit_kind": "painting"
+ },
+ "linocut_banyan_cream": {
+  "kind": "image",
+  "tone": "light",
+  "energy": "both",
+  "params": {
+   "file": "linocut_banyan_cream.jpg"
+  },
+  "grade": {
+   "vignette": 0,
+   "grain": 0
+  },
+  "calm_zones": {
+   "bottom": [
+    0.54,
+    0.88
+   ]
+  },
+  "audit_kind": "painting"
  }
 }
