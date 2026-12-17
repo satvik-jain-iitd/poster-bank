@@ -1,0 +1,43 @@
+{
+ "id": "H372",
+ "name": "hero support, quilling coils blush, Rubik, light",
+ "family": "H",
+ "energy": "calm",
+ "platform": "instagram",
+ "layout": "hero_support",
+ "background": "quilling_coils_blush",
+ "zone": "top",
+ "anchor": "top",
+ "palette": "light",
+ "fonts": {
+  "hero": "rubik",
+  "support": "dmsans"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   3,
+   6
+  ],
+  "support_words": [
+   4,
+   22
+  ],
+  "author": false,
+  "emphasis": "phrase_or_support",
+  "support_required": true
+ }
+}

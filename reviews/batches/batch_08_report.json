@@ -1,0 +1,338 @@
+{
+ "batch": 8,
+ "proposed": 149,
+ "gate_pass": 119,
+ "approved": 118,
+ "yield": 0.792,
+ "design": {
+  "letter_px_median": 50.0,
+  "text_cover_median": 0.249,
+  "contrast_p5_min": 4.74
+ },
+ "parts": {
+  "background:clay_court_terracotta": {
+   "proposed": 6,
+   "approved": 3,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:clay_stairs_peach": {
+   "proposed": 11,
+   "approved": 11,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:emboss_ripple_sage": {
+   "proposed": 11,
+   "approved": 8,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:fern_shoot_moss": {
+   "proposed": 7,
+   "approved": 7,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:fog_lake_blue": {
+   "proposed": 11,
+   "approved": 11,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:glaze_drip_cocoa": {
+   "proposed": 5,
+   "approved": 2,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:gold_enso_jade": {
+   "proposed": 4,
+   "approved": 1,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:gouache_hill_flag_olive": {
+   "proposed": 5,
+   "approved": 1,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:ink_bloom_wine": {
+   "proposed": 6,
+   "approved": 6,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:kintsugi_bowl_teal": {
+   "proposed": 7,
+   "approved": 7,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:kite_watercolour_sky": {
+   "proposed": 10,
+   "approved": 10,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:lit_window_night": {
+   "proposed": 6,
+   "approved": 6,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:origami_boat_ruby": {
+   "proposed": 7,
+   "approved": 2,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:paper_peaks_violet": {
+   "proposed": 6,
+   "approved": 2,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:pawn_king_shadow_slate": {
+   "proposed": 7,
+   "approved": 6,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:raked_sand_stone": {
+   "proposed": 11,
+   "approved": 11,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:riso_sun_cobalt": {
+   "proposed": 5,
+   "approved": 4,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:river_delta_ochre": {
+   "proposed": 7,
+   "approved": 3,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:star_path_plum": {
+   "proposed": 7,
+   "approved": 7,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "background:stitch_path_lilac": {
+   "proposed": 10,
+   "approved": 10,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:abril": {
+   "proposed": 3,
+   "approved": 3,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:anton": {
+   "proposed": 5,
+   "approved": 5,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:antonio": {
+   "proposed": 11,
+   "approved": 9,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:barlowcond": {
+   "proposed": 6,
+   "approved": 5,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:baskerville": {
+   "proposed": 2,
+   "approved": 0,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:bebas": {
+   "proposed": 14,
+   "approved": 11,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:bigshoulders": {
+   "proposed": 12,
+   "approved": 8,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:bodoni": {
+   "proposed": 9,
+   "approved": 6,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:cormorant": {
+   "proposed": 8,
+   "approved": 8,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:dmserif": {
+   "proposed": 9,
+   "approved": 8,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:fjalla": {
+   "proposed": 11,
+   "approved": 9,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:fraunces": {
+   "proposed": 2,
+   "approved": 2,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:instrument": {
+   "proposed": 10,
+   "approved": 7,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:leaguegothic": {
+   "proposed": 12,
+   "approved": 11,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:montserrat": {
+   "proposed": 3,
+   "approved": 3,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:oswald": {
+   "proposed": 9,
+   "approved": 8,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:outfit": {
+   "proposed": 4,
+   "approved": 3,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:playfair": {
+   "proposed": 11,
+   "approved": 5,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:rubik": {
+   "proposed": 2,
+   "approved": 1,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "hero:youngserif": {
+   "proposed": 6,
+   "approved": 6,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "layout:hero_support": {
+   "proposed": 69,
+   "approved": 52,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "layout:keyword_spotlight": {
+   "proposed": 78,
+   "approved": 64,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "layout:stack_caps": {
+   "proposed": 2,
+   "approved": 2,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:dark": {
+   "proposed": 15,
+   "approved": 8,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:dark_gold": {
+   "proposed": 21,
+   "approved": 17,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:dark_mint": {
+   "proposed": 22,
+   "approved": 13,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:dark_sky": {
+   "proposed": 20,
+   "approved": 16,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:light": {
+   "proposed": 18,
+   "approved": 16,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:light_forest": {
+   "proposed": 17,
+   "approved": 15,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:light_ink": {
+   "proposed": 20,
+   "approved": 19,
+   "renders": 0,
+   "small_letters": 0
+  },
+  "palette:light_plum": {
+   "proposed": 16,
+   "approved": 14,
+   "renders": 0,
+   "small_letters": 0
+  }
+ },
+ "weak_parts": [
+  "background:clay_court_terracotta",
+  "background:glaze_drip_cocoa",
+  "background:gold_enso_jade",
+  "background:gouache_hill_flag_olive",
+  "background:origami_boat_ruby",
+  "background:paper_peaks_violet",
+  "background:river_delta_ochre",
+  "hero:playfair",
+  "palette:dark",
+  "palette:dark_mint"
+ ],
+ "good": false,
+ "target": {
+  "yield": 0.85,
+  "picture_faults": 0,
+  "small_letter_tip_share": 0.05
+ }
+}

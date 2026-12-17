@@ -1,0 +1,1498 @@
+{
+ "batch": 8,
+ "date": "2026-12-15",
+ "proposed": 149,
+ "kits": [
+  {
+   "id": "B181",
+   "layout": "keyword_spotlight",
+   "background": "gold_enso_jade",
+   "palette": "dark_gold",
+   "hero": "leaguegothic",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B182",
+   "layout": "keyword_spotlight",
+   "background": "fern_shoot_moss",
+   "palette": "dark_sky",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B183",
+   "layout": "keyword_spotlight",
+   "background": "lit_window_night",
+   "palette": "dark_sky",
+   "hero": "leaguegothic",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B184",
+   "layout": "keyword_spotlight",
+   "background": "fern_shoot_moss",
+   "palette": "dark_mint",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B185",
+   "layout": "keyword_spotlight",
+   "background": "star_path_plum",
+   "palette": "dark",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B186",
+   "layout": "keyword_spotlight",
+   "background": "gouache_hill_flag_olive",
+   "palette": "dark_mint",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B187",
+   "layout": "keyword_spotlight",
+   "background": "origami_boat_ruby",
+   "palette": "dark_mint",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B188",
+   "layout": "keyword_spotlight",
+   "background": "lit_window_night",
+   "palette": "dark_gold",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B189",
+   "layout": "keyword_spotlight",
+   "background": "riso_sun_cobalt",
+   "palette": "dark",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "rejected"
+  },
+  {
+   "id": "B190",
+   "layout": "keyword_spotlight",
+   "background": "clay_court_terracotta",
+   "palette": "dark",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B191",
+   "layout": "keyword_spotlight",
+   "background": "origami_boat_ruby",
+   "palette": "dark_sky",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B192",
+   "layout": "keyword_spotlight",
+   "background": "gouache_hill_flag_olive",
+   "palette": "dark_gold",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B193",
+   "layout": "keyword_spotlight",
+   "background": "glaze_drip_cocoa",
+   "palette": "dark_mint",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B194",
+   "layout": "keyword_spotlight",
+   "background": "lit_window_night",
+   "palette": "dark",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B195",
+   "layout": "keyword_spotlight",
+   "background": "pawn_king_shadow_slate",
+   "palette": "dark_gold",
+   "hero": "barlowcond",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B196",
+   "layout": "keyword_spotlight",
+   "background": "riso_sun_cobalt",
+   "palette": "dark_mint",
+   "hero": "oswald",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B197",
+   "layout": "keyword_spotlight",
+   "background": "gouache_hill_flag_olive",
+   "palette": "dark",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B198",
+   "layout": "keyword_spotlight",
+   "background": "star_path_plum",
+   "palette": "dark_gold",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B199",
+   "layout": "keyword_spotlight",
+   "background": "clay_court_terracotta",
+   "palette": "dark_sky",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B200",
+   "layout": "keyword_spotlight",
+   "background": "origami_boat_ruby",
+   "palette": "dark_mint",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B201",
+   "layout": "keyword_spotlight",
+   "background": "ink_bloom_wine",
+   "palette": "dark",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B202",
+   "layout": "keyword_spotlight",
+   "background": "fern_shoot_moss",
+   "palette": "dark_gold",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B203",
+   "layout": "keyword_spotlight",
+   "background": "gold_enso_jade",
+   "palette": "dark_sky",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B204",
+   "layout": "keyword_spotlight",
+   "background": "clay_court_terracotta",
+   "palette": "dark_mint",
+   "hero": "barlowcond",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B205",
+   "layout": "keyword_spotlight",
+   "background": "lit_window_night",
+   "palette": "dark",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B206",
+   "layout": "keyword_spotlight",
+   "background": "riso_sun_cobalt",
+   "palette": "dark_gold",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B207",
+   "layout": "keyword_spotlight",
+   "background": "pawn_king_shadow_slate",
+   "palette": "dark_sky",
+   "hero": "anton",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B209",
+   "layout": "keyword_spotlight",
+   "background": "kintsugi_bowl_teal",
+   "palette": "dark_mint",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B210",
+   "layout": "keyword_spotlight",
+   "background": "star_path_plum",
+   "palette": "dark",
+   "hero": "leaguegothic",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B212",
+   "layout": "keyword_spotlight",
+   "background": "origami_boat_ruby",
+   "palette": "dark",
+   "hero": "oswald",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B213",
+   "layout": "keyword_spotlight",
+   "background": "paper_peaks_violet",
+   "palette": "dark_mint",
+   "hero": "barlowcond",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B214",
+   "layout": "keyword_spotlight",
+   "background": "ink_bloom_wine",
+   "palette": "dark_gold",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B215",
+   "layout": "keyword_spotlight",
+   "background": "fern_shoot_moss",
+   "palette": "dark_sky",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B216",
+   "layout": "keyword_spotlight",
+   "background": "pawn_king_shadow_slate",
+   "palette": "dark_mint",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B218",
+   "layout": "keyword_spotlight",
+   "background": "kintsugi_bowl_teal",
+   "palette": "dark_gold",
+   "hero": "leaguegothic",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B219",
+   "layout": "keyword_spotlight",
+   "background": "origami_boat_ruby",
+   "palette": "dark_sky",
+   "hero": "barlowcond",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B220",
+   "layout": "keyword_spotlight",
+   "background": "gouache_hill_flag_olive",
+   "palette": "dark_mint",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "B221",
+   "layout": "keyword_spotlight",
+   "background": "fern_shoot_moss",
+   "palette": "dark",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B223",
+   "layout": "keyword_spotlight",
+   "background": "paper_peaks_violet",
+   "palette": "dark_gold",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "B224",
+   "layout": "keyword_spotlight",
+   "background": "star_path_plum",
+   "palette": "dark_sky",
+   "hero": "anton",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D174",
+   "layout": "stack_caps",
+   "background": "clay_stairs_peach",
+   "palette": "light",
+   "hero": "leaguegothic",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D175",
+   "layout": "stack_caps",
+   "background": "emboss_ripple_sage",
+   "palette": "light_plum",
+   "hero": "leaguegothic",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D176",
+   "layout": "keyword_spotlight",
+   "background": "fog_lake_blue",
+   "palette": "light_forest",
+   "hero": "leaguegothic",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D177",
+   "layout": "keyword_spotlight",
+   "background": "stitch_path_lilac",
+   "palette": "light_ink",
+   "hero": "leaguegothic",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D178",
+   "layout": "keyword_spotlight",
+   "background": "river_delta_ochre",
+   "palette": "light_forest",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "D179",
+   "layout": "keyword_spotlight",
+   "background": "raked_sand_stone",
+   "palette": "light_ink",
+   "hero": "leaguegothic",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D180",
+   "layout": "keyword_spotlight",
+   "background": "stitch_path_lilac",
+   "palette": "light_forest",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D181",
+   "layout": "keyword_spotlight",
+   "background": "clay_stairs_peach",
+   "palette": "light_forest",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D182",
+   "layout": "keyword_spotlight",
+   "background": "raked_sand_stone",
+   "palette": "light_ink",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D183",
+   "layout": "keyword_spotlight",
+   "background": "kite_watercolour_sky",
+   "palette": "light_forest",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D184",
+   "layout": "keyword_spotlight",
+   "background": "clay_stairs_peach",
+   "palette": "light_ink",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D185",
+   "layout": "keyword_spotlight",
+   "background": "fog_lake_blue",
+   "palette": "light_forest",
+   "hero": "barlowcond",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D186",
+   "layout": "keyword_spotlight",
+   "background": "river_delta_ochre",
+   "palette": "light_ink",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "D187",
+   "layout": "keyword_spotlight",
+   "background": "stitch_path_lilac",
+   "palette": "light_forest",
+   "hero": "oswald",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D188",
+   "layout": "keyword_spotlight",
+   "background": "kite_watercolour_sky",
+   "palette": "light_ink",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D189",
+   "layout": "keyword_spotlight",
+   "background": "raked_sand_stone",
+   "palette": "light_forest",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D190",
+   "layout": "keyword_spotlight",
+   "background": "stitch_path_lilac",
+   "palette": "light_plum",
+   "hero": "leaguegothic",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D191",
+   "layout": "keyword_spotlight",
+   "background": "river_delta_ochre",
+   "palette": "light_forest",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D192",
+   "layout": "keyword_spotlight",
+   "background": "emboss_ripple_sage",
+   "palette": "light_plum",
+   "hero": "antonio",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D193",
+   "layout": "keyword_spotlight",
+   "background": "clay_stairs_peach",
+   "palette": "light_ink",
+   "hero": "barlowcond",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D194",
+   "layout": "keyword_spotlight",
+   "background": "fog_lake_blue",
+   "palette": "light",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D195",
+   "layout": "keyword_spotlight",
+   "background": "kite_watercolour_sky",
+   "palette": "light_plum",
+   "hero": "oswald",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D196",
+   "layout": "keyword_spotlight",
+   "background": "emboss_ripple_sage",
+   "palette": "light",
+   "hero": "leaguegothic",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D197",
+   "layout": "keyword_spotlight",
+   "background": "stitch_path_lilac",
+   "palette": "light_plum",
+   "hero": "fjalla",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D198",
+   "layout": "keyword_spotlight",
+   "background": "river_delta_ochre",
+   "palette": "light_plum",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D199",
+   "layout": "keyword_spotlight",
+   "background": "clay_stairs_peach",
+   "palette": "light",
+   "hero": "leaguegothic",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D200",
+   "layout": "keyword_spotlight",
+   "background": "raked_sand_stone",
+   "palette": "light_plum",
+   "hero": "fjalla",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D202",
+   "layout": "keyword_spotlight",
+   "background": "kite_watercolour_sky",
+   "palette": "light",
+   "hero": "anton",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D204",
+   "layout": "keyword_spotlight",
+   "background": "raked_sand_stone",
+   "palette": "light_plum",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D205",
+   "layout": "keyword_spotlight",
+   "background": "fog_lake_blue",
+   "palette": "light",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D206",
+   "layout": "keyword_spotlight",
+   "background": "emboss_ripple_sage",
+   "palette": "light_ink",
+   "hero": "bebas",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D207",
+   "layout": "keyword_spotlight",
+   "background": "river_delta_ochre",
+   "palette": "light_plum",
+   "hero": "bigshoulders",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "D208",
+   "layout": "keyword_spotlight",
+   "background": "stitch_path_lilac",
+   "palette": "light",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D209",
+   "layout": "keyword_spotlight",
+   "background": "raked_sand_stone",
+   "palette": "light_forest",
+   "hero": "anton",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D211",
+   "layout": "keyword_spotlight",
+   "background": "emboss_ripple_sage",
+   "palette": "light_forest",
+   "hero": "bigshoulders",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D212",
+   "layout": "keyword_spotlight",
+   "background": "fog_lake_blue",
+   "palette": "light_ink",
+   "hero": "oswald",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D214",
+   "layout": "keyword_spotlight",
+   "background": "clay_stairs_peach",
+   "palette": "light_plum",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D215",
+   "layout": "keyword_spotlight",
+   "background": "river_delta_ochre",
+   "palette": "light_ink",
+   "hero": "anton",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D216",
+   "layout": "keyword_spotlight",
+   "background": "clay_stairs_peach",
+   "palette": "light_forest",
+   "hero": "antonio",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "D217",
+   "layout": "keyword_spotlight",
+   "background": "emboss_ripple_sage",
+   "palette": "light",
+   "hero": "bebas",
+   "emphasis": "bar",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H234",
+   "layout": "hero_support",
+   "background": "stitch_path_lilac",
+   "palette": "light_ink",
+   "hero": "youngserif",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H235",
+   "layout": "hero_support",
+   "background": "fog_lake_blue",
+   "palette": "light",
+   "hero": "youngserif",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H236",
+   "layout": "hero_support",
+   "background": "kite_watercolour_sky",
+   "palette": "light_ink",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H237",
+   "layout": "hero_support",
+   "background": "raked_sand_stone",
+   "palette": "light_forest",
+   "hero": "youngserif",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H238",
+   "layout": "hero_support",
+   "background": "stitch_path_lilac",
+   "palette": "light_ink",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H239",
+   "layout": "hero_support",
+   "background": "ink_bloom_wine",
+   "palette": "dark_mint",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H241",
+   "layout": "hero_support",
+   "background": "kite_watercolour_sky",
+   "palette": "light_forest",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H242",
+   "layout": "hero_support",
+   "background": "pawn_king_shadow_slate",
+   "palette": "dark_gold",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H243",
+   "layout": "hero_support",
+   "background": "fern_shoot_moss",
+   "palette": "dark_mint",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H244",
+   "layout": "hero_support",
+   "background": "clay_stairs_peach",
+   "palette": "light_ink",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H245",
+   "layout": "hero_support",
+   "background": "raked_sand_stone",
+   "palette": "light",
+   "hero": "youngserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H247",
+   "layout": "hero_support",
+   "background": "origami_boat_ruby",
+   "palette": "dark_gold",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H248",
+   "layout": "hero_support",
+   "background": "fog_lake_blue",
+   "palette": "light_ink",
+   "hero": "fraunces",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H249",
+   "layout": "hero_support",
+   "background": "paper_peaks_violet",
+   "palette": "dark_mint",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H250",
+   "layout": "hero_support",
+   "background": "riso_sun_cobalt",
+   "palette": "dark_sky",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H251",
+   "layout": "hero_support",
+   "background": "emboss_ripple_sage",
+   "palette": "light_forest",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H252",
+   "layout": "hero_support",
+   "background": "lit_window_night",
+   "palette": "dark_gold",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H253",
+   "layout": "hero_support",
+   "background": "star_path_plum",
+   "palette": "dark_sky",
+   "hero": "youngserif",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H254",
+   "layout": "hero_support",
+   "background": "clay_court_terracotta",
+   "palette": "dark",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H255",
+   "layout": "hero_support",
+   "background": "raked_sand_stone",
+   "palette": "light",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H256",
+   "layout": "hero_support",
+   "background": "clay_stairs_peach",
+   "palette": "light_plum",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H258",
+   "layout": "hero_support",
+   "background": "glaze_drip_cocoa",
+   "palette": "dark_mint",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H259",
+   "layout": "hero_support",
+   "background": "kintsugi_bowl_teal",
+   "palette": "dark_gold",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H260",
+   "layout": "hero_support",
+   "background": "emboss_ripple_sage",
+   "palette": "light_ink",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H262",
+   "layout": "hero_support",
+   "background": "ink_bloom_wine",
+   "palette": "dark_sky",
+   "hero": "youngserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H263",
+   "layout": "hero_support",
+   "background": "kite_watercolour_sky",
+   "palette": "light",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H264",
+   "layout": "hero_support",
+   "background": "gouache_hill_flag_olive",
+   "palette": "dark_gold",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H265",
+   "layout": "hero_support",
+   "background": "origami_boat_ruby",
+   "palette": "dark_mint",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H266",
+   "layout": "hero_support",
+   "background": "emboss_ripple_sage",
+   "palette": "light_plum",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H267",
+   "layout": "hero_support",
+   "background": "clay_court_terracotta",
+   "palette": "dark",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H268",
+   "layout": "hero_support",
+   "background": "paper_peaks_violet",
+   "palette": "dark_sky",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H269",
+   "layout": "hero_support",
+   "background": "glaze_drip_cocoa",
+   "palette": "dark_sky",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H270",
+   "layout": "hero_support",
+   "background": "star_path_plum",
+   "palette": "dark_mint",
+   "hero": "montserrat",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H271",
+   "layout": "hero_support",
+   "background": "kite_watercolour_sky",
+   "palette": "light_plum",
+   "hero": "outfit",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H273",
+   "layout": "hero_support",
+   "background": "fog_lake_blue",
+   "palette": "light",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H274",
+   "layout": "hero_support",
+   "background": "pawn_king_shadow_slate",
+   "palette": "dark_gold",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H275",
+   "layout": "hero_support",
+   "background": "lit_window_night",
+   "palette": "dark",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H276",
+   "layout": "hero_support",
+   "background": "kintsugi_bowl_teal",
+   "palette": "dark_mint",
+   "hero": "montserrat",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H277",
+   "layout": "hero_support",
+   "background": "emboss_ripple_sage",
+   "palette": "light",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H278",
+   "layout": "hero_support",
+   "background": "stitch_path_lilac",
+   "palette": "light_plum",
+   "hero": "abril",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H279",
+   "layout": "hero_support",
+   "background": "kintsugi_bowl_teal",
+   "palette": "dark_gold",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H280",
+   "layout": "hero_support",
+   "background": "river_delta_ochre",
+   "palette": "light_plum",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H282",
+   "layout": "hero_support",
+   "background": "glaze_drip_cocoa",
+   "palette": "dark_gold",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H283",
+   "layout": "hero_support",
+   "background": "gold_enso_jade",
+   "palette": "dark_sky",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H284",
+   "layout": "hero_support",
+   "background": "clay_stairs_peach",
+   "palette": "light",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H285",
+   "layout": "hero_support",
+   "background": "ink_bloom_wine",
+   "palette": "dark_gold",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H286",
+   "layout": "hero_support",
+   "background": "riso_sun_cobalt",
+   "palette": "dark_sky",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H287",
+   "layout": "hero_support",
+   "background": "fog_lake_blue",
+   "palette": "light_plum",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H288",
+   "layout": "hero_support",
+   "background": "emboss_ripple_sage",
+   "palette": "light",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H289",
+   "layout": "hero_support",
+   "background": "pawn_king_shadow_slate",
+   "palette": "dark",
+   "hero": "outfit",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H290",
+   "layout": "hero_support",
+   "background": "clay_court_terracotta",
+   "palette": "dark_sky",
+   "hero": "abril",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H291",
+   "layout": "hero_support",
+   "background": "gold_enso_jade",
+   "palette": "dark_mint",
+   "hero": "baskerville",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H292",
+   "layout": "hero_support",
+   "background": "raked_sand_stone",
+   "palette": "light_ink",
+   "hero": "cormorant",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H293",
+   "layout": "hero_support",
+   "background": "kite_watercolour_sky",
+   "palette": "light",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H294",
+   "layout": "hero_support",
+   "background": "paper_peaks_violet",
+   "palette": "dark_mint",
+   "hero": "rubik",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H295",
+   "layout": "hero_support",
+   "background": "kintsugi_bowl_teal",
+   "palette": "dark_sky",
+   "hero": "abril",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H296",
+   "layout": "hero_support",
+   "background": "star_path_plum",
+   "palette": "dark_gold",
+   "hero": "outfit",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H297",
+   "layout": "hero_support",
+   "background": "fern_shoot_moss",
+   "palette": "dark",
+   "hero": "montserrat",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H298",
+   "layout": "hero_support",
+   "background": "glaze_drip_cocoa",
+   "palette": "dark_mint",
+   "hero": "baskerville",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H299",
+   "layout": "hero_support",
+   "background": "ink_bloom_wine",
+   "palette": "dark_gold",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H300",
+   "layout": "hero_support",
+   "background": "fog_lake_blue",
+   "palette": "light_ink",
+   "hero": "bodoni",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H301",
+   "layout": "hero_support",
+   "background": "raked_sand_stone",
+   "palette": "light_forest",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H302",
+   "layout": "hero_support",
+   "background": "pawn_king_shadow_slate",
+   "palette": "dark_mint",
+   "hero": "rubik",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H303",
+   "layout": "hero_support",
+   "background": "clay_stairs_peach",
+   "palette": "light_ink",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H305",
+   "layout": "hero_support",
+   "background": "paper_peaks_violet",
+   "palette": "dark_sky",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "gate_fail"
+  },
+  {
+   "id": "H307",
+   "layout": "hero_support",
+   "background": "stitch_path_lilac",
+   "palette": "light",
+   "hero": "outfit",
+   "emphasis": "colour",
+   "align": "left",
+   "outcome": "approved"
+  },
+  {
+   "id": "H308",
+   "layout": "hero_support",
+   "background": "kite_watercolour_sky",
+   "palette": "light_ink",
+   "hero": "dmserif",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H309",
+   "layout": "hero_support",
+   "background": "fog_lake_blue",
+   "palette": "light_forest",
+   "hero": "instrument",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  },
+  {
+   "id": "H310",
+   "layout": "hero_support",
+   "background": "kintsugi_bowl_teal",
+   "palette": "dark_sky",
+   "hero": "playfair",
+   "emphasis": "colour",
+   "align": "center",
+   "outcome": "approved"
+  }
+ ],
+ "notes": "First batch on stored pictures: background kind 'image' (engine 1.3.0) and 20 pictures in bank/images, made with an image model (OpenArt, no words in the picture), approved by the owner from two collages and checked for 4.5:1 in the space for words and under the handle before they came in. Generated with --count 260 --backgrounds limited to the 20 pictures: 244 picked. The fit step removed 95 before the gate (all 78 editorial_left, all 8 modern_label, 9 hero_support): a picture with a subject leaves about half the poster for words, so long quotes do not keep 67 px letters. Gate 119 of 149: all 30 failures are contrast, of two kinds: an accent colour too close to the picture's colour (orange on terracotta, coloured words on ruby and ochre), or small lines that reach the picture's subject (the gold ring, the pale path, the glaze). Rules G11 to G19. Review: 1 refused (B189, orange bar under the coral sun, rule G20); the kite, glaze, peaks and ripple kits were looked at again at full size. The 58 code-drawn backgrounds draw pixel-identical under engine 1.3.0 (see the README), so the 986 older kits look the same. INSTA-6 audit of two renders per kit: not run in this batch (no local copy of the auditor where the batch was made); the first night on the box shows it."
+}

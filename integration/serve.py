@@ -45,8 +45,11 @@ def bank():
 def render_one(b, kit_id, seed, copy):
     if kit_id not in b["kits"]:
         return None, {"ok": False, "errors": [f"unknown kit {kit_id}"]}
-    with LOCK:
-        img, rep = make_poster(b, kit_id, copy, seed)
+    try:
+        with LOCK:
+            img, rep = make_poster(b, kit_id, copy, seed)
+    except Exception as e:  # one kit that cannot draw (say, its picture file is missing) must not stop the next candidate
+        return None, {"ok": False, "errors": [f"{type(e).__name__}: {e}"[:200]]}
     return img, rep
 
 

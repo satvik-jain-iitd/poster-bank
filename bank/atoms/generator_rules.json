@@ -119,6 +119,131 @@
     "palette": "light_plum"
    },
    "reason": "plum fights the orange sun of geo_sun_cream (D153, H186, H192)"
+  },
+  {
+   "id": "G11",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": "clay_court_terracotta",
+    "palette": "dark"
+   },
+   "reason": "the orange accent is 3.7:1 on terracotta (B190, H254, H267)"
+  },
+  {
+   "id": "G12",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": "origami_boat_ruby",
+    "emphasis": "colour"
+   },
+   "reason": "coloured words are 2.9 to 4.4:1 on ruby in every palette; a bar with dark letters passes (B187, B212, B219, H247, H265)"
+  },
+  {
+   "id": "G13",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": "river_delta_ochre",
+    "emphasis": "colour"
+   },
+   "reason": "coloured words are 3.5 to 4.4:1 on ochre; a bar passes (D178, D186, D207, H280)"
+  },
+  {
+   "id": "G14",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": "paper_peaks_violet",
+    "emphasis": "colour"
+   },
+   "reason": "mint and sky words are 4.1 to 4.4:1 on violet; a bar passes (H249, H268, H294, H305)"
+  },
+  {
+   "id": "G15",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": "gouache_hill_flag_olive",
+    "layout": "keyword_spotlight"
+   },
+   "reason": "the small lines reach the pale path, 2.0 to 2.9:1; the orange keyword is 3.6:1 (B186, B192, B197, B220)"
+  },
+  {
+   "id": "G16",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": "gold_enso_jade",
+    "layout": "keyword_spotlight"
+   },
+   "reason": "the small lines reach the gold ring, 1.8 to 2.4:1 (B181, B203)"
+  },
+  {
+   "id": "G17",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": [
+     "glaze_drip_cocoa",
+     "gold_enso_jade"
+    ],
+    "layout": "hero_support",
+    "hero": [
+     "baskerville",
+     "playfair",
+     "instrument"
+    ]
+   },
+   "reason": "tall hero lines reach the picture's subject (the glaze, the ring), 1.2 to 2.7:1 (H258, H282, H291, H298)"
+  },
+  {
+   "id": "G18",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": "pawn_king_shadow_slate",
+    "palette": "dark"
+   },
+   "reason": "the orange accent is 4.0:1 on slate (H289)"
+  },
+  {
+   "id": "G19",
+   "since": "2026-12-15",
+   "source": "gate batch 8",
+   "match": {
+    "background": "emboss_ripple_sage",
+    "layout": "hero_support",
+    "palette": [
+     "light",
+     "light_forest"
+    ]
+   },
+   "reason": "the coloured word in the support line is 3.9 to 4.0:1 on sage (H251, H277, H288)"
+  },
+  {
+   "id": "G20",
+   "since": "2026-12-15",
+   "source": "review batch 8",
+   "match": {
+    "background": "riso_sun_cobalt",
+    "palette": "dark"
+   },
+   "reason": "the orange bar fights the coral sun: two reds that are close but not the same (B189)"
+  },
+  {
+   "id": "G21",
+   "since": "2026-12-16",
+   "source": "gate batch 9",
+   "match": {
+    "layout": "keyword_spotlight",
+    "hero": [
+     "bricolage",
+     "archivoblack"
+    ]
+   },
+   "reason": "wide fonts: the keyword cannot reach the kit's minimum size, 'nofit' on every test set (31 of 31 in round 1, 31 of 31 in round 2 of batch 9)"
   }
  ],
  "_fit": "Since batch 5 every new kit is also fitted by qa/trim_limits.py: its hero word limit is lowered to the longest quote that keeps letters of 67 px or more (INSTA-6's small-letter tip line, 24 px on a 390 px phone). Measured on batch 5: on half-height orb zones, editorial center fell to 52 px at 15 words, hero support to 72 px at 7 words, editorial left to 67 px at 12 words.",

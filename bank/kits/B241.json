@@ -1,0 +1,41 @@
+{
+ "id": "B241",
+ "name": "keyword spotlight, zipper reveal yellow, Oswald, dark",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "zipper_reveal_yellow",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "dark",
+ "fonts": {
+  "hero": "oswald"
+ },
+ "emphasis": "bar",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}

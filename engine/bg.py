@@ -1,5 +1,6 @@
-"""bg.py - procedural backgrounds. Same recipe + same seed = the same picture, always.
-Recipes live in bank/atoms/backgrounds.json. No AI image, no network, no cost."""
+"""bg.py - backgrounds. Same recipe + same seed = the same picture, always.
+Recipes live in bank/atoms/backgrounds.json. Most kinds are drawn by code. The kind "image" (15 Dec 2026) loads a
+stored picture from bank/images. Nothing is generated at run time: no AI call, no network, no cost."""
 from __future__ import annotations
 
 import math
@@ -314,8 +315,19 @@ def bg_geo(w, h, b, rng):
     return img
 
 
+def bg_image(w, h, b, rng):
+    """A stored picture from bank/images (made once, approved by the owner, checked for contrast before it came in).
+    It is the same picture for every seed. Scaled to cover the canvas, cut from the centre."""
+    import os
+    from PIL import ImageOps
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    name = os.path.basename(str(b["file"]))            # a file name only, never a path
+    with Image.open(os.path.join(root, "bank", "images", name)) as im:
+        return ImageOps.fit(im.convert("RGB"), (w, h), Image.LANCZOS, centering=(0.5, 0.5))
+
+
 BACKGROUNDS = {"grunge": bg_grunge, "paper": bg_paper, "light_wall": bg_light_wall, "orb": bg_orb,
-               "gradient": bg_gradient, "paint": bg_paint, "geo": bg_geo}
+               "gradient": bg_gradient, "paint": bg_paint, "geo": bg_geo, "image": bg_image}
 
 
 

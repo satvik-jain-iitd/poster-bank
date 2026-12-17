@@ -1,0 +1,41 @@
+{
+ "id": "D237",
+ "name": "keyword spotlight, glass marbles growth row, Big Shoulders Display, light ink",
+ "family": "D",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "glass_marbles_growth_row",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "light_ink",
+ "fonts": {
+  "hero": "bigshoulders"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}

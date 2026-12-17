@@ -4,9 +4,9 @@ Tested design kits for Instagram quote posters and LinkedIn carousel covers. Cla
 n8n picks one per poster with plain code. A combination that has not passed the gate and a visual review cannot
 reach the feed.
 
-Version 1.10.0 (engine 1.2.0): 986 kits (984 Instagram, 2 LinkedIn), 58 backgrounds, 32 free fonts, 10 palettes,
-8 layouts; the gate checked 28728 renders. No kit is used twice for about 791 posts (worst 5% of
-simulated runs; median 801); the target was 600 (500 posts plus 20%).
+Version 1.12.0 (engine 1.3.0): 1301 kits (1299 Instagram, 2 LinkedIn), 158 backgrounds (58 drawn by code, 100 stored
+pictures), 32 free fonts, 10 palettes, 8 layouts; the gate checked 34311 renders. With the 986 kits of 1.10.0 no kit was used twice for about 791 posts (worst 5% of
+simulated runs; median 801); the target was 600 (500 posts plus 20%). The 118 kits of 1.11.0 and the 197 of 1.12.0 add to that.
 
 ## How it works
 
@@ -26,15 +26,16 @@ then skips the quote and sends an alert.
 
 ## Design facts for the auditor
 
-Every Instagram render reports `design` (INSTA-6 input, audit plan A13): background kind (`paper`, `abstract` or `painting`,
+Every Instagram render reports `design` (INSTA-6 input, audit plan A13): background kind (`paper`, `abstract`, `painting` or `photo`,
 from the background's `audit_kind`), fonts, quote size, letter height, text block, line count, text colour, weakest contrast and one
 entry per text item. The service returns it with the poster, and INSTA-3 passes it to the audit gate, because the auditor's
 pixel reader cannot see lines of words on a textured background.
 
 ## Backgrounds (`engine/bg.py`, recipes in `bank/atoms/backgrounds.json`)
 
-Every background is drawn by code from a recipe and a seed: no image files, no image model, no cost. The same recipe
-and seed always give the same picture.
+Most backgrounds are drawn by code from a recipe and a seed. Since engine 1.3.0 a recipe can also name a stored
+picture (kind `image`, files in `bank/images`). Nothing is generated when a poster is made: no image model, no
+network, no cost. The same recipe and seed always give the same picture.
 
 | Kind | Looks like | Recipes |
 |---|---|---|
@@ -45,10 +46,26 @@ and seed always give the same picture.
 | `gradient` (1.2.0) | two or three colours blending top to bottom, at an angle, or from a point; optional soft colour clouds (mesh) | 9 |
 | `paint` (1.2.0) | wide brush strokes in nearly the base colour, optional accent stroke at an edge | 5 |
 | `geo` (1.2.0) | flat-print shapes: rings, arcs, dots, stripes, a sun circle, a band | 6 |
+| `image` (1.3.0) | a stored picture (photo, painting or paper craft) with one calm area for the words | 100 |
 
 Shapes and strokes behind the words stay close to the base colour; strong colour stays at the edges, so every word
 still meets 4.5:1 against the worst pixels behind it. Engine 1.2.0 only added the three new kinds: the 38 older
 recipes draw pixel-identical (114 of 114 renders compared with 1.1.0).
+
+Engine 1.3.0 only added the kind `image`. The 20 pictures were made once with an image model (no words in them),
+approved by the owner from two collages, and measured before they came in: 4.5:1 or more for the text colour in the
+space for words and under the handle. A recipe names the file (`params.file`), the space for words (`calm_zones`),
+dark or light (`tone`) and the picture's type (`audit_kind`: photo, painting or paper). The 4K originals are in the
+owner's Google Drive (`Instagram-Backgrounds/Approved`, with a manifest). The 58 code-drawn recipes draw
+pixel-identical under 1.3.0: 2958 of 2958 renders compared with 1.2.0 (every one of the 986 older kits, one quote,
+every seed), and a real gate run of 62 older kits gave the same numbers and byte-identical contact sheets. The gate
+numbers of the other 924 older kits were carried from 1.10.0 on that proof; CI reruns the full gate on every push.
+
+Bank 1.12.0 adds 80 more pictures (100 in all). Every picture file is
+pixels only: no EXIF, XMP, colour profile or content credentials, checked by `qa/clean_image.py`. New pictures come in
+with `tools/add_pictures.py`: it fits the 4K browser capture to 1080 x 1350 with the same JPEG settings as the first
+20 (it makes those 20 byte for byte), refuses a file that is not pixels only, and writes the recipe. The space for
+words is moved 3% of the height away from the picture's object, so words never touch it.
 
 ## Files for n8n (`dist/`)
 
@@ -75,6 +92,13 @@ To pin a version, create a release tag on GitHub (for example `v1.0.0` on this c
 3. Check copy: Code node with `copy_check.js`.
 4. Recent posts: last 14 rows of PosterLog with `kit_id, background, family, fonts, energy, tone, days_ago`.
 5. Pick kit: Code node with `selector.js`. It returns up to 3 candidates plus a safe kit.
+   Background once ever (owner, 16 Dec 2026): pass `{ used_backgrounds: [...] }` as the 6th argument, with the
+   background of every posted poster and every poster still waiting. A kit on one of them is never offered, at any
+   rotation level, safe kit included; stored pictures come before code-drawn backgrounds; when no unused background
+   fits, no candidate comes back and the quote waits. Without the argument nothing changes.
+   `ONCE=1 node qa/simulate.js 2 <used,backgrounds>` measures it: on 158 backgrounds with 8 already posted, 0
+   repeats in every run, and the first slot with no fitting background on day 65 at 2 posts a day (day 74 when
+   20 quotes are waiting to choose from), day 130 to 151 at 1 a day.
 6. Render: the bank's own service on the n8n box, `POST http://127.0.0.1:8776/bank/poster_any` with the
    candidates; it returns the first poster that passes every check, in the Poster Studio's `/recreate` answer
    shape. `integration/ensure_service.sh` (run by INSTA-3 before rendering) pulls the repo, sets up a private
@@ -145,7 +169,37 @@ draws pixel-identical to the reviewed one. `qa.build --check` now names the kits
 | 5 | 150 | 148 | 148 | 98.7% | 0 of 296 | 0.0% | 51.7% | 103.0 px |
 | 6 | 100 | 100 | 100 | 100.0% | 0 of 200 | 0.0% | 61.0% | 107.0 px |
 | 7 (new backgrounds) | 154 | 154 | 151 | 98.1% | 0 of 302 | 5.3% (keyword spotlight only) | 36.4% | 105 px |
+| 8 (stored pictures) | 149 | 119 | 118 | 79.2% | not run | not run | not run | 50 px (64 keyword spotlight kits) |
+| 9 (80 more pictures) | 284 | 200 | 197 | 69.4% | not run | not run | not run | 93 px |
 
+What batch 8 taught (15 Dec 2026): the first batch on stored pictures. A picture with a subject leaves about half
+the poster for words, so the fit removed every long-quote kit before the gate (all 78 editorial left, all 8 modern
+label): the 20 pictures carry short quotes and hero + support only. For long quotes a picture needs a calm area of
+60% of the height or more. The gate refused 30 of 149, all on contrast, of two kinds: an accent colour too close to
+the picture's colour (a mid-tone picture such as terracotta, ruby or ochre takes few palettes; a clearly dark or
+clearly light calm area takes all of them), and small lines that reach the picture's subject. Rules G11 to G19.
+The review refused one kit for two reds that fight (G20). Yield 79%, under the 85% mark, so the next pictures are
+made with a larger and clearly dark or light calm area. The INSTA-6 audit of two renders per kit was not run (no
+local copy of the auditor where the batch was made); the first night on the box shows it.
+
+What batch 9 taught (16 Dec 2026): 80 more pictures, made with a large calm area that is clearly dark or clearly
+light. Four generator rounds, each limited to the pictures that still had no design: 546 picked, the fit removed 264
+(again every long-quote layout), 282 to the gate, 198 passed. Of the 84 refused, 62 were 'nofit': keyword spotlight
+with a wide hero font (Bricolage Grotesque, Archivo Black) cannot make the keyword big enough on any test set. That
+is rule G21; without those the yield is 88.7% (197 of 222). The other 22 were contrast, a coloured hero word or a
+small line over a bright part of the picture. The visual review found what the gate cannot: words touching the
+object (a rocket trail, seaweed tips, a sand plate, clay pots, a glass pane, bridge cables). A space measured row by
+row ends right at the object's edge. Every space of the 80 moved 3% away from the object, four were set by eye
+(chalk rocket, coloured light, match flame, underwater rays), all kits were re-fitted and re-gated (198 of 198 pass,
+H426 lost its last test quote). The second review refused H319 and H348: the banyan's thin roots run through the
+words even with the gap. The owner wanted the banyan in, so its longest roots were shortened (v2: a smooth squeeze
+below 0.44 of the height, the paper copied from beside each root so the grain stays; lowest root 0.591 to 0.505),
+and two new kits passed on it (H476, H477). The salt flat's space
+ended at the horizon line and was moved up (0.53 to 0.49). Contrast at the 5th percentile is 4.99, the median letter
+93 px. The INSTA-6 audit was not run (no local copy of the auditor).
+
+Parts on 16 Dec 2026: 158 backgrounds (100 of them stored pictures), 32 fonts, 10 palettes, 8 layouts.
+Parts on 15 Dec 2026: 78 backgrounds (20 of them stored pictures), 32 fonts, 10 palettes, 8 layouts.
 Parts on 11 Dec 2026: 58 backgrounds, 32 fonts, 10 palettes, 8 layouts. Batch 7 alone found 10,564 valid candidates
 on the 20 new backgrounds, so the parts allow far more kits than the bank needs.
 

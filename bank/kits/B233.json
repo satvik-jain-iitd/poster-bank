@@ -1,0 +1,41 @@
+{
+ "id": "B233",
+ "name": "keyword spotlight, rope knot aubergine, Oswald, dark sky",
+ "family": "B",
+ "platform": "instagram",
+ "layout": "keyword_spotlight",
+ "background": "rope_knot_aubergine",
+ "zone": "bottom",
+ "anchor": "bottom",
+ "palette": "dark_sky",
+ "fonts": {
+  "hero": "oswald"
+ },
+ "emphasis": "colour",
+ "decor": [],
+ "label": false,
+ "author": false,
+ "support": false,
+ "themes": [
+  "universal"
+ ],
+ "seeds": [
+  11,
+  23,
+  37
+ ],
+ "align": "center",
+ "limits": {
+  "hero_words": [
+   2,
+   10
+  ],
+  "support_words": null,
+  "author": false,
+  "emphasis": "word",
+  "keyword_chars": [
+   3,
+   13
+  ]
+ }
+}
